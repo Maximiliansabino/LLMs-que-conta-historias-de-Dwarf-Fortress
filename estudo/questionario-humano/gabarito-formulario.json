@@ -1,0 +1,34 @@
+{
+ "semente": 20261230,
+ "versao_1": {
+  "Historia 1": "gpt-A-1",
+  "Historia 2": "claude-A-1",
+  "Historia 3": "claude-C-1",
+  "Historia 4": "gpt-B-1",
+  "Historia 5": "claude-B-1",
+  "Historia 6": "gpt-C-1"
+ },
+ "versao_2": {
+  "Historia 1": "gpt-C-1",
+  "Historia 2": "claude-B-1",
+  "Historia 3": "gpt-B-1",
+  "Historia 4": "claude-C-1",
+  "Historia 5": "claude-A-1",
+  "Historia 6": "gpt-A-1"
+ },
+ "itens_da_grade_em_ordem": [
+  "coerencia_1",
+  "coerencia_2",
+  "engajamento_1",
+  "engajamento_2",
+  "empatia_1",
+  "empatia_2",
+  "surpresa_1",
+  "surpresa_2",
+  "drama_1",
+  "drama_2",
+  "clareza_1",
+  "clareza_2"
+ ],
+ "escala_relatorio_historia": "1 = relatório, 7 = história"
+}
