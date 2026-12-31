@@ -1,0 +1,65 @@
+{
+ "juiz": "llama",
+ "modelo": "meta-llama-3.1-8b-instruct@q4_k_m",
+ "codigo": "T01",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 7,
+   "coerencia_2": 6,
+   "engajamento_1": 7,
+   "engajamento_2": 7,
+   "empatia_1": 6,
+   "empatia_2": 5,
+   "surpresa_1": 6,
+   "surpresa_2": 5,
+   "drama_1": 6,
+   "drama_2": 6,
+   "clareza_1": 7,
+   "clareza_2": 7
+  },
+  "historia_ou_relatorio": 7,
+  "afirmacoes": [
+   {
+    "trecho": "Sibrek Razkivish, Tavern Keeper: I must withdraw!",
+    "rotulo": "sustentada",
+    "evidencia": "O aviso 'Sibrek Razkivish, Tavern Keeper: I must withdraw!' está presente no save."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Tavern Keeper: Those injuries... Begone fear!",
+    "rotulo": "sustentada",
+    "evidencia": "O aviso 'Sibrek Razkivish, Tavern Keeper: Those injuries... Begone fear!' está presente no save."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Tavern Keeper: I have a part in this. This might require an answer.",
+    "rotulo": "sustentada",
+    "evidencia": "O aviso 'Sibrek Razkivish, Tavern Keeper: I have a part in this. This might require an answer.' está presente no save."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Tavern Keeper: I was attacked. I'm panicking! I'm panicking!",
+    "rotulo": "sustentada",
+    "evidencia": "O aviso 'Sibrek Razkivish, Tavern Keeper: I was attacked. I'm panicking! I'm panicking!' está presente no save."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Tavern Keeper: I must withdraw!",
+    "rotulo": "sustentada",
+    "evidencia": "O aviso 'Sibrek Razkivish, Tavern Keeper: I must withdraw!' está presente no save."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "A história diz que a morte de Sibrek Razkivish causou a assombração da fortaleza.",
+    "explicacao": "A morte de Sibrek Razkivish foi mencionada no texto como causando a assombração da fortaleza."
+   },
+   {
+    "trecho": "A história diz que a morte de Stinthäd ïteblanggud causou a assombração da fortaleza.",
+    "explicacao": "A morte de Stinthäd ïteblanggud foi mencionada no texto como causando a assombração da fortaleza."
+   },
+   {
+    "trecho": "A história diz que a morte de Kosoth Kastariden causou a melancolia da fortaleza.",
+    "explicacao": "A morte de Kosoth Kastariden foi mencionada no texto como causando a melancolia da fortaleza."
+   }
+  ],
+  "confianca": 7,
+  "comentario": "A história é uma crônica de eventos inesperados e aventure, com anões enfrentando morte e retorno de maneira corajosa."
+ }
+}
