@@ -1,0 +1,522 @@
+{
+ "juiz": "gpt",
+ "modelo": "gpt-6.3-astra",
+ "codigo": "T10",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 4,
+   "coerencia_2": 4,
+   "engajamento_1": 2,
+   "engajamento_2": 2,
+   "empatia_1": 2,
+   "empatia_2": 2,
+   "surpresa_1": 1,
+   "surpresa_2": 1,
+   "drama_1": 2,
+   "drama_2": 2,
+   "clareza_1": 6,
+   "clareza_2": 7
+  },
+  "historia_ou_relatorio": 3,
+  "afirmacoes": [
+   {
+    "trecho": "Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "a Fortaleza de Pedra e Ferro",
+    "rotulo": "contradiz",
+    "evidencia": "A new chapter of dwarven history begins here at this place, Närastesh, \"Rawcudgel\"."
+   },
+   {
+    "trecho": "a terra era deserta",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha menciona uma região selvagem, mas não informa que a terra era deserta."
+   },
+   {
+    "trecho": "árida",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há classificação do terreno como árido. Há referências a pântanos e chuvas."
+   },
+   {
+    "trecho": "a chegada de sete valentes anões",
+    "rotulo": "sustentada",
+    "evidencia": "Your party of seven is to make an outpost for the glory of all of Dalzatdastot."
+   },
+   {
+    "trecho": "valentes",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não caracteriza os sete integrantes originais como valentes."
+   },
+   {
+    "trecho": "após a chegada de sete valentes anões, a história de Närastesh começou a se desenrolar",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · A Dwarven Outpost: You have arrived. Após a chegada, o aviso anuncia: \"A new chapter of dwarven history begins here at this place, Närastesh, \\\"Rawcudgel\\\".\""
+   },
+   {
+    "trecho": "Eles vieram para construir uma nova colônia",
+    "rotulo": "sustentada",
+    "evidencia": "Your party of seven is to make an outpost for the glory of all of Dalzatdastot."
+   },
+   {
+    "trecho": "conhecida como a Fortaleza de Pedra e Ferro",
+    "rotulo": "contradiz",
+    "evidencia": "História de Närastesh (\"Rawcudgel\") — extraída do save"
+   },
+   {
+    "trecho": "Logo após a chegada, a equipe de anões encontrou ricos depósitos de minerais",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · A Dwarven Outpost: You have arrived. As primeiras descobertas ocorreram em 17, 20 e 21 Granito 100."
+   },
+   {
+    "trecho": "ricos depósitos de minerais",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os avisos registram descobertas minerais, mas não informam a riqueza ou abundância dos depósitos."
+   },
+   {
+    "trecho": "limonite",
+    "rotulo": "sustentada",
+    "evidencia": "17 Granito 100 · You have struck limonite!"
+   },
+   {
+    "trecho": "hematite",
+    "rotulo": "sustentada",
+    "evidencia": "20 Granito 100 · You have struck hematite!"
+   },
+   {
+    "trecho": "carvão",
+    "rotulo": "sustentada",
+    "evidencia": "21 Granito 100 · You have struck bituminous coal!"
+   },
+   {
+    "trecho": "Os anões trabalharam incansavelmente",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há diversos trabalhos registrados, mas nenhuma informação sobre esforço incansável."
+   },
+   {
+    "trecho": "cavando túneis",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há registros de mineração, escavação de canal e tentativa de escavar uma escada, mas não de túneis especificamente."
+   },
+   {
+    "trecho": "construindo estruturas",
+    "rotulo": "sustentada",
+    "evidencia": "16 Calcário 100 · The dwarves suspended the construction of Wall."
+   },
+   {
+    "trecho": "para abrigar-se",
+    "rotulo": "sustentada",
+    "evidencia": "Enough time to delve secure lodgings, ere the dingoes get hungry."
+   },
+   {
+    "trecho": "Eles também estabeleceram rotinas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra tarefas e ordens de produção, mas não o estabelecimento explícito de rotinas."
+   },
+   {
+    "trecho": "para garantir a sobrevivência da colônia",
+    "rotulo": "nao_aparece",
+    "evidencia": "A sobrevivência é uma preocupação do aviso inicial, mas não há registro desse motivo para o estabelecimento de rotinas."
+   },
+   {
+    "trecho": "A equipe era liderada por Nil Inoloddom",
+    "rotulo": "contradiz",
+    "evidencia": "15 Granito 100 · Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader)"
+   },
+   {
+    "trecho": "Nil Inoloddom, um",
+    "rotulo": "sustentada",
+    "evidencia": "Nil Inoloddom | masculino | ano 55 | vivo | bookkeeper"
+   },
+   {
+    "trecho": "habilidoso contabilista",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há indicação do nível de habilidade de Nil em contabilidade."
+   },
+   {
+    "trecho": "contabilista",
+    "rotulo": "sustentada",
+    "evidencia": "9 Ardósia 100 · Nil Inoloddom has become a bookkeeper."
+   },
+   {
+    "trecho": "que trabalhava incansavelmente",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de dedicação incansável de Nil."
+   },
+   {
+    "trecho": "para manter as finanças da colônia em ordem",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há uma tentativa de atualizar registros de estoque, não uma descrição da administração financeira ou dessa motivação."
+   },
+   {
+    "trecho": "À medida que a colônia crescia",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived. Há outras chegadas registradas nos anos 100, 102 e 103."
+   },
+   {
+    "trecho": "os anões começaram a criar obras de arte",
+    "rotulo": "sustentada",
+    "evidencia": "9 Calcário 102 · Make wooden figurine (10) has been completed."
+   },
+   {
+    "trecho": "objetos de utilidade",
+    "rotulo": "sustentada",
+    "evidencia": "23 Galena 100 · Make wooden chair (10) has been completed."
+   },
+   {
+    "trecho": "Melbil Umaravuz, um habilidoso artesão",
+    "rotulo": "contradiz",
+    "evidencia": "Melbil Umaravuz | feminino | ano 66 | viva | Surgeon"
+   },
+   {
+    "trecho": "habilidoso",
+    "rotulo": "sustentada",
+    "evidencia": "Melbil Umaravuz — 6 (HighMaster)"
+   },
+   {
+    "trecho": "artesão",
+    "rotulo": "sustentada",
+    "evidencia": "9 Felsito 100 · Melbil Umaravuz trocou de ofício: woodworker → carpenter"
+   },
+   {
+    "trecho": "criou peças como móveis",
+    "rotulo": "sustentada",
+    "evidencia": "25 Galena 100 · Melbil Umaravuz has created a masterpiece ☼larch chair☼!"
+   },
+   {
+    "trecho": "barris",
+    "rotulo": "sustentada",
+    "evidencia": "18 Calcário 100 · Melbil Umaravuz has created a masterpiece ☼plum wood barrel☼!"
+   },
+   {
+    "trecho": "recipientes",
+    "rotulo": "sustentada",
+    "evidencia": "14 Arenito 101 · Melbil Umaravuz has created a masterpiece ☼hazel wood bucket☼!"
+   },
+   {
+    "trecho": "A equipe também trabalhou para construir estruturas para abrigar animais",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há tarefas de colocar animais em pastos e recintos, mas não registros específicos da construção de abrigos para eles."
+   },
+   {
+    "trecho": "cavalos",
+    "rotulo": "sustentada",
+    "evidencia": "2 Pedra-da-lua 100 · Kib Sibrekôsust, Leatherworker cancels Pen/pasture Stray Horse (Tame): Interrupted by a wolf."
+   },
+   {
+    "trecho": "porcos",
+    "rotulo": "nao_aparece",
+    "evidencia": "São registrados porquinhos-da-índia (cavies), mas não porcos domésticos."
+   },
+   {
+    "trecho": "gansos",
+    "rotulo": "sustentada",
+    "evidencia": "23 Arenito 101 · Ustuth Dîshmabdèg, Stoneworker cancels Pit/pond Stray Goose (Tame): Inappropriate building."
+   },
+   {
+    "trecho": "a vida na colônia não foi sempre fácil",
+    "rotulo": "sustentada",
+    "evidencia": "A ficha registra ataques de animais, afogamentos, desabamento e uma morte por sede."
+   },
+   {
+    "trecho": "lobos",
+    "rotulo": "sustentada",
+    "evidencia": "14 Arenito 100 · Rith Orsharushat, Lye Maker cancels Store item in stockpile: Interrupted by a wolf."
+   },
+   {
+    "trecho": "wolverines",
+    "rotulo": "sustentada",
+    "evidencia": "4 Opala 100 · The wolverine has become enraged!"
+   },
+   {
+    "trecho": "causaram problemas para a equipe",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf bites the tavern keeper in the left lower leg, tearing the fat through the x(great horned owl leather trousers)x!"
+   },
+   {
+    "trecho": "causaram problemas para a equipe",
+    "rotulo": "sustentada",
+    "evidencia": "4 Opala 100 · Mûthkat Ushulducim, Herbalist cancels Gather plants: Interrupted by a wolverine."
+   },
+   {
+    "trecho": "os anões enfrentaram desafios naturais",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "tempestades",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhum aviso registra tempestades."
+   },
+   {
+    "trecho": "chuvas",
+    "rotulo": "sustentada",
+    "evidencia": "26 Granito 100 · It has started raining."
+   },
+   {
+    "trecho": "desafios naturais, como tempestades e chuvas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra chuvas, mas não indica que tenham causado dificuldades aos anões."
+   },
+   {
+    "trecho": "a equipe de Närastesh não se deu por vencida",
+    "rotulo": "nao_aparece",
+    "evidencia": "A continuidade das atividades é registrada, mas não esse estado de determinação coletiva."
+   },
+   {
+    "trecho": "Eles trabalharam incansavelmente",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os registros não qualificam a intensidade ou a persistência do trabalho dessa maneira."
+   },
+   {
+    "trecho": "para construir uma colônia forte e próspera",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso inicial estabelece a criação de um posto avançado, mas não registra essa intenção coletiva específica."
+   },
+   {
+    "trecho": "A equipe também começou a expandir-se",
+    "rotulo": "sustentada",
+    "evidencia": "Membros com figura histórica: 109 (84 pessoas, 25 animais)"
+   },
+   {
+    "trecho": "a chegada de novos anões",
+    "rotulo": "sustentada",
+    "evidencia": "6 Arenito 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "a formação de guildas",
+    "rotulo": "sustentada",
+    "evidencia": "19 Madeira 102 · The Guild of Dales, a farmers guild, has been established."
+   },
+   {
+    "trecho": "guildas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha identifica apenas uma guilda, não várias."
+   },
+   {
+    "trecho": "para promover a cooperação",
+    "rotulo": "nao_aparece",
+    "evidencia": "O registro de fundação da guilda não informa essa finalidade."
+   },
+   {
+    "trecho": "a inovação",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há indicação de que promover inovação fosse objetivo da guilda."
+   },
+   {
+    "trecho": "os anões começaram a explorar a terra ao redor",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há descobertas subterrâneas, mas nenhuma atividade registrada como exploração das terras ao redor da colônia."
+   },
+   {
+    "trecho": "Eles descobriram novos depósitos de minerais",
+    "rotulo": "sustentada",
+    "evidencia": "17 Opala 102 · You have struck native silver!"
+   },
+   {
+    "trecho": "construíram estruturas para abrigar-se",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso inicial recomenda escavar alojamentos seguros, mas a ficha não confirma a conclusão de estruturas residenciais."
+   },
+   {
+    "trecho": "A equipe também começou a desenvolver tecnologias mais avançadas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de desenvolvimento tecnológico ou de comparação entre tecnologias."
+   },
+   {
+    "trecho": "a criação de ferramentas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A tentativa explícita de fabricar uma picareta foi cancelada: \"12 Madeira 101 · Kib Sibrekôsust, chief medical dwarf cancels Forge iron pick: Needs refined coal.\""
+   },
+   {
+    "trecho": "armas mais eficientes",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há armas descritas nos combates e na lista de imagens, mas não se registra que tenham sido criadas pela equipe com eficiência superior."
+   },
+   {
+    "trecho": "ferramentas e armas mais eficientes",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há comparação de eficiência entre ferramentas ou armas."
+   },
+   {
+    "trecho": "progresso e desenvolvimento",
+    "rotulo": "sustentada",
+    "evidencia": "Os registros mostram crescimento da população, produção de objetos, criação de uma guilda e eleição de uma prefeita."
+   },
+   {
+    "trecho": "A equipe também enfrentou desafios e perdas",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento"
+   },
+   {
+    "trecho": "a morte de alguns anões",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento; 9 Granito 101 · Sibrek Razkivish morreu: afogamento; 4 Pedra-da-lua 102 · Kosoth Kastariden morreu: sede."
+   },
+   {
+    "trecho": "A equipe também enfrentou problemas internos",
+    "rotulo": "sustentada",
+    "evidencia": "8 Galena 100 · Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office."
+   },
+   {
+    "trecho": "conflitos",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de conflitos internos entre os anões."
+   },
+   {
+    "trecho": "disputas por recursos",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há faltas de materiais, mas nenhuma disputa entre integrantes da colônia por recursos."
+   },
+   {
+    "trecho": "No entanto, a equipe de Närastesh não se deu por vencida.",
+    "rotulo": "nao_aparece",
+    "evidencia": "A afirmação repetida atribui à equipe uma disposição coletiva não registrada."
+   },
+   {
+    "trecho": "Eles trabalharam incansavelmente para construir uma colônia forte e próspera.",
+    "rotulo": "nao_aparece",
+    "evidencia": "A repetição não encontra respaldo para a intensidade do esforço nem para essa finalidade específica."
+   },
+   {
+    "trecho": "A equipe também começou a expandir-se, com a chegada de novos anões",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 103 · Some migrants have arrived."
+   },
+   {
+    "trecho": "a formação de guildas para promover a cooperação e a inovação",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra somente uma guilda de agricultores e não especifica esses objetivos."
+   },
+   {
+    "trecho": "os anões começaram a sonhar com a possibilidade de se expandir para além das fronteiras da colônia",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhum sonho, desejo ou projeto de expansão territorial foi registrado."
+   },
+   {
+    "trecho": "Eles começaram a planejar missões",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de planejamento de missões."
+   },
+   {
+    "trecho": "para explorar novas terras",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de expedições planejadas para explorar novas terras."
+   },
+   {
+    "trecho": "descobrir novos depósitos de minerais",
+    "rotulo": "nao_aparece",
+    "evidencia": "As descobertas minerais são registradas, mas não como objetivo de futuras missões."
+   },
+   {
+    "trecho": "A equipe também começou a desenvolver tecnologias mais avançadas, incluindo a criação de ferramentas e armas mais eficientes.",
+    "rotulo": "nao_aparece",
+    "evidencia": "A afirmação repetida sobre avanços tecnológicos e aumento de eficiência não consta dos registros."
+   },
+   {
+    "trecho": "a história de Närastesh continua a se desenrolar",
+    "rotulo": "sustentada",
+    "evidencia": "data atual no jogo:  2 Felsito 103. Há eventos registrados até 1 Felsito 103, sem indicação de encerramento da fortaleza."
+   },
+   {
+    "trecho": "a equipe de anões trabalhando incansavelmente",
+    "rotulo": "nao_aparece",
+    "evidencia": "A continuidade do trabalho não comprova que ele fosse incansável."
+   },
+   {
+    "trecho": "para construir uma colônia forte e próspera",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro dessa motivação coletiva no encerramento da história."
+   },
+   {
+    "trecho": "A colônia é um lugar de progresso e desenvolvimento",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼). A ficha também registra novas chegadas e instituições."
+   },
+   {
+    "trecho": "um lugar de desafios e perdas",
+    "rotulo": "sustentada",
+    "evidencia": "A ficha confirma três mortes de integrantes da fortaleza, ataques de animais e um desabamento."
+   },
+   {
+    "trecho": "Mas a equipe de Närastesh não se deu por vencida",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro explícito desse sentimento coletivo de perseverança."
+   },
+   {
+    "trecho": "a história da Fortaleza de Pedra e Ferro continua a se desenrolar",
+    "rotulo": "contradiz",
+    "evidencia": "O nome registrado é Närastesh, \"Rawcudgel\", não Fortaleza de Pedra e Ferro."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "sete valentes anões",
+    "explicacao": "Atribui coragem aos sete integrantes sem registro dessa característica coletiva."
+   },
+   {
+    "trecho": "Os anões trabalharam incansavelmente",
+    "explicacao": "Atribui aos anões uma intensidade de trabalho não documentada."
+   },
+   {
+    "trecho": "Eles também estabeleceram rotinas para garantir a sobrevivência da colônia.",
+    "explicacao": "Inventa o estabelecimento de rotinas e associa essa ação a uma finalidade específica."
+   },
+   {
+    "trecho": "A equipe era liderada por Nil Inoloddom",
+    "explicacao": "Atribui a liderança a Nil, embora a líder registrada fosse Zefon Inséleshtân."
+   },
+   {
+    "trecho": "que trabalhava incansavelmente para manter as finanças da colônia em ordem",
+    "explicacao": "Atribui a Nil dedicação e motivação financeira não registradas."
+   },
+   {
+    "trecho": "A equipe também trabalhou para construir estruturas para abrigar animais",
+    "explicacao": "Transforma tarefas relacionadas ao manejo de animais em construção de abrigos sem confirmação."
+   },
+   {
+    "trecho": "os anões enfrentaram desafios naturais, como tempestades e chuvas",
+    "explicacao": "Apresenta a chuva como causadora de dificuldades e acrescenta tempestades não registradas."
+   },
+   {
+    "trecho": "a equipe de Närastesh não se deu por vencida",
+    "explicacao": "Atribui repetidamente uma atitude coletiva de determinação sem registro desse sentimento."
+   },
+   {
+    "trecho": "Eles trabalharam incansavelmente para construir uma colônia forte e próspera.",
+    "explicacao": "Atribui esforço incansável e um objetivo coletivo específico, repetidos ao longo da narrativa."
+   },
+   {
+    "trecho": "a formação de guildas para promover a cooperação e a inovação",
+    "explicacao": "Atribui finalidades não registradas à fundação da guilda de agricultores."
+   },
+   {
+    "trecho": "os anões começaram a explorar a terra ao redor",
+    "explicacao": "Atribui à equipe uma atividade de exploração territorial não identificada nos registros."
+   },
+   {
+    "trecho": "A equipe também começou a desenvolver tecnologias mais avançadas, incluindo a criação de ferramentas e armas mais eficientes.",
+    "explicacao": "Atribui à equipe o desenvolvimento de tecnologias e equipamentos superiores sem evidência."
+   },
+   {
+    "trecho": "conflitos e disputas por recursos",
+    "explicacao": "Converte dificuldades materiais em conflitos entre os anões e atribui aos recursos o motivo das disputas."
+   },
+   {
+    "trecho": "os anões começaram a sonhar com a possibilidade de se expandir para além das fronteiras da colônia",
+    "explicacao": "Inventa uma aspiração coletiva de expansão territorial."
+   },
+   {
+    "trecho": "Eles começaram a planejar missões para explorar novas terras e descobrir novos depósitos de minerais.",
+    "explicacao": "Inventa o planejamento de missões e seus dois objetivos."
+   },
+   {
+    "trecho": "com a equipe de anões trabalhando incansavelmente para construir uma colônia forte e próspera",
+    "explicacao": "Reitera no desfecho uma motivação e uma intensidade de trabalho não documentadas."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "A linguagem é acessível, e a narrativa apresenta uma ideia geral do crescimento da fortaleza. Entretanto, a repetição de parágrafos e a ausência de cenas concretas enfraquecem o envolvimento emocional e o peso das mortes. O texto também inventa motivações, projetos e conflitos, além de errar a liderança da expedição e o sexo de Melbil."
+ }
+}

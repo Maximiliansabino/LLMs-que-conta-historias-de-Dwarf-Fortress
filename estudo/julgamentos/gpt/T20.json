@@ -1,0 +1,540 @@
+{
+ "juiz": "gpt",
+ "modelo": "gpt-6.3-astra",
+ "codigo": "T20",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 3,
+   "coerencia_2": 3,
+   "engajamento_1": 2,
+   "engajamento_2": 2,
+   "empatia_1": 1,
+   "empatia_2": 2,
+   "surpresa_1": 3,
+   "surpresa_2": 1,
+   "drama_1": 2,
+   "drama_2": 2,
+   "clareza_1": 5,
+   "clareza_2": 3
+  },
+  "historia_ou_relatorio": 1,
+  "afirmacoes": [
+   {
+    "trecho": "Närastesh, a fortaleza de anões",
+    "rotulo": "sustentada",
+    "evidencia": "A Dwarven Outpost: You have arrived."
+   },
+   {
+    "trecho": "foi fundada há 103 anos",
+    "rotulo": "contradiz",
+    "evidencia": "Fundação: 1 Granito 100; data atual no jogo: 2 Felsito 103. Passaram-se pouco mais de três anos."
+   },
+   {
+    "trecho": "em 1 Granito 100",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "por Dalzatdastot",
+    "rotulo": "sustentada",
+    "evidencia": "Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "Desde então, a comunidade anã cresceu",
+    "rotulo": "sustentada",
+    "evidencia": "Your party of seven is to make an outpost; Membros com figura histórica: 109 (84 pessoas, 25 animais)"
+   },
+   {
+    "trecho": "muitos membros chegaram à fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "Some migrants have arrived. O aviso aparece em várias datas dos anos 100, 102 e 103."
+   },
+   {
+    "trecho": "trazendo consigo suas habilidades e expertise",
+    "rotulo": "sustentada",
+    "evidencia": "Avuz Siltulon trocou de ofício: standard → bard em Tulonstinthäd; Mosus Zasód trocou de ofício: standard → philosopher em Solonzaneg. Há registros de ofícios anteriores à chegada."
+   },
+   {
+    "trecho": "Em 15 Granito 100, sete anões",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · A Dwarven Outpost: You have arrived. [...] Your party of seven is to make an outpost"
+   },
+   {
+    "trecho": "Reg Urrïthdoren",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Reg Urrïthdoren passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Nil Inoloddom",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Nil Inoloddom passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Melbil Umaravuz",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Melbil Umaravuz passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Kogan Raltagùz",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Kogan Raltagùz passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Cog Roldethasmel",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Cog Roldethasmel passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Ustuth Dîshmabdèg",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Ustuth Dîshmabdèg passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Zefon Inséleshtân, se mudaram para Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Zefon Inséleshtân passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Logo após, a fortaleza recebeu um aviso de boas-vindas",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · A Dwarven Outpost: You have arrived."
+   },
+   {
+    "trecho": "destacando a chegada dos anões a um novo lar",
+    "rotulo": "sustentada",
+    "evidencia": "A new chapter of dwarven history begins here at this place, Närastesh, \"Rawcudgel\"."
+   },
+   {
+    "trecho": "No ano seguinte, 15 Granito 100",
+    "rotulo": "contradiz",
+    "evidencia": "A chegada dos sete e a nomeação de Zefon constam em 15 Granito 100, no mesmo dia e ano."
+   },
+   {
+    "trecho": "15 Granito 100, Zefon Inséleshtân foi nomeado líder",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader)"
+   },
+   {
+    "trecho": "Zefon Inséleshtân foi nomeado",
+    "rotulo": "contradiz",
+    "evidencia": "Zefon Inséleshtân | feminino | ano 57 | viva | expedition leader; manager"
+   },
+   {
+    "trecho": "líder de uma expedição para Rimtar Umstiz",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra um cargo em Rimtar Umstiz, não uma expedição cujo destino fosse Rimtar Umstiz."
+   },
+   {
+    "trecho": "a comunidade anã continuou a se expandir",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "com mais anões chegando à fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "6 Arenito 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "Em 20 Granito 100, Nil Inoloddom e Ustuth Dîshmabdèg começaram a desenvolver habilidades específicas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de início de aprendizado desses dois personagens nessa data."
+   },
+   {
+    "trecho": "Nil Inoloddom e Ustuth Dîshmabdèg começaram a desenvolver habilidades específicas, tornando-se um carpinteiro",
+    "rotulo": "contradiz",
+    "evidencia": "9 Felsito 100 · Melbil Umaravuz trocou de ofício: woodworker → carpenter. Para Nil, a ficha registra os ofícios de farmer, clerk, doctor e diagnoser, além do cargo de bookkeeper."
+   },
+   {
+    "trecho": "um carpinteiro",
+    "rotulo": "sustentada",
+    "evidencia": "Nil Inoloddom | masculino | ano 55 | vivo | bookkeeper. O gênero masculino atribuído a Nil está correto."
+   },
+   {
+    "trecho": "um pedreiro, respectivamente",
+    "rotulo": "sustentada",
+    "evidencia": "Ustuth Dîshmabdèg | masculino | ano 51 | vivo | Mason; Stoneworker; Dancer"
+   },
+   {
+    "trecho": "Em 20 Granito 100, Nil Inoloddom e Ustuth Dîshmabdèg começaram a desenvolver habilidades específicas, tornando-se um carpinteiro e um pedreiro, respectivamente.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Para Ustuth, não há registro de que tenha se tornado pedreiro em 20 Granito. Em 26 Granito 100 já aparece como Mason, e em 8 Hematita 100 consta a mudança de mason para stoneworker."
+   },
+   {
+    "trecho": "um pedreiro",
+    "rotulo": "sustentada",
+    "evidencia": "Ustuth Dîshmabdèg | masculino"
+   },
+   {
+    "trecho": "Em 20 Malaquita 100",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "seis novos anões",
+    "rotulo": "contradiz",
+    "evidencia": "A ficha registra sete novos moradores nessa data, eventos #79850, #79852, #79856, #79859, #79862, #79864 e #79866. O omitido é Mörul Rithzâmkol."
+   },
+   {
+    "trecho": "Rith Orsharushat",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Rith Orsharushat passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "ïteb Stinasën",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · ïteb Stinasën passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Deler Ebalurdim",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Deler Ebalurdim passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Sibrek Zanegònul",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Sibrek Zanegònul passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Sibrek Razkivish",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Sibrek Razkivish passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Ducim Inodtangak, chegaram à fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Ducim Inodtangak passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "aumentando o número de membros da comunidade anã",
+    "rotulo": "sustentada",
+    "evidencia": "Sete eventos de ingresso como settler em Närastesh em 20 Malaquita 100, de #79850 a #79866."
+   },
+   {
+    "trecho": "Muitos desses anões se destacaram por suas habilidades e contribuições para a fortaleza.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há registros de trabalhos, combates e mudanças de ofício, mas não uma avaliação coletiva de destaque desses imigrantes."
+   },
+   {
+    "trecho": "Em 28 Calcário 101, Zefon Inséleshtân mudou-se para a posição de administrador",
+    "rotulo": "sustentada",
+    "evidencia": "28 Calcário 101 · Zefon Inséleshtân trocou de ofício: bard → administrator"
+   },
+   {
+    "trecho": "administrador",
+    "rotulo": "contradiz",
+    "evidencia": "Zefon Inséleshtân | feminino | ano 57 | viva. A narrativa emprega o masculino para a personagem."
+   },
+   {
+    "trecho": "mas logo após trocou novamente para a de bardo",
+    "rotulo": "sustentada",
+    "evidencia": "28 Calcário 101 · Zefon Inséleshtân trocou de ofício: administrator → bard"
+   },
+   {
+    "trecho": "bardo",
+    "rotulo": "contradiz",
+    "evidencia": "Zefon Inséleshtân | feminino | ano 57 | viva. O ofício está correto, mas a designação está no masculino."
+   },
+   {
+    "trecho": "Cog Roldethasmel",
+    "rotulo": "sustentada",
+    "evidencia": "17 Arenito 101 · Cog Roldethasmel has become a Recruit."
+   },
+   {
+    "trecho": "Deler Ebalurdim",
+    "rotulo": "sustentada",
+    "evidencia": "17 Arenito 101 · Deler Ebalurdim has become a Hammerdwarf."
+   },
+   {
+    "trecho": "Mörul Rithzâmkol",
+    "rotulo": "sustentada",
+    "evidencia": "17 Arenito 101 · Mörul Rithzâmkol has become a Macedwarf."
+   },
+   {
+    "trecho": "Erib Melbililir também mudaram-se para novas posições",
+    "rotulo": "sustentada",
+    "evidencia": "17 Arenito 101 · Erib Melbililir has become a Axedwarf."
+   },
+   {
+    "trecho": "destacando-se como membros importantes da comunidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os registros confirmam as mudanças profissionais, mas não atribuem importância especial ao conjunto desses quatro membros."
+   },
+   {
+    "trecho": "Em 3 Felsito 102",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Some migrants have arrived."
+   },
+   {
+    "trecho": "24 novos anões",
+    "rotulo": "contradiz",
+    "evidencia": "A linha do tempo registra 27 novos moradores em 3 Felsito 102, de Stukos Imushgusgash (#82595) a Endok Subetmörul (#82655)."
+   },
+   {
+    "trecho": "Stukos Imushgusgash",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Stukos Imushgusgash passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Sigun Afeneral",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Sigun Afeneral passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Endok Engigstukos",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Endok Engigstukos passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Avuz Astmemad",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Avuz Astmemad passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Mörul Koletas",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Mörul Koletas passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Avuz Nebélobok",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Avuz Nebélobok passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Avuz Thoblek",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Avuz Thoblek passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Kikrost Dumatdetes",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Kikrost Dumatdetes passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Onol Etostled, chegaram à fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Onol Etostled passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "aumentando ainda mais a comunidade anã",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Some migrants have arrived. A data contém 27 novos registros de settler."
+   },
+   {
+    "trecho": "Em 14 Felsito 102, Stinthäd ïteblanggud voltou como fantasma",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "assombrando a fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Mûthkat Ushulducim também mudou-se para Rimtar Umstiz",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra ingresso em um cargo de Rimtar Umstiz, não uma mudança de residência para esse lugar. Mûthkat tornou-se morador de Närastesh em 6 Arenito 100."
+   },
+   {
+    "trecho": "como líder de milícia",
+    "rotulo": "sustentada",
+    "evidencia": "14 Galena 101 · Mûthkat Ushulducim entrou em Rimtar Umstiz como position (militia commander)"
+   },
+   {
+    "trecho": "Mûthkat Ushulducim também mudou-se para Rimtar Umstiz como líder de milícia",
+    "rotulo": "contradiz",
+    "evidencia": "14 Galena 101 · Mûthkat Ushulducim entrou em Rimtar Umstiz como position (militia commander). A nomeação ocorreu antes do retorno de Stinthäd em 14 Felsito 102, não na sequência temporal sugerida."
+   },
+   {
+    "trecho": "a fortaleza recebeu mais novos membros",
+    "rotulo": "sustentada",
+    "evidencia": "4 Malaquita 102 · Some migrants have arrived."
+   },
+   {
+    "trecho": "Doren Usânavuz",
+    "rotulo": "sustentada",
+    "evidencia": "4 Malaquita 102 · Doren Usânavuz passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Olon Likotbål",
+    "rotulo": "sustentada",
+    "evidencia": "4 Malaquita 102 · Olon Likotbål passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Avuz Dalzatlorbam",
+    "rotulo": "sustentada",
+    "evidencia": "4 Malaquita 102 · Avuz Dalzatlorbam passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "A comunidade anã de Närastesh é diversificada",
+    "rotulo": "sustentada",
+    "evidencia": "A tabela de pessoas registra diferentes idades e ofícios, entre eles Miner, Surgeon, Potter, Weaver, Scholar, Cook e Weaponsmith."
+   },
+   {
+    "trecho": "em constante evolução",
+    "rotulo": "sustentada",
+    "evidencia": "A linha do tempo registra sucessivas chegadas de moradores, mudanças de ofício, nomeações e a criação de uma nova entidade entre os anos 100 e 103."
+   },
+   {
+    "trecho": "com membros que trazem consigo habilidades e expertise únicas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra profissões e níveis de habilidade, mas não estabelece que essas capacidades sejam únicas."
+   },
+   {
+    "trecho": "A fortaleza tem sido um lar para muitos anões ao longo dos anos",
+    "rotulo": "sustentada",
+    "evidencia": "Membros com figura histórica: 109 (84 pessoas, 25 animais). Há registros de moradores desde 15 Granito 100 até 2 Ardósia 103."
+   },
+   {
+    "trecho": "sua história está repleta de conquistas e contribuições importantes",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há realizações documentadas, como obras-primas e um artefato, mas a importância atribuída ao conjunto é uma avaliação do narrador."
+   },
+   {
+    "trecho": "abriga muitos artefatos",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha confirma explicitamente que Atulegdoth foi guardado na fortaleza, mas não confirma a presença de muitos artefatos. Obras-primas e imagens não equivalem necessariamente a artefatos."
+   },
+   {
+    "trecho": "obras escritas",
+    "rotulo": "sustentada",
+    "evidencia": "Obras escritas (372)"
+   },
+   {
+    "trecho": "a obra \"Do You Know Animal Diets?\"",
+    "rotulo": "sustentada",
+    "evidencia": "exemplar na fortaleza: «Do You Know Animal Diets? (red tourmaline-bound codex)»"
+   },
+   {
+    "trecho": "de Ada Dimatieÿi",
+    "rotulo": "sustentada",
+    "evidencia": "Ada Dimatieÿi (elf) — \"Do You Know Animal Diets?\" — manual"
+   },
+   {
+    "trecho": "a obra \"Start Your Day With the Elves\"",
+    "rotulo": "sustentada",
+    "evidencia": "exemplar na fortaleza: «Start Your Day With the Elves (mudstone-bound codex)»"
+   },
+   {
+    "trecho": "de Irene Alinonidela",
+    "rotulo": "contradiz",
+    "evidencia": "Amala Odalimili (elf) — \"Start Your Day With the Elves\". Irene Alinonidela é autora de \"Start Your Day With the Elf\", no singular."
+   },
+   {
+    "trecho": "Essas obras escritas oferecem insights valiosos sobre a natureza",
+    "rotulo": "nao_aparece",
+    "evidencia": "O título do primeiro manual remete à alimentação animal, mas a ficha não contém o texto das obras nem uma avaliação de seu valor."
+   },
+   {
+    "trecho": "a ciência",
+    "rotulo": "nao_aparece",
+    "evidencia": "O jogo não guarda o texto das obras: só título, tipo, forma, tons e assuntos. Não há confirmação desse conteúdo científico nas duas obras citadas."
+   },
+   {
+    "trecho": "a cultura anã",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhuma das duas obras citadas tem a cultura anã registrada como assunto. O segundo ensaio trata de um acontecimento da vida da elfa Amala Odalimili."
+   },
+   {
+    "trecho": "a comunidade anã de Närastesh está conectada a outras comunidades e regiões",
+    "rotulo": "sustentada",
+    "evidencia": "14 Granito 103 · A elven caravan from Rathè Ethóca has arrived."
+   },
+   {
+    "trecho": "como a de Dalzatdastot",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "com quem tem relações comerciais",
+    "rotulo": "sustentada",
+    "evidencia": "24 Arenito 101 · caravana de Dalzatdastot negociou com Rimtar Umstiz (valor 26805 → 26925)"
+   },
+   {
+    "trecho": "e de amizade",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra fundação, contatos diplomáticos e comércio, mas não declara uma relação de amizade."
+   },
+   {
+    "trecho": "A fortaleza também recebe visitantes",
+    "rotulo": "sustentada",
+    "evidencia": "12 Calcário 100 · The outpost liaison Mûthkat Koltinöth from Dalzatdastot has arrived."
+   },
+   {
+    "trecho": "e exploradores",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de chegada de exploradores."
+   },
+   {
+    "trecho": "que são recebidos com abertura e hospitalidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de uma atitude geral de abertura e hospitalidade perante visitantes ou exploradores."
+   },
+   {
+    "trecho": "Närastesh é uma fortaleza anã",
+    "rotulo": "sustentada",
+    "evidencia": "A Dwarven Outpost: You have arrived."
+   },
+   {
+    "trecho": "em constante evolução",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 103 · Some migrants have arrived; 5 Ardósia 103 · Momuz Duthalnil, Cook has given birth to a girl."
+   },
+   {
+    "trecho": "com uma comunidade diversificada",
+    "rotulo": "sustentada",
+    "evidencia": "A seção Pessoas da fortaleza registra moradores de diferentes idades, sexos e profissões."
+   },
+   {
+    "trecho": "um passado cheio de conquistas e contribuições importantes",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os registros documentam realizações, mas não apresentam essa avaliação geral de importância."
+   },
+   {
+    "trecho": "A fortaleza continua a ser um lar para muitos anões",
+    "rotulo": "sustentada",
+    "evidencia": "Membros com figura histórica: 109 (84 pessoas, 25 animais). A tabela de pessoas registra apenas três mortes."
+   },
+   {
+    "trecho": "oferecendo oportunidades para crescimento e desenvolvimento",
+    "rotulo": "nao_aparece",
+    "evidencia": "Existem mudanças profissionais e avanços individuais registrados, mas não há uma caracterização geral das oportunidades oferecidas pela fortaleza."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "Zefon Inséleshtân foi nomeado líder de uma expedição para Rimtar Umstiz",
+    "explicacao": "Transforma o ingresso em um cargo de Rimtar Umstiz na liderança de uma expedição com esse destino, que não está registrada."
+   },
+   {
+    "trecho": "Nil Inoloddom e Ustuth Dîshmabdèg começaram a desenvolver habilidades específicas, tornando-se um carpinteiro e um pedreiro, respectivamente.",
+    "explicacao": "Inventa o início de um processo de aprendizado e sua ligação com as mudanças profissionais. A carpintaria registrada é de Melbil, não de Nil."
+   },
+   {
+    "trecho": "Muitos desses anões se destacaram por suas habilidades e contribuições para a fortaleza.",
+    "explicacao": "Atribui o suposto destaque coletivo às habilidades e contribuições dos imigrantes sem registro dessa avaliação."
+   },
+   {
+    "trecho": "Cog Roldethasmel, Deler Ebalurdim, Mörul Rithzâmkol e Erib Melbililir também mudaram-se para novas posições, destacando-se como membros importantes da comunidade.",
+    "explicacao": "Associa as mudanças de função a uma importância comunitária não documentada."
+   },
+   {
+    "trecho": "Mûthkat Ushulducim também mudou-se para Rimtar Umstiz como líder de milícia",
+    "explicacao": "Atribui a Mûthkat uma mudança de residência que não consta na ficha; o registro é de nomeação para um cargo."
+   },
+   {
+    "trecho": "a obra \"Start Your Day With the Elves\", de Irene Alinonidela",
+    "explicacao": "Atribui a Irene a autoria de uma obra escrita por Amala Odalimili."
+   },
+   {
+    "trecho": "com quem tem relações comerciais e de amizade",
+    "explicacao": "Acrescenta uma relação de amizade aos contatos comerciais documentados."
+   },
+   {
+    "trecho": "que são recebidos com abertura e hospitalidade",
+    "explicacao": "Atribui aos moradores uma atitude de acolhimento não registrada pelo jogo."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "O texto apresenta parte da cronologia e identifica corretamente muitos moradores, mas funciona principalmente como uma enumeração de chegadas e cargos. A aparição do fantasma é mencionada sem desenvolver a morte da personagem ou suas consequências, desperdiçando uma oportunidade dramática. Erros de datas, contagens, profissões e autoria, além de generalizações elogiosas sem respaldo, comprometem a fidelidade."
+ }
+}

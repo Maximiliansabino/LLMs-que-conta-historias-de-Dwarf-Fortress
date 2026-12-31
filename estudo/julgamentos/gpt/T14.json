@@ -1,0 +1,600 @@
+{
+ "juiz": "gpt",
+ "modelo": "gpt-6.3-astra",
+ "codigo": "T14",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 2,
+   "coerencia_2": 5,
+   "engajamento_1": 1,
+   "engajamento_2": 1,
+   "empatia_1": 1,
+   "empatia_2": 2,
+   "surpresa_1": 3,
+   "surpresa_2": 1,
+   "drama_1": 1,
+   "drama_2": 2,
+   "clareza_1": 3,
+   "clareza_2": 2
+  },
+  "historia_ou_relatorio": 1,
+  "afirmacoes": [
+   {
+    "trecho": "A fortaleza de Närastesh foi fundada",
+    "rotulo": "sustentada",
+    "evidencia": "Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "em 1 Granito 100",
+    "rotulo": "sustentada",
+    "evidencia": "Fundação:  1 Granito 100"
+   },
+   {
+    "trecho": "por Dalzatdastot",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "ela passou por várias mudanças e eventos",
+    "rotulo": "sustentada",
+    "evidencia": "Eventos do mundo examinados: 66672; ligados à fortaleza ou a seus membros: 316"
+   },
+   {
+    "trecho": "a chegada de novos membros",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "mudanças de ofício",
+    "rotulo": "sustentada",
+    "evidencia": "9 Felsito 100 · Melbil Umaravuz trocou de ofício: woodworker → carpenter"
+   },
+   {
+    "trecho": "a criação de obras escritas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha relaciona 372 obras escritas com exemplares na fortaleza, mas não registra sua criação em Närastesh."
+   },
+   {
+    "trecho": "a criação de obras escritas e artefatos",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)"
+   },
+   {
+    "trecho": "No início, a fortaleza era liderada por Dalzatdastot",
+    "rotulo": "contradiz",
+    "evidencia": "15 Granito 100 · Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader)"
+   },
+   {
+    "trecho": "que fundou a fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "foi o seu primeiro líder",
+    "rotulo": "contradiz",
+    "evidencia": "A primeira liderança registrada é de Zefon Inséleshtân: 15 Granito 100 · Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader)."
+   },
+   {
+    "trecho": "Em 15 Granito 100, Reg Urrïthdoren",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Reg Urrïthdoren passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Nil Inoloddom se juntaram à fortaleza como novos membros",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Nil Inoloddom passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Em seguida, outros membros se juntaram",
+    "rotulo": "sustentada",
+    "evidencia": "Os eventos #78925, #78927, #78929 e #78931 aparecem depois dos registros de Reg e Nil, todos em 15 Granito 100."
+   },
+   {
+    "trecho": "Melbil Umaravuz",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Melbil Umaravuz passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Kogan Raltagùz",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Kogan Raltagùz passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Cog Roldethasmel",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Cog Roldethasmel passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Ustuth Dîshmabdèg",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Ustuth Dîshmabdèg passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "A fortaleza passou por várias mudanças e eventos ao longo dos anos.",
+    "rotulo": "sustentada",
+    "evidencia": "A linha do tempo registra acontecimentos de 1 Granito 100 a 1 Felsito 103."
+   },
+   {
+    "trecho": "Em 20 Malaquita 100, Rith Orsharushat",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Rith Orsharushat passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "ïteb Stinasën se juntaram à fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · ïteb Stinasën passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Nil Inoloddom mudou de ofício de farmer para clerk",
+    "rotulo": "sustentada",
+    "evidencia": "Nil Inoloddom trocou de ofício: farmer → clerk"
+   },
+   {
+    "trecho": "Em 24 Malaquita 100, Nil Inoloddom mudou de ofício",
+    "rotulo": "contradiz",
+    "evidencia": "20 Calcário 100 · Nil Inoloddom trocou de ofício: farmer → clerk"
+   },
+   {
+    "trecho": "Em 15 Calcário 100, o aviso \"Lida Abitira, Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não existe esse aviso. Em 15 Calcário 100 consta apenas: Stray Dog (Tame) has given birth to puppies."
+   },
+   {
+    "trecho": "Lida Abitira, Tavern Keeper",
+    "rotulo": "nao_aparece",
+    "evidencia": "Lida Abitira aparece como autora elfa de \"The Alchemical Rips and Knife\", não como integrante ou tavern keeper da fortaleza."
+   },
+   {
+    "trecho": "Lida Abitira, Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de tentativa de recuperação ou de uma taverna de Lida."
+   },
+   {
+    "trecho": "Em 17 Calcário 100, o aviso \"Stukos Imushgusgash, Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "3 Felsito 102 · Stukos Imushgusgash passou a ser settler em Närastesh. A chegada ocorreu quase dois anos depois do suposto aviso."
+   },
+   {
+    "trecho": "Stukos Imushgusgash, Tavern Keeper",
+    "rotulo": "contradiz",
+    "evidencia": "Stukos Imushgusgash | feminino | ano 61 | viva | Papermaker"
+   },
+   {
+    "trecho": "Stukos Imushgusgash, Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de recuperação ou de uma taverna de Stukos."
+   },
+   {
+    "trecho": "Em 20 Granito 101, o aviso \"Sibrek Razkivish, Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento. Não há o aviso citado em 20 Granito."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Tavern Keeper",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish | feminino | ano 61 | 9 Granito 101, afogamento | Tavern Keeper"
+   },
+   {
+    "trecho": "Sibrek Razkivish, Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "rotulo": "contradiz",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento. Seu retorno como fantasma só ocorreu em 9 Hematita 101."
+   },
+   {
+    "trecho": "Em 14 Galena 101, o aviso \"Mûthkat Ushulducim, militia commander, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Em 14 Galena há um evento de nomeação, não o aviso citado. O aviso de nomeação é de 26 Galena."
+   },
+   {
+    "trecho": "Mûthkat Ushulducim, militia commander",
+    "rotulo": "sustentada",
+    "evidencia": "14 Galena 101 · Mûthkat Ushulducim entrou em Rimtar Umstiz como position (militia commander)"
+   },
+   {
+    "trecho": "Mûthkat Ushulducim, militia commander, está tentando fazer uma recuperação em sua unidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não existe registro de tentativa de recuperação em sua unidade."
+   },
+   {
+    "trecho": "Em 20 Calcário 101, o aviso \"Sibrek Razkivish, Ghostly Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "A lista de avisos não contém essa mensagem em 20 Calcário 101."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Ghostly Tavern Keeper",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Sibrek Razkivish, Ghostly Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra a assombração, mas nenhuma tentativa de recuperação na taverna."
+   },
+   {
+    "trecho": "Em 28 Calcário 101, o aviso \"Zefon Inséleshtân, administrator, está tentando fazer uma recuperação em seu cargo\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Na data há eventos de mudança de ofício de Zefon, mas não esse aviso."
+   },
+   {
+    "trecho": "Zefon Inséleshtân, administrator",
+    "rotulo": "sustentada",
+    "evidencia": "28 Calcário 101 · Zefon Inséleshtân trocou de ofício: bard → administrator"
+   },
+   {
+    "trecho": "Zefon Inséleshtân, administrator, está tentando fazer uma recuperação em seu cargo",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra outra mudança no mesmo dia, administrator → bard, sem mencionar recuperação."
+   },
+   {
+    "trecho": "Em 17 Arenito 101, o aviso \"Cog Roldethasmel, Recruit, está tentando fazer uma recuperação em seu cargo\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso registrado é: 17 Arenito 101 · Cog Roldethasmel has become a Recruit."
+   },
+   {
+    "trecho": "Cog Roldethasmel, Recruit",
+    "rotulo": "sustentada",
+    "evidencia": "17 Arenito 101 · Cog Roldethasmel has become a Recruit."
+   },
+   {
+    "trecho": "Cog Roldethasmel, Recruit, está tentando fazer uma recuperação em seu cargo",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há tentativa de recuperação registrada para Cog nessa ocasião."
+   },
+   {
+    "trecho": "Em 17 Arenito 101, o aviso \"Deler Ebalurdim, Hammerdwarf, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso registrado é: 17 Arenito 101 · Deler Ebalurdim has become a Hammerdwarf."
+   },
+   {
+    "trecho": "Deler Ebalurdim, Hammerdwarf",
+    "rotulo": "sustentada",
+    "evidencia": "17 Arenito 101 · Deler Ebalurdim has become a Hammerdwarf."
+   },
+   {
+    "trecho": "Deler Ebalurdim, Hammerdwarf, está tentando fazer uma recuperação em sua unidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhuma recuperação de Deler em sua unidade foi registrada."
+   },
+   {
+    "trecho": "Em 24 Arenito 101, o aviso \"Kogan Raltagùz, miner, está tentando fazer uma recuperação em sua mina\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso de Kogan nessa data é: Kogan Raltagùz, Miner cancels Pit/pond Stray Goose (Tame): Inappropriate building."
+   },
+   {
+    "trecho": "Kogan Raltagùz, miner",
+    "rotulo": "sustentada",
+    "evidencia": "24 Malaquita 100 · Kogan Raltagùz has become a Miner."
+   },
+   {
+    "trecho": "Kogan Raltagùz, miner, está tentando fazer uma recuperação em sua mina",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de uma tentativa de recuperação em uma mina de Kogan."
+   },
+   {
+    "trecho": "Em 9 Madeira 101, o aviso \"Rith Orsharushat, Swordsdwarf, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha contém avisos sobre Rith tornar-se espadachim, combater um kea e comentar seu desempenho, mas não essa mensagem."
+   },
+   {
+    "trecho": "Rith Orsharushat, Swordsdwarf",
+    "rotulo": "sustentada",
+    "evidencia": "9 Madeira 101 · Rith Orsharushat has become a Swordsdwarf."
+   },
+   {
+    "trecho": "Rith Orsharushat, Swordsdwarf, está tentando fazer uma recuperação em sua unidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de tentativa de recuperação de Rith em sua unidade."
+   },
+   {
+    "trecho": "Em 1 Felsito 102, Ustuth Dîshmabdèg mudou de ofício",
+    "rotulo": "sustentada",
+    "evidencia": "1 Felsito 102 · Ustuth Dîshmabdèg trocou de ofício: stoneworker → dancer"
+   },
+   {
+    "trecho": "de stoneworker",
+    "rotulo": "sustentada",
+    "evidencia": "Ustuth Dîshmabdèg trocou de ofício: stoneworker → dancer"
+   },
+   {
+    "trecho": "para dancer",
+    "rotulo": "sustentada",
+    "evidencia": "Ustuth Dîshmabdèg trocou de ofício: stoneworker → dancer"
+   },
+   {
+    "trecho": "Em 3 Felsito 102, Stukos Imushgusgash",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Stukos Imushgusgash passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "outros 24 membros se juntaram à fortaleza",
+    "rotulo": "contradiz",
+    "evidencia": "A linha do tempo de 3 Felsito 102 contém 27 novos membros, de Stukos Imushgusgash (#82595) a Endok Subetmörul (#82655), portanto outros 26."
+   },
+   {
+    "trecho": "Em 14 Felsito 102, Stinthäd ïteblanggud voltou como fantasma.",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "Em 17 Felsito 102, o aviso \"Mörul Stinthädurrïth, Doe Rabbit, está tentando fazer uma recuperação em sua criação\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso registrado é: 17 Felsito 102 · Mörul Stinthädurrïth has grown to become a Doe Rabbit."
+   },
+   {
+    "trecho": "Mörul Stinthädurrïth, Doe Rabbit",
+    "rotulo": "sustentada",
+    "evidencia": "17 Felsito 102 · Mörul Stinthädurrïth has grown to become a Doe Rabbit."
+   },
+   {
+    "trecho": "Mörul Stinthädurrïth, Doe Rabbit, está tentando fazer uma recuperação em sua criação",
+    "rotulo": "nao_aparece",
+    "evidencia": "O registro trata do crescimento da coelha, não de uma recuperação."
+   },
+   {
+    "trecho": "Em 28 Hematita 102, o aviso \"A seção da caverna colapsou\" foi recebido.",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "Em 4 Malaquita 102, Doren Usânavuz",
+    "rotulo": "sustentada",
+    "evidencia": "4 Malaquita 102 · Doren Usânavuz passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "outros 14 membros se juntaram à fortaleza",
+    "rotulo": "contradiz",
+    "evidencia": "Em 4 Malaquita 102 há 12 novos membros, de Doren Usânavuz (#82833) a Led ònulód (#82857), portanto outros 11."
+   },
+   {
+    "trecho": "Em 3 Galena 102, o aviso \"Sibrek Razkivish, Ghostly Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso registrado é: 3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Ghostly Tavern Keeper",
+    "rotulo": "sustentada",
+    "evidencia": "3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Ghostly Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso relata a descoberta da morte por afogamento, sem mencionar recuperação na taverna."
+   },
+   {
+    "trecho": "Em 4 Galena 102, o aviso \"Stinthäd ïteblanggud, Ghostly Furnace Operator, foi posto para descansar\" foi recebido.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has been put to rest."
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud, Ghostly Furnace Operator",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "foi posto para descansar",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud foi posto para descansar (memorial)"
+   },
+   {
+    "trecho": "Em 24 Galena 102, o aviso \"Kosoth Kastariden, Weaponsmith, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os avisos registrados são: Kosoth Kastariden, Weaponsmith is taken by a fey mood! e Kosoth Kastariden has claimed a Metalsmith's Forge."
+   },
+   {
+    "trecho": "Kosoth Kastariden, Weaponsmith",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden, Weaponsmith is taken by a fey mood!"
+   },
+   {
+    "trecho": "Kosoth Kastariden, Weaponsmith, está tentando fazer uma recuperação em sua unidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhuma recuperação ou participação de Kosoth em uma unidade é registrada."
+   },
+   {
+    "trecho": "Em 26 Galena 102, o aviso \"Cog Roldethasmel, Axedwarf, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso de Cog nessa data é: Cog Roldethasmel, Axedwarf: So easily broken... This doesn't scare me."
+   },
+   {
+    "trecho": "Cog Roldethasmel, Axedwarf",
+    "rotulo": "sustentada",
+    "evidencia": "24 Madeira 101 · Cog Roldethasmel has become a Axedwarf."
+   },
+   {
+    "trecho": "Cog Roldethasmel, Axedwarf, está tentando fazer uma recuperação em sua unidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os registros mostram um combate contra um urso-negro, sem tentativa de recuperação na unidade."
+   },
+   {
+    "trecho": "Em 2 Calcário 102, o aviso \"Meng Nîleskonos, Cavy Boar, está tentando fazer uma recuperação em sua criação\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso registrado é: 2 Calcário 102 · Meng Nîleskonos has grown to become a Cavy Boar."
+   },
+   {
+    "trecho": "Meng Nîleskonos, Cavy Boar",
+    "rotulo": "sustentada",
+    "evidencia": "2 Calcário 102 · Meng Nîleskonos has grown to become a Cavy Boar."
+   },
+   {
+    "trecho": "Meng Nîleskonos, Cavy Boar, está tentando fazer uma recuperação em sua criação",
+    "rotulo": "nao_aparece",
+    "evidencia": "O registro trata do crescimento do animal, não de recuperação."
+   },
+   {
+    "trecho": "Em 4 Calcário 102, o aviso \"Endok Subetmörul, militia captain, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra a nomeação de Endok como evento #83054, mas não contém o suposto aviso."
+   },
+   {
+    "trecho": "Endok Subetmörul, militia captain",
+    "rotulo": "sustentada",
+    "evidencia": "4 Calcário 102 · Endok Subetmörul entrou em Rimtar Umstiz como position (militia captain)"
+   },
+   {
+    "trecho": "Endok Subetmörul, militia captain, está tentando fazer uma recuperação em sua unidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhuma tentativa de recuperação de Endok em sua unidade foi registrada."
+   },
+   {
+    "trecho": "A caravana de elfos de Rathè Ethóca chegou",
+    "rotulo": "sustentada",
+    "evidencia": "14 Granito 103 · A elven caravan from Rathè Ethóca has arrived. Overall trade sentiments are cautious."
+   },
+   {
+    "trecho": "Em 14 Galena 103",
+    "rotulo": "contradiz",
+    "evidencia": "14 Granito 103 · A elven caravan from Rathè Ethóca has arrived. A data atual no jogo é 2 Felsito 103, anterior a Galena."
+   },
+   {
+    "trecho": "Em 2 Ardósia 103, Zefon Lunkivish",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 103 · Zefon Lunkivish passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "outros 8 membros se juntaram à fortaleza",
+    "rotulo": "contradiz",
+    "evidencia": "Em 2 Ardósia 103 há 19 novos membros, de Zefon Lunkivish (#83690) a Ineth Rîsenthibam (#83729), portanto outros 18."
+   },
+   {
+    "trecho": "Em 14 Felsito 103, o aviso \"Id Kivishsinsot, Guineahen, está tentando fazer uma recuperação em sua criação\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "A data atual no jogo é 2 Felsito 103. O aviso existente é de 1 Felsito 103: Id Kivishsinsot has grown to become a Guineahen."
+   },
+   {
+    "trecho": "Id Kivishsinsot, Guineahen",
+    "rotulo": "sustentada",
+    "evidencia": "1 Felsito 103 · Id Kivishsinsot has grown to become a Guineahen."
+   },
+   {
+    "trecho": "Id Kivishsinsot, Guineahen, está tentando fazer uma recuperação em sua criação",
+    "rotulo": "nao_aparece",
+    "evidencia": "O registro trata do crescimento da ave e não menciona recuperação."
+   },
+   {
+    "trecho": "A fortaleza de Närastesh passou por muitos eventos ao longo dos anos",
+    "rotulo": "sustentada",
+    "evidencia": "Eventos do mundo examinados: 66672; ligados à fortaleza ou a seus membros: 316"
+   },
+   {
+    "trecho": "a chegada de novos membros",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 103 · Some migrants have arrived."
+   },
+   {
+    "trecho": "mudanças de ofício",
+    "rotulo": "sustentada",
+    "evidencia": "28 Obsidiana 102 · ïteb Stinasën trocou de ofício: stonecutter → miner"
+   },
+   {
+    "trecho": "a criação de obras escritas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há exemplares de obras escritas na fortaleza, mas sua produção local não é registrada."
+   },
+   {
+    "trecho": "a criação de obras escritas e artefatos",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)"
+   },
+   {
+    "trecho": "a morte de membros",
+    "rotulo": "sustentada",
+    "evidencia": "Stinthäd ïteblanggud morreu: afogamento; Sibrek Razkivish morreu: afogamento; Kosoth Kastariden morreu: sede."
+   },
+   {
+    "trecho": "a criação de fantasmas",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt); 14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "a fortaleza continua a existir",
+    "rotulo": "sustentada",
+    "evidencia": "Versão do jogo: v0.53.17 win64 STEAM; data atual no jogo:  2 Felsito 103"
+   },
+   {
+    "trecho": "e a crescer, com novos membros se juntando",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 103 · Some migrants have arrived."
+   },
+   {
+    "trecho": "eventos acontecendo ao longo do tempo",
+    "rotulo": "sustentada",
+    "evidencia": "1 Felsito 103 · Id Kivishsinsot has grown to become a Guineahen."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "a fortaleza era liderada por Dalzatdastot",
+    "explicacao": "Atribui a liderança à entidade fundadora, embora Zefon seja a primeira líder registrada."
+   },
+   {
+    "trecho": "Lida Abitira, Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "explicacao": "Inventa uma ação e uma intenção para uma autora elfa sem atuação registrada na fortaleza."
+   },
+   {
+    "trecho": "Stukos Imushgusgash, Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "explicacao": "Atribui uma tentativa de recuperação a Stukos antes de sua chegada."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "explicacao": "Atribui uma ação a Sibrek depois de sua morte e antes de seu retorno como fantasma."
+   },
+   {
+    "trecho": "Mûthkat Ushulducim, militia commander, está tentando fazer uma recuperação em sua unidade",
+    "explicacao": "Transforma uma nomeação militar em uma tentativa de recuperação não registrada."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Ghostly Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "explicacao": "Em 20 Calcário 101, atribui ao fantasma uma intenção que a ficha não registra."
+   },
+   {
+    "trecho": "Zefon Inséleshtân, administrator, está tentando fazer uma recuperação em seu cargo",
+    "explicacao": "Atribui uma tentativa de recuperação a Zefon sem respaldo nas mudanças de ofício."
+   },
+   {
+    "trecho": "Cog Roldethasmel, Recruit, está tentando fazer uma recuperação em seu cargo",
+    "explicacao": "O registro descreve o ingresso como recruta, não uma tentativa de recuperação."
+   },
+   {
+    "trecho": "Deler Ebalurdim, Hammerdwarf, está tentando fazer uma recuperação em sua unidade",
+    "explicacao": "Inventa uma ação além da mudança de função militar."
+   },
+   {
+    "trecho": "Kogan Raltagùz, miner, está tentando fazer uma recuperação em sua mina",
+    "explicacao": "Atribui uma tentativa de recuperação na mina sem registro correspondente."
+   },
+   {
+    "trecho": "Rith Orsharushat, Swordsdwarf, está tentando fazer uma recuperação em sua unidade",
+    "explicacao": "Os registros de combate e aperfeiçoamento de Rith não mencionam essa intenção."
+   },
+   {
+    "trecho": "Mörul Stinthädurrïth, Doe Rabbit, está tentando fazer uma recuperação em sua criação",
+    "explicacao": "Atribui à coelha uma tentativa de recuperação quando a ficha registra apenas seu crescimento."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Ghostly Tavern Keeper, está tentando fazer uma recuperação em seu taverna",
+    "explicacao": "Em 3 Galena 102, substitui a descoberta da morte por uma ação não registrada do fantasma."
+   },
+   {
+    "trecho": "Kosoth Kastariden, Weaponsmith, está tentando fazer uma recuperação em sua unidade",
+    "explicacao": "Atribui uma intenção de recuperação a Kosoth quando ele entrou em humor feérico e reivindicou uma forja."
+   },
+   {
+    "trecho": "Cog Roldethasmel, Axedwarf, está tentando fazer uma recuperação em sua unidade",
+    "explicacao": "A ficha registra combate contra um urso-negro, não essa tentativa."
+   },
+   {
+    "trecho": "Meng Nîleskonos, Cavy Boar, está tentando fazer uma recuperação em sua criação",
+    "explicacao": "Converte o crescimento do animal em uma ação intencional sem respaldo."
+   },
+   {
+    "trecho": "Endok Subetmörul, militia captain, está tentando fazer uma recuperação em sua unidade",
+    "explicacao": "A ficha registra sua nomeação, mas não uma tentativa de recuperação."
+   },
+   {
+    "trecho": "Id Kivishsinsot, Guineahen, está tentando fazer uma recuperação em sua criação",
+    "explicacao": "Inventa uma tentativa de recuperação da ave a partir de um aviso de crescimento."
+   }
+  ],
+  "confianca": 1,
+  "comentario": "A sequência de datas facilita parcialmente o acompanhamento, mas a repetição de avisos inventados torna o texto monótono e pouco compreensível. Os acontecimentos mais dramáticos, como os afogamentos e as assombrações, recebem pouco desenvolvimento. Há diversos erros de datas, contagens e atribuições, comprometendo gravemente a fidelidade aos registros."
+ }
+}

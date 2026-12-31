@@ -1,0 +1,401 @@
+{
+ "juiz": "gpt",
+ "modelo": "gpt-6.3-astra",
+ "codigo": "T22",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 3,
+   "coerencia_2": 4,
+   "engajamento_1": 2,
+   "engajamento_2": 2,
+   "empatia_1": 1,
+   "empatia_2": 2,
+   "surpresa_1": 1,
+   "surpresa_2": 1,
+   "drama_1": 2,
+   "drama_2": 1,
+   "clareza_1": 5,
+   "clareza_2": 6
+  },
+  "historia_ou_relatorio": 3,
+  "afirmacoes": [
+   {
+    "trecho": "Närastesh, \"Rawcudgel\"",
+    "rotulo": "sustentada",
+    "evidencia": "História de Närastesh (\"Rawcudgel\") — extraída do save"
+   },
+   {
+    "trecho": "No começo de um novo capítulo na história dos anões",
+    "rotulo": "sustentada",
+    "evidencia": "A new chapter of dwarven history begins here at this place, Närastesh, \"Rawcudgel\"."
+   },
+   {
+    "trecho": "uma delegação de sete anões",
+    "rotulo": "sustentada",
+    "evidencia": "Your party of seven is to make an outpost for the glory of all of Dalzatdastot."
+   },
+   {
+    "trecho": "liderada por Ustuth Dîshmabdèg",
+    "rotulo": "contradiz",
+    "evidencia": "15 Granito 100 · Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader)"
+   },
+   {
+    "trecho": "chega à fronteira da vastidão desconhecida",
+    "rotulo": "sustentada",
+    "evidencia": "After a journey from the Mountainhomes into the forbidding wilderness beyond, your harsh trek has finally ended."
+   },
+   {
+    "trecho": "após uma longa jornada",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso caracteriza a jornada como difícil, mas não informa sua duração ou distância."
+   },
+   {
+    "trecho": "desde os Montanhas dos Anões",
+    "rotulo": "sustentada",
+    "evidencia": "After a journey from the Mountainhomes into the forbidding wilderness beyond"
+   },
+   {
+    "trecho": "Eles chegam em Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "A Dwarven Outpost: You have arrived. [...] A new chapter of dwarven history begins here at this place, Närastesh, \"Rawcudgel\"."
+   },
+   {
+    "trecho": "um local escolhido para estabelecer uma nova fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "o que será um marco importante na história da civilização anômica",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não estabelece a importância histórica futura da fortaleza para a civilização."
+   },
+   {
+    "trecho": "Com pouco suprimentos à disposição",
+    "rotulo": "sustentada",
+    "evidencia": "There are almost no supplies left"
+   },
+   {
+    "trecho": "os anões começam a trabalhar",
+    "rotulo": "sustentada",
+    "evidencia": "17 Granito 100 · You have struck limonite!"
+   },
+   {
+    "trecho": "trabalhar arduamente",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso inicial recomenda trabalho árduo, mas não registra a intensidade efetiva do trabalho dos anões."
+   },
+   {
+    "trecho": "para se estabelecer",
+    "rotulo": "sustentada",
+    "evidencia": "Your party of seven is to make an outpost for the glory of all of Dalzatdastot."
+   },
+   {
+    "trecho": "e sobreviver",
+    "rotulo": "sustentada",
+    "evidencia": "There are almost no supplies left, but with stout labor comes sustenance. Whether by bolt, plow or hook, provide for your dwarves."
+   },
+   {
+    "trecho": "Eles cavam a terra",
+    "rotulo": "sustentada",
+    "evidencia": "26 Granito 100 · Ustuth Dîshmabdèg, Mason cancels Carve downward staircase: Inappropriate dig square."
+   },
+   {
+    "trecho": "em busca de recursos valiosos",
+    "rotulo": "nao_aparece",
+    "evidencia": "As descobertas de recursos são registradas, mas não o propósito específico das escavações."
+   },
+   {
+    "trecho": "minerais",
+    "rotulo": "sustentada",
+    "evidencia": "20 Granito 100 · You have struck hematite!"
+   },
+   {
+    "trecho": "pedras preciosas",
+    "rotulo": "sustentada",
+    "evidencia": "28 Ardósia 100 · You have struck rose quartz!"
+   },
+   {
+    "trecho": "Närastesh logo se torna um centro de atividade",
+    "rotulo": "sustentada",
+    "evidencia": "23 Galena 100 · Make wooden chair (10) has been completed."
+   },
+   {
+    "trecho": "os anões trabalhando incansavelmente",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de trabalho ininterrupto ou de disposição incansável dos habitantes."
+   },
+   {
+    "trecho": "para construir suas casas",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso inicial recomenda escavar alojamentos, mas a ficha não registra a construção de casas."
+   },
+   {
+    "trecho": "canais",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · Kogan Raltagùz, Miner cancels Dig channel: Unconscious."
+   },
+   {
+    "trecho": "outros sistemas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra construções e mecanismos individuais, mas não especifica outros sistemas como os mencionados."
+   },
+   {
+    "trecho": "a fortaleza começa a crescer",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "e a se desenvolver",
+    "rotulo": "sustentada",
+    "evidencia": "19 Hematita 101 · Make rock mechanisms (10) has been completed."
+   },
+   {
+    "trecho": "Os anões criam novas profissões",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra mudanças de profissão, não a criação de profissões novas pelos anões."
+   },
+   {
+    "trecho": "e especialidades",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há registros de especialização profissional, mas não da criação de novas especialidades."
+   },
+   {
+    "trecho": "a comunidade começa a se organizar",
+    "rotulo": "sustentada",
+    "evidencia": "24 Granito 100 · Zefon Inséleshtân entrou em Rimtar Umstiz como position (manager)"
+   },
+   {
+    "trecho": "Eles também começam a desenvolver relações comerciais com outras civilizações",
+    "rotulo": "sustentada",
+    "evidencia": "20 Ardósia 103 · caravana de Rathè Ethóca negociou com Rimtar Umstiz (valor 9023 → 9023)"
+   },
+   {
+    "trecho": "incluindo a Guilda dos Dales",
+    "rotulo": "contradiz",
+    "evidencia": "19 Madeira 102 · The Guild of Dales, a farmers guild, has been established. A ficha identifica a guilda como organização estabelecida na fortaleza, não como outra civilização."
+   },
+   {
+    "trecho": "relações comerciais com outras civilizações, incluindo a Guilda dos Dales",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de negociação comercial com a Guilda dos Dales."
+   },
+   {
+    "trecho": "a Guilda dos Dales",
+    "rotulo": "sustentada",
+    "evidencia": "19 Madeira 102 · The Guild of Dales, a farmers guild, has been established."
+   },
+   {
+    "trecho": "uma guilda de agricultores",
+    "rotulo": "sustentada",
+    "evidencia": "The Guild of Dales, a farmers guild, has been established."
+   },
+   {
+    "trecho": "a vida em Närastesh não é apenas de trabalho e prosperidade",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento"
+   },
+   {
+    "trecho": "a presença de animais selvagens",
+    "rotulo": "sustentada",
+    "evidencia": "2 Pedra-da-lua 100 · Sibrek Razkivish, Tavern Keeper cancels Pen/pasture Stray Yak Bull (Tame): Interrupted by a wolf."
+   },
+   {
+    "trecho": "o perigo de acidentes",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "e doenças",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há ferimentos e sintomas após um desabamento, mas nenhuma doença identificada como ameaça à comunidade."
+   },
+   {
+    "trecho": "a comunidade começa a sofrer com a falta de liderança",
+    "rotulo": "contradiz",
+    "evidencia": "15 Granito 100 · Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader). Em 4 Calcário 102, Mörul Koletas, Weaver has been elected mayor."
+   },
+   {
+    "trecho": "a ausência de um governo eficaz",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra cargos administrativos, eleição e decisões governamentais, mas não avalia a eficácia do governo."
+   },
+   {
+    "trecho": "os anões de Närastesh perseveram",
+    "rotulo": "sustentada",
+    "evidencia": "Após as mortes de 101 e 102, há continuidade das atividades: 6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)."
+   },
+   {
+    "trecho": "continuam a trabalhar",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 103 · Mistêm Ushatniral has improved a cedar cup masterfully!"
+   },
+   {
+    "trecho": "sua visão de uma comunidade próspera",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de uma visão coletiva de prosperidade atribuída aos habitantes."
+   },
+   {
+    "trecho": "e segura",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso inicial recomenda alojamentos seguros, mas não documenta essa visão coletiva dos moradores."
+   },
+   {
+    "trecho": "Eles enfrentam desafios e obstáculos",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "nunca desistem de seus sonhos",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra os sonhos individuais ou coletivos dos habitantes nem sua persistência universal."
+   },
+   {
+    "trecho": "Com a determinação",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de determinação como característica coletiva dos habitantes."
+   },
+   {
+    "trecho": "e a força de vontade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de força de vontade coletiva."
+   },
+   {
+    "trecho": "os anões de Närastesh estão destinados a construir uma história gloriosa",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não prevê um destino glorioso para os moradores."
+   },
+   {
+    "trecho": "e duradoura",
+    "rotulo": "nao_aparece",
+    "evidencia": "O registro termina em 2 Felsito 103 e não determina a duração futura da fortaleza."
+   },
+   {
+    "trecho": "À medida que as temporadas passam",
+    "rotulo": "sustentada",
+    "evidencia": "1 Calcário 100 · Autumn has come. 1 Pedra-da-lua 100 · Winter is upon you. 1 Granito 101 · Spring has arrived!"
+   },
+   {
+    "trecho": "os anões de Närastesh continuam a se desenvolver e a se melhorar",
+    "rotulo": "sustentada",
+    "evidencia": "9 Madeira 101 · Rith Orsharushat, Swordsdwarf: I have improved my fighting. That was satisfying."
+   },
+   {
+    "trecho": "Eles criam novas técnicas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra aprimoramento de habilidades, não invenção de técnicas."
+   },
+   {
+    "trecho": "e ferramentas",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 101 · Make wooden bucket (10) has been completed."
+   },
+   {
+    "trecho": "a comunidade começa a prosperar",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há crescimento populacional, produção e comércio, mas não há avaliação geral de prosperidade."
+   },
+   {
+    "trecho": "A fortaleza se torna um centro de cultura",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra obras escritas, artefatos e atividades artísticas, mas não caracteriza a fortaleza como centro cultural."
+   },
+   {
+    "trecho": "e aprendizado",
+    "rotulo": "nao_aparece",
+    "evidencia": "A existência de estudiosos e de exemplares de livros não confirma que a fortaleza tenha se tornado um centro de aprendizado."
+   },
+   {
+    "trecho": "os anões de Närastesh começam a se tornar conhecidos por sua habilidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há obras-primas registradas, mas nenhuma informação sobre a reputação adquirida pelos anões."
+   },
+   {
+    "trecho": "e sabedoria",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra reconhecimento dos habitantes por sua sabedoria."
+   },
+   {
+    "trecho": "a vida em Närastesh não é apenas de prosperidade e glória",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os problemas estão documentados, mas a atribuição de glória à fortaleza não está."
+   },
+   {
+    "trecho": "os anões que vivem e trabalham em sua fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "Membros com figura histórica: 109 (84 pessoas, 25 animais). 25 Ardósia 103 · Avuz Dalzatlorbam, Wood Burner cancels Make charcoal: Needs logs."
+   },
+   {
+    "trecho": "uma história de trabalho",
+    "rotulo": "sustentada",
+    "evidencia": "11 Pedra-da-lua 102 · Prepare lavish meal (50) has been completed."
+   },
+   {
+    "trecho": "de perseverança",
+    "rotulo": "sustentada",
+    "evidencia": "A continuidade das atividades após os acidentes é documentada: 28 Obsidiana 102 · ïteb Stinasën has become a Miner."
+   },
+   {
+    "trecho": "de sonhos alcançados",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro dos sonhos dos habitantes nem de sua realização."
+   },
+   {
+    "trecho": "Uma história que será lembrada por gerações de anões",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra gerações futuras nem a transmissão da memória da fortaleza."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "liderada por Ustuth Dîshmabdèg",
+    "explicacao": "Atribui a liderança da expedição a Ustuth, embora a líder registrada seja Zefon Inséleshtân."
+   },
+   {
+    "trecho": "Eles cavam a terra em busca de recursos valiosos",
+    "explicacao": "Transforma as descobertas minerais em uma intenção específica de escavação não documentada."
+   },
+   {
+    "trecho": "os anões trabalhando incansavelmente para construir suas casas, canais e outros sistemas",
+    "explicacao": "Atribui uma dedicação incansável e objetivos conjuntos de construção que não estão integralmente registrados."
+   },
+   {
+    "trecho": "Os anões criam novas profissões e especialidades",
+    "explicacao": "Confunde mudanças de ofício registradas com a invenção de profissões e especialidades."
+   },
+   {
+    "trecho": "Eles também começam a desenvolver relações comerciais com outras civilizações, incluindo a Guilda dos Dales",
+    "explicacao": "Atribui aos habitantes uma relação comercial não registrada com uma guilda local."
+   },
+   {
+    "trecho": "a comunidade começa a sofrer com a falta de liderança e a ausência de um governo eficaz",
+    "explicacao": "Atribui sofrimento coletivo a problemas de governo sem evidência dessa relação causal. A ficha registra lideranças formais."
+   },
+   {
+    "trecho": "continuam a trabalhar em direção à sua visão de uma comunidade próspera e segura",
+    "explicacao": "Atribui aos habitantes uma visão coletiva e apresenta essa visão como motivação para o trabalho."
+   },
+   {
+    "trecho": "nunca desistem de seus sonhos",
+    "explicacao": "Generaliza sonhos e persistência como estados psicológicos de todos os habitantes, sem registro correspondente."
+   },
+   {
+    "trecho": "Com a determinação e a força de vontade, os anões de Närastesh estão destinados a construir uma história gloriosa e duradoura",
+    "explicacao": "Atribui características psicológicas coletivas aos anões e estabelece uma relação causal entre elas e um futuro glorioso não registrado."
+   },
+   {
+    "trecho": "Eles criam novas técnicas",
+    "explicacao": "Atribui aos habitantes invenções técnicas que não aparecem na ficha."
+   },
+   {
+    "trecho": "os anões de Närastesh começam a se tornar conhecidos por sua habilidade e sabedoria",
+    "explicacao": "Atribui uma reputação coletiva à habilidade e à sabedoria dos moradores sem registro desse reconhecimento."
+   },
+   {
+    "trecho": "de sonhos alcançados",
+    "explicacao": "Pressupõe aspirações pessoais ou coletivas e sua realização sem documentação."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "A abertura apresenta com clareza a chegada dos sete anões e a escassez inicial de recursos. Entretanto, a repetição quase integral de dois parágrafos e a ausência de acontecimentos concretos enfraquecem a progressão narrativa e o envolvimento emocional. A história também erra a identidade da liderança e substitui episódios documentados por generalizações sobre prosperidade, governo e sonhos coletivos."
+ }
+}

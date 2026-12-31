@@ -1,0 +1,406 @@
+{
+ "juiz": "gpt",
+ "modelo": "gpt-6.3-astra",
+ "codigo": "T21",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 5,
+   "coerencia_2": 7,
+   "engajamento_1": 5,
+   "engajamento_2": 5,
+   "empatia_1": 4,
+   "empatia_2": 5,
+   "surpresa_1": 6,
+   "surpresa_2": 5,
+   "drama_1": 5,
+   "drama_2": 6,
+   "clareza_1": 6,
+   "clareza_2": 6
+  },
+  "historia_ou_relatorio": 5,
+  "afirmacoes": [
+   {
+    "trecho": "Os dois fantasmas de Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish voltou como fantasma (ForlornHaunt); Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "No dia 5 de Granito do ano 101",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "dois anões de Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish passou a ser settler em Närastesh; Stinthäd ïteblanggud passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "dois anões",
+    "rotulo": "contradiz",
+    "evidencia": "Sibrek Razkivish | feminino; Stinthäd ïteblanggud | feminino. Ambas eram anãs."
+   },
+   {
+    "trecho": "tiveram de abandonar a tarefa de encher o lago",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain.; Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "O primeiro foi Sibrek Razkivish.",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain. O aviso precede o de Stinthäd."
+   },
+   {
+    "trecho": "Logo depois, Stinthäd ïteblanggud interrompeu o mesmo trabalho.",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "Para os dois, o perigo estava no terreno.",
+    "rotulo": "sustentada",
+    "evidencia": "Os dois avisos de 5 Granito 101 registram: cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "No dia seguinte, Stinthäd ïteblanggud morreu",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento"
+   },
+   {
+    "trecho": "por afogamento",
+    "rotulo": "sustentada",
+    "evidencia": "Stinthäd ïteblanggud morreu: afogamento"
+   },
+   {
+    "trecho": "Três dias mais tarde",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento; 9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "a 9 de Granito, Sibrek Razkivish também se afogou",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "Passou-se uma semana.",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento; 16 Granito 101 · Sibrek Razkivish, Tavern Keeper has been missing for a week."
+   },
+   {
+    "trecho": "Em Närastesh, ainda se dava por desaparecido",
+    "rotulo": "sustentada",
+    "evidencia": "16 Granito 101 · Sibrek Razkivish, Tavern Keeper has been missing for a week."
+   },
+   {
+    "trecho": "desaparecido",
+    "rotulo": "contradiz",
+    "evidencia": "Sibrek Razkivish | feminino"
+   },
+   {
+    "trecho": "o segundo dos dois anões que haviam abandonado o trabalho de encher o lago",
+    "rotulo": "contradiz",
+    "evidencia": "O primeiro aviso de cancelamento é de Sibrek Razkivish e o segundo é de Stinthäd ïteblanggud. A desaparecida era Sibrek, segunda a morrer, mas primeira a cancelar o trabalho."
+   },
+   {
+    "trecho": "A 16 de Granito, já fazia sete dias que não se tinha notícia de Sibrek Razkivish.",
+    "rotulo": "sustentada",
+    "evidencia": "16 Granito 101 · Sibrek Razkivish, Tavern Keeper has been missing for a week."
+   },
+   {
+    "trecho": "Até que lhe encontrassem o corpo, haveria de passar o resto daquele ano e boa parte do seguinte.",
+    "rotulo": "sustentada",
+    "evidencia": "3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned."
+   },
+   {
+    "trecho": "Bem antes disso, Sibrek Razkivish voltou à fortaleza.",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt)"
+   },
+   {
+    "trecho": "Era o dia 9 de Hematita do ano 101.",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt)"
+   },
+   {
+    "trecho": "Fazia três meses, dia por dia, que Sibrek Razkivish havia morrido por afogamento.",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento. Exemplo: de 9 Granito a 9 Hematita são 3 meses."
+   },
+   {
+    "trecho": "Voltou na forma de um fantasma desolado.",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish voltou como fantasma (ForlornHaunt)"
+   },
+   {
+    "trecho": "A 20 de Hematita",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "onze dias depois de seu regresso",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt); 20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "o fantasma de Sibrek Razkivish se ergueu e passou a assombrar Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Dos dois anões que a água levara em Granito",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento; 9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "o último a morrer foi o primeiro a voltar",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt); 14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "Por muito tempo, das duas assombrações que Närastesh viria a conhecer, só a de Sibrek Razkivish andou pela fortaleza.",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!; 14 Felsito 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Chegou o ano 102, passou outra vez o mês de Granito, e já fazia mais de um ano que Stinthäd ïteblanggud havia morrido.",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento. O ano tem 12 meses de 28 dias."
+   },
+   {
+    "trecho": "a 14 de Felsito",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "ergueu-se também o fantasma de Stinthäd ïteblanggud",
+    "rotulo": "sustentada",
+    "evidencia": "Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Por todo o restante de Felsito, os dois fantasmas assombraram Närastesh.",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt). Ambos os fantasmas foram postos para descansar somente em 4 Galena 102."
+   },
+   {
+    "trecho": "Em Hematita, quando se completou um ano desde a volta de Sibrek Razkivish",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt)"
+   },
+   {
+    "trecho": "ainda estavam ambos na fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud foi posto para descansar (memorial); 4 Galena 102 · Sibrek Razkivish foi posto para descansar (memorial)"
+   },
+   {
+    "trecho": "Passou Hematita, passou Malaquita.",
+    "rotulo": "sustentada",
+    "evidencia": "4. Hematita (verão); 5. Malaquita (verão); 6. Galena (verão)"
+   },
+   {
+    "trecho": "Foi preciso esperar até os primeiros dias de Galena para que, enfim, se soubesse em Närastesh do destino de Sibrek Razkivish.",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra quando Sibrek foi encontrada morta, mas não quando os habitantes souberam de seu destino ou se o desconheciam até então."
+   },
+   {
+    "trecho": "No dia 3 de Galena do ano 102, encontraram o corpo.",
+    "rotulo": "sustentada",
+    "evidencia": "3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned."
+   },
+   {
+    "trecho": "Sibrek Razkivish, que em vida fora encher o lago",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "havia mais de um ano assombrava a fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!; 3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned."
+   },
+   {
+    "trecho": "morrera afogado",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "afogado",
+    "rotulo": "contradiz",
+    "evidencia": "Sibrek Razkivish | feminino"
+   },
+   {
+    "trecho": "No dia 4 de Galena, puseram para descansar o fantasma de Stinthäd ïteblanggud.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud foi posto para descansar (memorial)"
+   },
+   {
+    "trecho": "Depois, naquele mesmo dia, puseram para descansar o de Sibrek Razkivish.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Sibrek Razkivish foi posto para descansar (memorial) `#82943`. O evento de Stinthäd é `#82942`."
+   },
+   {
+    "trecho": "Os dois haviam deixado o trabalho no mesmo dia, em Granito de 101.",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain.; 5 Granito 101 · Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "Em dias diferentes tinham morrido",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento; 9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "em anos diferentes haviam voltado",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt); 14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "Juntos, enfim, tiveram descanso.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud foi posto para descansar (memorial); 4 Galena 102 · Sibrek Razkivish foi posto para descansar (memorial)"
+   },
+   {
+    "trecho": "Ainda naquele mês de Galena",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden entrou em humor feérico"
+   },
+   {
+    "trecho": "vinte dias depois que os dois fantasmas de Närastesh foram postos para descansar",
+    "rotulo": "sustentada",
+    "evidencia": "Os memoriais são de 4 Galena 102 e o evento de Kosoth é de 24 Galena 102."
+   },
+   {
+    "trecho": "um humor feérico tomou conta de Kosoth Kastariden",
+    "rotulo": "sustentada",
+    "evidencia": "Kosoth Kastariden, Weaponsmith is taken by a fey mood!"
+   },
+   {
+    "trecho": "O trabalho a que Kosoth Kastariden se entregou sob o domínio daquele estranho humor",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden has claimed a Metalsmith's Forge."
+   },
+   {
+    "trecho": "se estendeu pelo fim de Galena e por todo o mês de Calcário",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha confirma a duração do humor estranho e a reivindicação da forja, mas não registra o início da construção nem trabalho contínuo durante todo esse período."
+   },
+   {
+    "trecho": "Chegou o dia 10 de Arenito e a obra continuava por fazer.",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden entrou em melancolia depois de não completar o humor estranho"
+   },
+   {
+    "trecho": "Nesse dia, Kosoth Kastariden enlouqueceu",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane."
+   },
+   {
+    "trecho": "abandonou a tarefa",
+    "rotulo": "sustentada",
+    "evidencia": "Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane."
+   },
+   {
+    "trecho": "humor feérico que tivera início a 24 de Galena",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden entrou em humor feérico"
+   },
+   {
+    "trecho": "não saiu artefato algum",
+    "rotulo": "sustentada",
+    "evidencia": "Kosoth Kastariden entrou em melancolia depois de não completar o humor estranho"
+   },
+   {
+    "trecho": "Kosoth Kastariden caiu em melancolia.",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith is stricken by melancholy!"
+   },
+   {
+    "trecho": "Passou o que restava de Arenito, passou o mês de Madeira.",
+    "rotulo": "sustentada",
+    "evidencia": "8. Arenito (outono); 9. Madeira (outono); 10. Pedra-da-lua (inverno)"
+   },
+   {
+    "trecho": "No quarto dia de Pedra-da-lua, Kosoth Kastariden morreu",
+    "rotulo": "sustentada",
+    "evidencia": "4 Pedra-da-lua 102 · Kosoth Kastariden morreu: sede"
+   },
+   {
+    "trecho": "de sede",
+    "rotulo": "sustentada",
+    "evidencia": "Kosoth Kastariden, Weaponsmith has been found dead, dehydrated."
+   },
+   {
+    "trecho": "O ano de 102 ainda não havia terminado",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir entrou em possessão"
+   },
+   {
+    "trecho": "em Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "6 Arenito 100 · Erib Melbililir passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "outro anão",
+    "rotulo": "contradiz",
+    "evidencia": "Erib Melbililir | feminino"
+   },
+   {
+    "trecho": "teve de interromper o que fazia, tomado por um humor estranho",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir, Tavern Keeper cancels Sleep: Taken by mood."
+   },
+   {
+    "trecho": "o que o anão fazia era dormir",
+    "rotulo": "sustentada",
+    "evidencia": "Erib Melbililir, Tavern Keeper cancels Sleep: Taken by mood."
+   },
+   {
+    "trecho": "No primeiro dia de Obsidiana",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir entrou em possessão"
+   },
+   {
+    "trecho": "uma possessão arrancou Erib Melbililir do sono",
+    "rotulo": "sustentada",
+    "evidencia": "Erib Melbililir, Tavern Keeper cancels Sleep: Taken by mood.; Erib Melbililir, Tavern Keeper has been possessed!"
+   },
+   {
+    "trecho": "Para Kosoth Kastariden, entre o começo do humor feérico e o abandono da obra, havia transcorrido mais de um mês inteiro.",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden entrou em humor feérico; 10 Arenito 102 · Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane. O intervalo é de 42 dias, com meses de 28 dias."
+   },
+   {
+    "trecho": "Para Erib Melbililir, do momento em que a possessão interrompeu o sono até o fim do trabalho, correram apenas cinco dias.",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir entrou em possessão; 6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)"
+   },
+   {
+    "trecho": "A 6 de Obsidiana do ano 102, Erib Melbililir deu por acabada a obra.",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)"
+   },
+   {
+    "trecho": "Era um cofre",
+    "rotulo": "sustentada",
+    "evidencia": "Erib Melbililir, Tavern Keeper has created Atulegdoth, a mudstone coffer!"
+   },
+   {
+    "trecho": "de argilito",
+    "rotulo": "sustentada",
+    "evidencia": "mudstone coffer"
+   },
+   {
+    "trecho": "tinha nome: Atulegdoth",
+    "rotulo": "sustentada",
+    "evidencia": "Erib Melbililir criou o artefato Atulegdoth"
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "Foi preciso esperar até os primeiros dias de Galena para que, enfim, se soubesse em Närastesh do destino de Sibrek Razkivish.",
+    "explicacao": "O texto atribui aos habitantes um desconhecimento prolongado e associa o conhecimento do destino de Sibrek à descoberta do corpo. A ficha não registra o que os moradores sabiam."
+   },
+   {
+    "trecho": "O trabalho a que Kosoth Kastariden se entregou sob o domínio daquele estranho humor se estendeu pelo fim de Galena e por todo o mês de Calcário.",
+    "explicacao": "A narrativa atribui a Kosoth uma atividade prolongada. Os registros confirmam a reivindicação da forja e o fracasso do humor, mas não que ele tenha trabalhado durante todo o intervalo."
+   }
+  ],
+  "confianca": 5,
+  "comentario": "O paralelismo entre os afogamentos, os retornos e o descanso dos fantasmas dá unidade e peso dramático à primeira parte. O contraste entre Kosoth e Erib é interessante, mas sua ligação com a história principal é fraca, e a repetição de datas reduz o envolvimento emocional. A cronologia é bastante fiel, embora haja erros de gênero e algumas inferências não registradas."
+ }
+}

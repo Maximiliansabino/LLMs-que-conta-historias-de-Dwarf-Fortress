@@ -1,0 +1,1138 @@
+{
+ "juiz": "gpt",
+ "modelo": "gpt-6.3-astra",
+ "codigo": "T09",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 6,
+   "coerencia_2": 6,
+   "engajamento_1": 5,
+   "engajamento_2": 5,
+   "empatia_1": 4,
+   "empatia_2": 5,
+   "surpresa_1": 6,
+   "surpresa_2": 3,
+   "drama_1": 5,
+   "drama_2": 6,
+   "clareza_1": 6,
+   "clareza_2": 5
+  },
+  "historia_ou_relatorio": 5,
+  "afirmacoes": [
+   {
+    "trecho": "Na primavera",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · A Dwarven Outpost: You have arrived. [...] but it is Spring now."
+   },
+   {
+    "trecho": "sete anões",
+    "rotulo": "sustentada",
+    "evidencia": "Your party of seven is to make an outpost for the glory of all of Dalzatdastot."
+   },
+   {
+    "trecho": "chegaram ao fim de sua jornada",
+    "rotulo": "sustentada",
+    "evidencia": "your harsh trek has finally ended."
+   },
+   {
+    "trecho": "Tinham deixado as Montanhas-Lar",
+    "rotulo": "sustentada",
+    "evidencia": "After a journey from the Mountainhomes"
+   },
+   {
+    "trecho": "atravessado o ermo",
+    "rotulo": "sustentada",
+    "evidencia": "into the forbidding wilderness beyond"
+   },
+   {
+    "trecho": "para erguer um posto avançado",
+    "rotulo": "sustentada",
+    "evidencia": "Your party of seven is to make an outpost"
+   },
+   {
+    "trecho": "em nome de Dalzatdastot",
+    "rotulo": "sustentada",
+    "evidencia": "for the glory of all of Dalzatdastot."
+   },
+   {
+    "trecho": "Traziam quase nenhuma provisão",
+    "rotulo": "sustentada",
+    "evidencia": "There are almost no supplies left"
+   },
+   {
+    "trecho": "o lugar ganhou o nome de Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "que quer dizer \"Porrete Cru\"",
+    "rotulo": "sustentada",
+    "evidencia": "Närastesh, \"Rawcudgel\"."
+   },
+   {
+    "trecho": "Os picos golpearam a terra",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há uma ordem para escavar e descobertas minerais, mas não se registram esses golpes de picareta."
+   },
+   {
+    "trecho": "a rocha foi se abrindo",
+    "rotulo": "sustentada",
+    "evidencia": "Ustuth Dîshmabdèg, Mason cancels Carve downward staircase: Inappropriate dig square. Há também sucessivos avisos de descobertas minerais."
+   },
+   {
+    "trecho": "limonita",
+    "rotulo": "sustentada",
+    "evidencia": "17 Granito 100 · You have struck limonite!"
+   },
+   {
+    "trecho": "hematita",
+    "rotulo": "sustentada",
+    "evidencia": "20 Granito 100 · You have struck hematite!"
+   },
+   {
+    "trecho": "carvão betuminoso",
+    "rotulo": "sustentada",
+    "evidencia": "21 Granito 100 · You have struck bituminous coal!"
+   },
+   {
+    "trecho": "depois cornalina",
+    "rotulo": "sustentada",
+    "evidencia": "1 Ardósia 100 · You have struck carnelian!"
+   },
+   {
+    "trecho": "olho-de-tigre",
+    "rotulo": "sustentada",
+    "evidencia": "3 Ardósia 100 · You have struck tigereye!"
+   },
+   {
+    "trecho": "opala-cereja",
+    "rotulo": "sustentada",
+    "evidencia": "13 Felsito 100 · You have struck cherry opal!"
+   },
+   {
+    "trecho": "madeira petrificada",
+    "rotulo": "sustentada",
+    "evidencia": "13 Felsito 100 · You have struck petrified wood!"
+   },
+   {
+    "trecho": "Choveu",
+    "rotulo": "sustentada",
+    "evidencia": "26 Granito 100 · It has started raining."
+   },
+   {
+    "trecho": "estiou",
+    "rotulo": "sustentada",
+    "evidencia": "3 Ardósia 100 · The weather has cleared."
+   },
+   {
+    "trecho": "choveu e estiou de novo",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de um segundo ciclo de chuva e estiagem antes do primeiro verão."
+   },
+   {
+    "trecho": "o verão chegou",
+    "rotulo": "sustentada",
+    "evidencia": "1 Hematita 100 · It is now summer."
+   },
+   {
+    "trecho": "sem que ninguém o notasse",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra a percepção dos habitantes sobre a mudança de estação."
+   },
+   {
+    "trecho": "Nil Inoloddom tornou-se guarda-livros",
+    "rotulo": "sustentada",
+    "evidencia": "9 Ardósia 100 · Nil Inoloddom has become a bookkeeper."
+   },
+   {
+    "trecho": "ele largava a tarefa de atualizar os registros dos estoques",
+    "rotulo": "sustentada",
+    "evidencia": "8 Galena 100 · Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office."
+   },
+   {
+    "trecho": "ele",
+    "rotulo": "sustentada",
+    "evidencia": "Nil Inoloddom | masculino"
+   },
+   {
+    "trecho": "Dia após dia, milhares de vezes",
+    "rotulo": "contradiz",
+    "evidencia": "8 Galena 100 · Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. A lista completa contém apenas uma ocorrência, sem indicação de repetição."
+   },
+   {
+    "trecho": "pelo mesmo motivo: não havia escritório",
+    "rotulo": "sustentada",
+    "evidencia": "cancels Update stockpile records: Need office."
+   },
+   {
+    "trecho": "Melbil Umaravuz, o carpinteiro",
+    "rotulo": "sustentada",
+    "evidencia": "9 Felsito 100 · Melbil Umaravuz has become a Carpenter."
+   },
+   {
+    "trecho": "o carpinteiro",
+    "rotulo": "contradiz",
+    "evidencia": "Melbil Umaravuz | feminino"
+   },
+   {
+    "trecho": "fazia cadeiras",
+    "rotulo": "sustentada",
+    "evidencia": "Melbil Umaravuz has created a masterpiece ☼larch chair☼!"
+   },
+   {
+    "trecho": "e barris",
+    "rotulo": "sustentada",
+    "evidencia": "Melbil Umaravuz has created a masterpiece ☼plum wood barrel☼!"
+   },
+   {
+    "trecho": "obras-primas de lariço",
+    "rotulo": "sustentada",
+    "evidencia": "Melbil Umaravuz has created a masterpiece ☼larch barrel☼!"
+   },
+   {
+    "trecho": "e de ameixeira",
+    "rotulo": "sustentada",
+    "evidencia": "Melbil Umaravuz has created a masterpiece ☼plum wood barrel☼!"
+   },
+   {
+    "trecho": "Chegaram os primeiros migrantes",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "uma gata vadia adotou Sibrek Zanegònul",
+    "rotulo": "sustentada",
+    "evidencia": "3 Galena 100 · Kivish Alåthtat, Stray Cat (Tame) has adopted Sibrek Zanegònul, Clothier."
+   },
+   {
+    "trecho": "uma gata",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso identifica o animal como Stray Cat (Tame), sem informar seu sexo."
+   },
+   {
+    "trecho": "Sibrek Zanegònul, o alfaiate",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Zanegònul, Clothier."
+   },
+   {
+    "trecho": "o alfaiate",
+    "rotulo": "contradiz",
+    "evidencia": "Sibrek Zanegònul | feminino"
+   },
+   {
+    "trecho": "No outono vieram o enviado Mûthkat Koltinöth",
+    "rotulo": "sustentada",
+    "evidencia": "12 Calcário 100 · The outpost liaison Mûthkat Koltinöth from Dalzatdastot has arrived."
+   },
+   {
+    "trecho": "o enviado",
+    "rotulo": "nao_aparece",
+    "evidencia": "O cargo de representante está registrado, mas não o sexo de Mûthkat Koltinöth."
+   },
+   {
+    "trecho": "e a caravana",
+    "rotulo": "sustentada",
+    "evidencia": "12 Calcário 100 · Although it is a grim reminder of the winter hardships to come, the supply caravan from The Matched Swords is a welcome sight."
+   },
+   {
+    "trecho": "Os mercadores descarregaram",
+    "rotulo": "sustentada",
+    "evidencia": "13 Calcário 100 · Merchants have arrived and are unloading their goods."
+   },
+   {
+    "trecho": "negociaram",
+    "rotulo": "sustentada",
+    "evidencia": "19 Arenito 100 · caravana de Dalzatdastot negociou com Rimtar Umstiz (valor 27077 → 27077)"
+   },
+   {
+    "trecho": "partiram",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 100 · The merchants from Dalzatdastot have embarked on their journey."
+   },
+   {
+    "trecho": "negociaram e partiram",
+    "rotulo": "contradiz",
+    "evidencia": "A partida consta em 10 Arenito 100, enquanto a negociação consta em 19 Arenito 100, na ordem inversa à narrada."
+   },
+   {
+    "trecho": "Um diplomata não conseguiu completar seu encontro",
+    "rotulo": "sustentada",
+    "evidencia": "13 Arenito 100 · A diplomat could not complete a meeting and has left unhappy."
+   },
+   {
+    "trecho": "foi embora descontente",
+    "rotulo": "sustentada",
+    "evidencia": "A diplomat could not complete a meeting and has left unhappy."
+   },
+   {
+    "trecho": "Pouco depois apareceu um lobo",
+    "rotulo": "sustentada",
+    "evidencia": "14 Arenito 100 · Rith Orsharushat, Lye Maker cancels Store item in stockpile: Interrupted by a wolf."
+   },
+   {
+    "trecho": "uma lanceira",
+    "rotulo": "sustentada",
+    "evidencia": "The speardwarf stabs the wolf in the right rear paw with her ({-iron spear-})"
+   },
+   {
+    "trecho": "o recebeu com sua lança de ferro",
+    "rotulo": "sustentada",
+    "evidencia": "17 Arenito 100 · The speardwarf stabs the wolf in the lower body with her ({-iron spear-})"
+   },
+   {
+    "trecho": "a arma ficasse presa no crânio do animal",
+    "rotulo": "sustentada",
+    "evidencia": "The speardwarf stabs the wolf in the head with her ({-iron spear-}), tearing the muscle and fracturing the skull! The ({-iron spear-}) has lodged firmly in the wound!"
+   },
+   {
+    "trecho": "puxou-a de volta",
+    "rotulo": "sustentada",
+    "evidencia": "The speardwarf pulls on the embedded ({-iron spear-})."
+   },
+   {
+    "trecho": "golpeou outra vez",
+    "rotulo": "sustentada",
+    "evidencia": "The speardwarf stabs the wolf in the head with her ({-iron spear-}) and the injured part is cloven asunder!"
+   },
+   {
+    "trecho": "a cabeça do lobo se partisse",
+    "rotulo": "sustentada",
+    "evidencia": "the injured part is cloven asunder!"
+   },
+   {
+    "trecho": "O inverno trouxe outro lobo",
+    "rotulo": "sustentada",
+    "evidencia": "1 Pedra-da-lua 100 · Winter is upon you. 2 Pedra-da-lua 100 · The wolf misses the tavern keeper!"
+   },
+   {
+    "trecho": "Ele atacou Sibrek Razkivish",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Tavern Keeper cancels Pen/pasture Stray Yak Bull (Tame): Interrupted by a wolf."
+   },
+   {
+    "trecho": "a taverneira",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish | feminino | ano 61 | 9 Granito 101, afogamento | Tavern Keeper"
+   },
+   {
+    "trecho": "cuidava dos animais no pasto",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Tavern Keeper cancels Pen/pasture Stray Yak Bull (Tame): Interrupted by a wolf."
+   },
+   {
+    "trecho": "Ela gritou",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra a fala, mas não o volume da voz."
+   },
+   {
+    "trecho": "precisava recuar",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Tavern Keeper: I must withdraw!"
+   },
+   {
+    "trecho": "O lobo mordeu sua perna",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf bites the tavern keeper in the left lower leg"
+   },
+   {
+    "trecho": "sua mão",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf bites the tavern keeper in the right hand"
+   },
+   {
+    "trecho": "seu pé",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf bites the tavern keeper in the left foot"
+   },
+   {
+    "trecho": "seu braço",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf bites the tavern keeper in the left upper arm"
+   },
+   {
+    "trecho": "seu pescoço",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf bites the tavern keeper in the neck"
+   },
+   {
+    "trecho": "Então ela disse",
+    "rotulo": "contradiz",
+    "evidencia": "A fala 'Those injuries... Begone fear!' ocorreu depois da mordida na perna, mas antes das mordidas na mão, no pé, no braço e no pescoço."
+   },
+   {
+    "trecho": "Esses ferimentos... Fora, medo!",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Tavern Keeper: Those injuries... Begone fear!"
+   },
+   {
+    "trecho": "Com seu machado de cobre",
+    "rotulo": "sustentada",
+    "evidencia": "The tavern keeper slaps the wolf in the tail with the flat of her (copper battle axe)"
+   },
+   {
+    "trecho": "golpeou e golpeou",
+    "rotulo": "sustentada",
+    "evidencia": "The tavern keeper hacks the wolf in the upper body with her (copper battle axe) [...] The tavern keeper hacks the wolf in the left rear leg with her (copper battle axe)"
+   },
+   {
+    "trecho": "o lobo cedeu à dor",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf gives in to pain."
+   },
+   {
+    "trecho": "e caiu",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf falls over."
+   },
+   {
+    "trecho": "O golpe seguinte separou a cabeça do corpo",
+    "rotulo": "sustentada",
+    "evidencia": "The tavern keeper hacks the wolf in the head with her (copper battle axe) and the severed part sails off in an arc!"
+   },
+   {
+    "trecho": "Sibrek Razkivish se levantou",
+    "rotulo": "sustentada",
+    "evidencia": "The tavern keeper stands up."
+   },
+   {
+    "trecho": "Pouco depois, um carcaju enfurecido",
+    "rotulo": "sustentada",
+    "evidencia": "4 Opala 100 · The wolverine has become enraged!"
+   },
+   {
+    "trecho": "saltou sobre Mûthkat Ushulducim",
+    "rotulo": "nao_aparece",
+    "evidencia": "O ataque é registrado, mas quem aparece saltando para se esquivar é o herbanário, não o carcaju."
+   },
+   {
+    "trecho": "Mûthkat Ushulducim, o herbanário",
+    "rotulo": "sustentada",
+    "evidencia": "Mûthkat Ushulducim | masculino | ano 63 | vivo | Herbalist; militia commander"
+   },
+   {
+    "trecho": "Fui atacado.",
+    "rotulo": "sustentada",
+    "evidencia": "Mûthkat Ushulducim, Herbalist: I was attacked."
+   },
+   {
+    "trecho": "Estou em pânico!",
+    "rotulo": "sustentada",
+    "evidencia": "I'm panicking! I'm panicking!"
+   },
+   {
+    "trecho": "gritou ele",
+    "rotulo": "nao_aparece",
+    "evidencia": "A intensidade da voz não foi registrada."
+   },
+   {
+    "trecho": "enquanto o bicho lhe mordia",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso 'I was attacked. I'm panicking! I'm panicking!' precede a primeira mordida registrada."
+   },
+   {
+    "trecho": "as mãos",
+    "rotulo": "sustentada",
+    "evidencia": "The wolverine bites the herbalist in the right hand [...] The wolverine bites the herbalist in the left hand"
+   },
+   {
+    "trecho": "e a coxa",
+    "rotulo": "sustentada",
+    "evidencia": "The wolverine bites the herbalist in the right upper leg"
+   },
+   {
+    "trecho": "Ele se esquivou",
+    "rotulo": "sustentada",
+    "evidencia": "The wolverine attacks the herbalist but He jumps away!"
+   },
+   {
+    "trecho": "até que a fúria do carcaju passasse",
+    "rotulo": "sustentada",
+    "evidencia": "Wolverine is no longer enraged."
+   },
+   {
+    "trecho": "Na primavera seguinte",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 101 · Spring has arrived!"
+   },
+   {
+    "trecho": "os anões tentaram encher um lago",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "a tarefa foi cancelada por causa de terreno perigoso",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud, o fornalheiro",
+    "rotulo": "sustentada",
+    "evidencia": "Stinthäd ïteblanggud, Furnace Operator"
+   },
+   {
+    "trecho": "o fornalheiro",
+    "rotulo": "contradiz",
+    "evidencia": "Stinthäd ïteblanggud | feminino"
+   },
+   {
+    "trecho": "foi encontrado morto",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud, Furnace Operator has been found dead, drowned."
+   },
+   {
+    "trecho": "afogado",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento"
+   },
+   {
+    "trecho": "Logo depois, Sibrek Razkivish estava desaparecida havia uma semana",
+    "rotulo": "sustentada",
+    "evidencia": "16 Granito 101 · Sibrek Razkivish, Tavern Keeper has been missing for a week."
+   },
+   {
+    "trecho": "Os pedreiros fizeram",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os avisos de conclusão dos caixões não identificam os artesãos responsáveis."
+   },
+   {
+    "trecho": "caixões de pedra",
+    "rotulo": "sustentada",
+    "evidencia": "24 Granito 101 · Make rock coffin (5) has been completed."
+   },
+   {
+    "trecho": "Naquela estação não chegou nenhum migrante",
+    "rotulo": "sustentada",
+    "evidencia": "12 Ardósia 101 · The fortress attracted no migrants this season."
+   },
+   {
+    "trecho": "No verão, enquanto Melbil Umaravuz terminava mais obras-primas",
+    "rotulo": "sustentada",
+    "evidencia": "1 Hematita 101 · Melbil Umaravuz has created a masterpiece ☼larch weapon rack☼!"
+   },
+   {
+    "trecho": "as oficinas faziam tronos",
+    "rotulo": "sustentada",
+    "evidencia": "21 Hematita 101 · Make rock throne (10) has been completed."
+   },
+   {
+    "trecho": "mesas",
+    "rotulo": "sustentada",
+    "evidencia": "13 Hematita 101 · Make rock table (10) has been completed."
+   },
+   {
+    "trecho": "mecanismos",
+    "rotulo": "sustentada",
+    "evidencia": "19 Hematita 101 · Make rock mechanisms (10) has been completed."
+   },
+   {
+    "trecho": "o fantasma de Sibrek Razkivish ergueu-se",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt)"
+   },
+   {
+    "trecho": "passou a assombrar a fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "o mesmo que tinha fugido do carcaju",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há falas reiteradas de intenção de recuar e esquivas, mas não confirmação de que Mûthkat efetivamente fugiu."
+   },
+   {
+    "trecho": "Mûthkat Ushulducim, o mesmo que tinha fugido do carcaju, tornou-se comandante da milícia",
+    "rotulo": "sustentada",
+    "evidencia": "26 Galena 101 · Mûthkat Ushulducim has become a militia commander."
+   },
+   {
+    "trecho": "um kea desceu sobre Närastesh",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há combate com um kea, mas não descrição de sua chegada ou descida."
+   },
+   {
+    "trecho": "ele e seus recrutas",
+    "rotulo": "sustentada",
+    "evidencia": "The militia commander attacks the kea but He jumps away! [...] The recruit hacks the kea in the left foot with his (copper battle axe)"
+   },
+   {
+    "trecho": "seus recrutas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não especifica a subordinação individual dos combatentes a Mûthkat nem identifica vários recrutas no confronto."
+   },
+   {
+    "trecho": "o cercaram",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro da posição dos combatentes nem de uma manobra de cerco."
+   },
+   {
+    "trecho": "com espadas curtas",
+    "rotulo": "sustentada",
+    "evidencia": "The militia commander slashes the kea in the right wing with his (copper short sword) [...] The swordsdwarf stabs the kea in the left foot with his (copper short sword)"
+   },
+   {
+    "trecho": "machados de cobre",
+    "rotulo": "sustentada",
+    "evidencia": "The recruit hacks the kea in the left foot with his (copper battle axe)"
+   },
+   {
+    "trecho": "Não posso simplesmente ficar parado",
+    "rotulo": "sustentada",
+    "evidencia": "Rith Orsharushat, Swordsdwarf: I cannot just stand by."
+   },
+   {
+    "trecho": "disse Rith Orsharushat",
+    "rotulo": "sustentada",
+    "evidencia": "9 Madeira 101 · Rith Orsharushat, Swordsdwarf: I cannot just stand by. This might require an answer."
+   },
+   {
+    "trecho": "naquele dia se tornou espadachim",
+    "rotulo": "sustentada",
+    "evidencia": "9 Madeira 101 · Rith Orsharushat has become a Swordsdwarf."
+   },
+   {
+    "trecho": "O kea mordeu",
+    "rotulo": "sustentada",
+    "evidencia": "The kea bites the militia commander in the left foot"
+   },
+   {
+    "trecho": "foi ferido",
+    "rotulo": "sustentada",
+    "evidencia": "The militia commander stabs the kea in the lower body with his (copper short sword), tearing apart the muscle and tearing apart the right kidney!"
+   },
+   {
+    "trecho": "escapou",
+    "rotulo": "nao_aparece",
+    "evidencia": "O desfecho do combate e a fuga desse kea não são registrados."
+   },
+   {
+    "trecho": "Depois disso, keas roubaram um pano",
+    "rotulo": "sustentada",
+    "evidencia": "18 Madeira 101 · A kea has stolen a (pig tail cloth)!"
+   },
+   {
+    "trecho": "um fio",
+    "rotulo": "sustentada",
+    "evidencia": "19 Madeira 101 · A kea has stolen a (pig tail thread)!"
+   },
+   {
+    "trecho": "uma escadinha de cerejeira",
+    "rotulo": "sustentada",
+    "evidencia": "21 Madeira 101 · A kea has stolen a (cherry wood stepladder)!"
+   },
+   {
+    "trecho": "um esquilo-voador vivo",
+    "rotulo": "sustentada",
+    "evidencia": "1 Pedra-da-lua 101 · A kea has stolen a live flying squirrel!"
+   },
+   {
+    "trecho": "No ano seguinte, ergueu-se também o fantasma de Stinthäd ïteblanggud",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "Id Isonlolok, o pescador",
+    "rotulo": "sustentada",
+    "evidencia": "Id Isonlolok, Fisherdwarf"
+   },
+   {
+    "trecho": "o pescador",
+    "rotulo": "contradiz",
+    "evidencia": "Id Isonlolok | feminino"
+   },
+   {
+    "trecho": "desistia de pescar",
+    "rotulo": "sustentada",
+    "evidencia": "26 Felsito 102 · Id Isonlolok, Fisherdwarf cancels Fish: Frightened."
+   },
+   {
+    "trecho": "vez após vez",
+    "rotulo": "contradiz",
+    "evidencia": "A lista completa registra somente um cancelamento de Fish por Id Isonlolok, em 26 Felsito 102."
+   },
+   {
+    "trecho": "amedrontado",
+    "rotulo": "sustentada",
+    "evidencia": "Id Isonlolok, Fisherdwarf cancels Fish: Frightened."
+   },
+   {
+    "trecho": "Ustuth Dîshmabdèg largou o polimento do chão",
+    "rotulo": "sustentada",
+    "evidencia": "12 Hematita 102 · Ustuth Dîshmabdèg, Dancer cancels Smooth floor: Frightened."
+   },
+   {
+    "trecho": "pelo mesmo motivo",
+    "rotulo": "sustentada",
+    "evidencia": "cancels Smooth floor: Frightened."
+   },
+   {
+    "trecho": "Então um trecho da caverna desabou",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "sobre Kogan Raltagùz",
+    "rotulo": "nao_aparece",
+    "evidencia": "Kogan aparece inconsciente na mesma data, mas o aviso do desabamento não identifica nominalmente quem foi atingido."
+   },
+   {
+    "trecho": "Kogan Raltagùz, um dos mineiros",
+    "rotulo": "sustentada",
+    "evidencia": "24 Malaquita 100 · Kogan Raltagùz has become a Miner."
+   },
+   {
+    "trecho": "um dos mineiros",
+    "rotulo": "contradiz",
+    "evidencia": "Kogan Raltagùz | feminino"
+   },
+   {
+    "trecho": "O impacto rachou sua mão esquerda",
+    "rotulo": "sustentada",
+    "evidencia": "The miner's left hand takes the full force of the impact and the part splits in gore!"
+   },
+   {
+    "trecho": "sua mão esquerda",
+    "rotulo": "nao_aparece",
+    "evidencia": "A vítima da lesão é identificada apenas como 'The miner', sem confirmação de que era Kogan."
+   },
+   {
+    "trecho": "abriu uma artéria",
+    "rotulo": "sustentada",
+    "evidencia": "An artery has been opened by the attack!"
+   },
+   {
+    "trecho": "Ele caiu na água",
+    "rotulo": "nao_aparece",
+    "evidencia": "O registro 'The vomit disappears into the water' não confirma que Kogan caiu na água."
+   },
+   {
+    "trecho": "desmaiou",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · Kogan Raltagùz, Miner cancels Dig channel: Unconscious."
+   },
+   {
+    "trecho": "vomitou",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · The miner vomits."
+   },
+   {
+    "trecho": "voltou a ficar de pé",
+    "rotulo": "sustentada",
+    "evidencia": "1 Malaquita 102 · The miner regains consciousness. [...] The miner stands up."
+   },
+   {
+    "trecho": "Ele caiu na água, desmaiou, vomitou e voltou a ficar de pé.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não se confirma que os avisos anônimos de vômito e recuperação se refiram todos a Kogan ou a um único mineiro."
+   },
+   {
+    "trecho": "Lorbam Mosusvúsh, o oleiro",
+    "rotulo": "sustentada",
+    "evidencia": "Lorbam Mosusvúsh, Potter"
+   },
+   {
+    "trecho": "o oleiro",
+    "rotulo": "contradiz",
+    "evidencia": "Lorbam Mosusvúsh | feminino"
+   },
+   {
+    "trecho": "uma criança chamada Atîs Litastíkthag",
+    "rotulo": "sustentada",
+    "evidencia": "Atîs Litastíkthag, Dwarven Child"
+   },
+   {
+    "trecho": "deixaram de beber, horrorizados",
+    "rotulo": "sustentada",
+    "evidencia": "1 Malaquita 102 · Lorbam Mosusvúsh, Potter cancels Drink: Horrified."
+   },
+   {
+    "trecho": "deixaram de beber, horrorizados",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 102 · Atîs Litastíkthag, Dwarven Child cancels Drink: Horrified."
+   },
+   {
+    "trecho": "Mais tarde o corpo de Sibrek Razkivish foi achado",
+    "rotulo": "sustentada",
+    "evidencia": "3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned."
+   },
+   {
+    "trecho": "afogado",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "os dois fantasmas foram postos para descansar",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud foi posto para descansar (memorial)"
+   },
+   {
+    "trecho": "os dois fantasmas foram postos para descansar",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Sibrek Razkivish foi posto para descansar (memorial)"
+   },
+   {
+    "trecho": "Kosoth Kastariden, o armeiro",
+    "rotulo": "sustentada",
+    "evidencia": "Kosoth Kastariden | masculino | ano 80 | 4 Pedra-da-lua 102, sede | Weaponsmith"
+   },
+   {
+    "trecho": "foi tomado por um humor estranho",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden entrou em humor feérico"
+   },
+   {
+    "trecho": "reivindicou uma forja de metal",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden has claimed a Metalsmith's Forge."
+   },
+   {
+    "trecho": "Não terminou o que começou",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden entrou em melancolia depois de não completar o humor estranho"
+   },
+   {
+    "trecho": "enlouqueceu",
+    "rotulo": "sustentada",
+    "evidencia": "Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane."
+   },
+   {
+    "trecho": "foi tomado pela melancolia",
+    "rotulo": "sustentada",
+    "evidencia": "Kosoth Kastariden, Weaponsmith is stricken by melancholy!"
+   },
+   {
+    "trecho": "No inverno foi encontrado morto",
+    "rotulo": "sustentada",
+    "evidencia": "4 Pedra-da-lua 102 · Kosoth Kastariden, Weaponsmith has been found dead, dehydrated."
+   },
+   {
+    "trecho": "desidratado",
+    "rotulo": "sustentada",
+    "evidencia": "4 Pedra-da-lua 102 · Kosoth Kastariden morreu: sede"
+   },
+   {
+    "trecho": "Entre um acontecimento e outro, Cog Roldethasmel enfrentou um urso-negro",
+    "rotulo": "sustentada",
+    "evidencia": "26 Galena 102 · The black bear bites the axedwarf in the lower body [...] Cog Roldethasmel, Axedwarf: So easily broken... This doesn't scare me."
+   },
+   {
+    "trecho": "Fraturou-lhe o crânio",
+    "rotulo": "sustentada",
+    "evidencia": "The axedwarf slaps the black bear in the head with the flat of his (copper battle axe), bruising the muscle and fracturing the skull!"
+   },
+   {
+    "trecho": "com o lado chato do machado",
+    "rotulo": "sustentada",
+    "evidencia": "with the flat of his (copper battle axe)"
+   },
+   {
+    "trecho": "Tão fácil de quebrar...",
+    "rotulo": "sustentada",
+    "evidencia": "Cog Roldethasmel, Axedwarf: So easily broken..."
+   },
+   {
+    "trecho": "Isso não me assusta.",
+    "rotulo": "sustentada",
+    "evidencia": "This doesn't scare me."
+   },
+   {
+    "trecho": "O golpe seguinte arrancou a cabeça do urso",
+    "rotulo": "sustentada",
+    "evidencia": "The axedwarf hacks the black bear in the head with his (copper battle axe) and the severed part sails off in an arc!"
+   },
+   {
+    "trecho": "Mörul Koletas, a tecelã",
+    "rotulo": "sustentada",
+    "evidencia": "Mörul Koletas | feminino | ano 41 | viva | Weaver; mayor"
+   },
+   {
+    "trecho": "foi eleita prefeita",
+    "rotulo": "sustentada",
+    "evidencia": "4 Calcário 102 · Mörul Koletas, Weaver has been elected mayor."
+   },
+   {
+    "trecho": "logo proibiu certas exportações",
+    "rotulo": "sustentada",
+    "evidencia": "25 Calcário 102 · Mörul Koletas, mayor has imposed a ban on certain exports."
+   },
+   {
+    "trecho": "Fundou-se a Guilda dos Vales",
+    "rotulo": "sustentada",
+    "evidencia": "19 Madeira 102 · The Guild of Dales, a farmers guild, has been established."
+   },
+   {
+    "trecho": "de agricultores",
+    "rotulo": "sustentada",
+    "evidencia": "a farmers guild"
+   },
+   {
+    "trecho": "Morreram de fome um cordeiro",
+    "rotulo": "sustentada",
+    "evidencia": "13 Madeira 102 · The Stray Lamb (Tame) has been found, starved to death."
+   },
+   {
+    "trecho": "e um filhote de rena",
+    "rotulo": "sustentada",
+    "evidencia": "16 Madeira 102 · The Stray Reindeer Calf (Tame) has been found, starved to death."
+   },
+   {
+    "trecho": "Fundou-se a Guilda dos Vales, de agricultores. Morreram de fome um cordeiro e um filhote de rena.",
+    "rotulo": "contradiz",
+    "evidencia": "As mortes foram registradas em 13 e 16 Madeira 102, antes da fundação da guilda em 19 Madeira 102."
+   },
+   {
+    "trecho": "Os mineiros continuaram descendo",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra escavações e uma descoberta profunda, mas não descreve a descida contínua dos mineiros."
+   },
+   {
+    "trecho": "encontraram uma vasta caverna nas profundezas",
+    "rotulo": "sustentada",
+    "evidencia": "15 Opala 102 · You have discovered an expansive cavern deep underground."
+   },
+   {
+    "trecho": "Lá havia ouro nativo",
+    "rotulo": "nao_aparece",
+    "evidencia": "O ouro nativo foi encontrado em 1 Hematita 101, sem indicação de que estivesse na caverna descoberta em 15 Opala 102."
+   },
+   {
+    "trecho": "ouro nativo",
+    "rotulo": "sustentada",
+    "evidencia": "1 Hematita 101 · You have struck native gold!"
+   },
+   {
+    "trecho": "prata nativa",
+    "rotulo": "sustentada",
+    "evidencia": "17 Opala 102 · You have struck native silver!"
+   },
+   {
+    "trecho": "ametista",
+    "rotulo": "sustentada",
+    "evidencia": "23 Opala 102 · You have struck amethyst!"
+   },
+   {
+    "trecho": "berilo amarelo-mel",
+    "rotulo": "sustentada",
+    "evidencia": "15 Opala 102 · You have struck honey yellow beryl!"
+   },
+   {
+    "trecho": "Lá havia ouro nativo, prata nativa, ametista e berilo amarelo-mel",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os avisos minerais não especificam que esses depósitos ficavam dentro da vasta caverna."
+   },
+   {
+    "trecho": "Certa noite",
+    "rotulo": "nao_aparece",
+    "evidencia": "O registro fornece o dia da possessão, não o período do dia."
+   },
+   {
+    "trecho": "Erib Melbililir, a taverneira",
+    "rotulo": "sustentada",
+    "evidencia": "Erib Melbililir | feminino | ano 44 | viva | Mason; Tavern Keeper"
+   },
+   {
+    "trecho": "foi possuída",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir, Tavern Keeper has been possessed!"
+   },
+   {
+    "trecho": "Ela reivindicou uma oficina de pedreiro",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir has claimed a Stoneworker's Workshop."
+   },
+   {
+    "trecho": "uma construção misteriosa",
+    "rotulo": "sustentada",
+    "evidencia": "2 Obsidiana 102 · Erib Melbililir has begun a mysterious construction!"
+   },
+   {
+    "trecho": "criou Atulegdoth",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth"
+   },
+   {
+    "trecho": "um cofre de argilito",
+    "rotulo": "sustentada",
+    "evidencia": "Atulegdoth, a mudstone coffer!"
+   },
+   {
+    "trecho": "que ofereceu ao Castelo do Chiado",
+    "rotulo": "sustentada",
+    "evidencia": "She offers it to The Castle of Sizzling."
+   },
+   {
+    "trecho": "Na mesma época",
+    "rotulo": "sustentada",
+    "evidencia": "2 Obsidiana 102 · Stukos Imushgusgash, Papermaker has given birth to a girl."
+   },
+   {
+    "trecho": "Stukos Imushgusgash, a papeleira",
+    "rotulo": "sustentada",
+    "evidencia": "Stukos Imushgusgash | feminino | ano 61 | viva | Papermaker"
+   },
+   {
+    "trecho": "deu à luz uma menina",
+    "rotulo": "sustentada",
+    "evidencia": "Stukos Imushgusgash, Papermaker has given birth to a girl."
+   },
+   {
+    "trecho": "Veio mais uma primavera",
+    "rotulo": "sustentada",
+    "evidencia": "Granito (primavera). A linha do tempo passa de 28 Obsidiana 102 para 2 Granito 103."
+   },
+   {
+    "trecho": "Uma caravana élfica chegou",
+    "rotulo": "sustentada",
+    "evidencia": "14 Granito 103 · A elven caravan from Rathè Ethóca has arrived."
+   },
+   {
+    "trecho": "de Rathè Ethóca",
+    "rotulo": "sustentada",
+    "evidencia": "A elven caravan from Rathè Ethóca has arrived."
+   },
+   {
+    "trecho": "negociou",
+    "rotulo": "sustentada",
+    "evidencia": "20 Ardósia 103 · caravana de Rathè Ethóca negociou com Rimtar Umstiz (valor 9023 → 9023)"
+   },
+   {
+    "trecho": "com cautela",
+    "rotulo": "sustentada",
+    "evidencia": "Overall trade sentiments are cautious."
+   },
+   {
+    "trecho": "partiu",
+    "rotulo": "sustentada",
+    "evidencia": "12 Ardósia 103 · The merchants from Rathè Ethóca have embarked on their journey."
+   },
+   {
+    "trecho": "negociou com cautela e partiu",
+    "rotulo": "contradiz",
+    "evidencia": "A partida é registrada em 12 Ardósia 103 e a negociação em 20 Ardósia 103."
+   },
+   {
+    "trecho": "Momuz Duthalnil, a cozinheira",
+    "rotulo": "sustentada",
+    "evidencia": "Momuz Duthalnil | feminino | ano 55 | viva | Cook"
+   },
+   {
+    "trecho": "também deu à luz uma menina",
+    "rotulo": "sustentada",
+    "evidencia": "5 Ardósia 103 · Momuz Duthalnil, Cook has given birth to a girl."
+   },
+   {
+    "trecho": "Nos pastos",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os avisos dos combates entre coelhos e porquinhos-da-índia não indicam o local."
+   },
+   {
+    "trecho": "coelhos e porquinhos-da-índia se arranhavam",
+    "rotulo": "sustentada",
+    "evidencia": "The buck rabbit scratches the cavy sow in the right front leg [...] The cavy boar scratches the doe rabbit in the lower body"
+   },
+   {
+    "trecho": "sem parar",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há vários episódios em datas diferentes, mas não uma atividade ininterrupta."
+   },
+   {
+    "trecho": "as cadelas pariam",
+    "rotulo": "sustentada",
+    "evidencia": "11 Ardósia 103 · Sigun Kibtimnär, Dog (Tame) has given birth to puppies."
+   },
+   {
+    "trecho": "ninhada após ninhada",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há nascimentos caninos em anos distintos, mas apenas uma ninhada registrada na primavera de 103."
+   },
+   {
+    "trecho": "Lá embaixo, os picos seguiam batendo na pedra de Närastesh",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há descobertas minerais, mas não registro desses golpes contínuos nem de sua localização exata."
+   },
+   {
+    "trecho": "ela continuava se abrindo em hematita",
+    "rotulo": "nao_aparece",
+    "evidencia": "A descoberta de hematita consta apenas em 20 Granito 100, não na primavera de 103."
+   },
+   {
+    "trecho": "galena",
+    "rotulo": "sustentada",
+    "evidencia": "20 Opala 102 · You have struck galena!"
+   },
+   {
+    "trecho": "turmalina",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 103 · You have struck red tourmaline!"
+   },
+   {
+    "trecho": "ela continuava se abrindo em hematita, galena e turmalina",
+    "rotulo": "nao_aparece",
+    "evidencia": "As três descobertas são registradas em períodos diferentes; não há confirmação de que continuassem ocorrendo simultaneamente na primavera de 103."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "sem que ninguém o notasse",
+    "explicacao": "Atribui a todos os habitantes uma falta de percepção não registrada."
+   },
+   {
+    "trecho": "Dia após dia, milhares de vezes, ele largava a tarefa de atualizar os registros dos estoques pelo mesmo motivo",
+    "explicacao": "A falta de escritório explica um cancelamento documentado, não milhares deles."
+   },
+   {
+    "trecho": "Ela gritou que precisava recuar.",
+    "explicacao": "A fala de Sibrek existe, mas não se registra que tenha sido gritada."
+   },
+   {
+    "trecho": "um carcaju enfurecido saltou sobre Mûthkat Ushulducim",
+    "explicacao": "O ataque está documentado, mas o salto é atribuído ao carcaju sem registro."
+   },
+   {
+    "trecho": "\"Fui atacado. Estou em pânico!\", gritou ele, enquanto o bicho lhe mordia as mãos e a coxa.",
+    "explicacao": "O pânico é confirmado, mas o grito não; a declaração precedeu as mordidas registradas."
+   },
+   {
+    "trecho": "Os pedreiros fizeram caixões de pedra.",
+    "explicacao": "A produção dos caixões é confirmada, mas a profissão de seus fabricantes não é informada."
+   },
+   {
+    "trecho": "o mesmo que tinha fugido do carcaju",
+    "explicacao": "Transforma a intenção de recuar e as esquivas em uma fuga consumada."
+   },
+   {
+    "trecho": "Quando um kea desceu sobre Närastesh, ele e seus recrutas o cercaram",
+    "explicacao": "Não há registro da descida da ave, da formação de cerco ou da subordinação de todos os combatentes."
+   },
+   {
+    "trecho": "O kea mordeu, foi ferido e escapou.",
+    "explicacao": "A fuga da ave após os ferimentos não é confirmada."
+   },
+   {
+    "trecho": "Id Isonlolok, o pescador, desistia de pescar vez após vez, amedrontado.",
+    "explicacao": "A ficha confirma um cancelamento por medo, mas não sua repetição."
+   },
+   {
+    "trecho": "um trecho da caverna desabou sobre Kogan Raltagùz",
+    "explicacao": "A proximidade dos avisos sugere a ligação, mas o desabamento não identifica nominalmente Kogan como vítima."
+   },
+   {
+    "trecho": "O impacto rachou sua mão esquerda e abriu uma artéria.",
+    "explicacao": "As lesões estão registradas, mas são atribuídas a um mineiro não identificado, não expressamente a Kogan."
+   },
+   {
+    "trecho": "Ele caiu na água, desmaiou, vomitou e voltou a ficar de pé.",
+    "explicacao": "A inconsciência de Kogan é confirmada, mas a queda na água e a atribuição de todos os demais avisos à mesma pessoa não são."
+   },
+   {
+    "trecho": "Os mineiros continuaram descendo e encontraram uma vasta caverna nas profundezas.",
+    "explicacao": "A descoberta é registrada sem identificar seus agentes nem descrever uma descida contínua."
+   },
+   {
+    "trecho": "as cadelas pariam ninhada após ninhada",
+    "explicacao": "Atribui às cadelas uma frequência de partos não documentada nessa primavera."
+   }
+  ],
+  "confianca": 3,
+  "comentario": "A crônica tem ritmo, boas cenas de combate e um contraste marcante entre a rotina e as tragédias da fortaleza. A sucessão de episódios e personagens limita o aprofundamento emocional. Apesar de preservar muitos acontecimentos, troca o sexo de vários personagens, exagera repetições e apresenta inferências como fatos."
+ }
+}

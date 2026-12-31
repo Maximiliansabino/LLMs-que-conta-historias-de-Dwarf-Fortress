@@ -1,0 +1,450 @@
+{
+ "juiz": "gpt",
+ "modelo": "gpt-6.3-astra",
+ "codigo": "T05",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 5,
+   "coerencia_2": 5,
+   "engajamento_1": 2,
+   "engajamento_2": 2,
+   "empatia_1": 2,
+   "empatia_2": 3,
+   "surpresa_1": 2,
+   "surpresa_2": 1,
+   "drama_1": 3,
+   "drama_2": 3,
+   "clareza_1": 6,
+   "clareza_2": 7
+  },
+  "historia_ou_relatorio": 3,
+  "afirmacoes": [
+   {
+    "trecho": "A Fortaleza de Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "\"Cudgel Crua\"",
+    "rotulo": "sustentada",
+    "evidencia": "Närastesh, \"Rawcudgel\". O texto apresenta uma tradução parcial do nome."
+   },
+   {
+    "trecho": "nasceu em um dia de primavera",
+    "rotulo": "sustentada",
+    "evidencia": "Fundação: 1 Granito 100; Granito (primavera)"
+   },
+   {
+    "trecho": "quando um grupo de sete anões chegou ao local",
+    "rotulo": "contradiz",
+    "evidencia": "A fundação ocorreu em 1 Granito 100, enquanto a chegada dos sete colonos ocorreu em 15 Granito 100."
+   },
+   {
+    "trecho": "um grupo de sete anões chegou ao local",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · A Dwarven Outpost: You have arrived. [...] Your party of seven is to make an outpost for the glory of all of Dalzatdastot."
+   },
+   {
+    "trecho": "estabelecer uma nova colônia",
+    "rotulo": "sustentada",
+    "evidencia": "Your party of seven is to make an outpost for the glory of all of Dalzatdastot."
+   },
+   {
+    "trecho": "determinados a estabelecer uma nova colônia",
+    "rotulo": "nao_aparece",
+    "evidencia": "A missão é registrada, mas não o estado emocional de determinação dos sete colonos."
+   },
+   {
+    "trecho": "Com poucos suprimentos",
+    "rotulo": "sustentada",
+    "evidencia": "There are almost no supplies left"
+   },
+   {
+    "trecho": "a expectativa de uma caravana de abastecimento",
+    "rotulo": "sustentada",
+    "evidencia": "You are expecting a supply caravan just before winter entombs you"
+   },
+   {
+    "trecho": "eles começaram a trabalhar",
+    "rotulo": "sustentada",
+    "evidencia": "17 Granito 100 · You have struck limonite!"
+   },
+   {
+    "trecho": "para criar uma morada segura",
+    "rotulo": "sustentada",
+    "evidencia": "Enough time to delve secure lodgings, ere the dingoes get hungry."
+   },
+   {
+    "trecho": "A primeira descoberta foi a de minerais",
+    "rotulo": "sustentada",
+    "evidencia": "17 Granito 100 · You have struck limonite!"
+   },
+   {
+    "trecho": "minerais valiosos",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra as descobertas, mas não atribui valor econômico aos minerais mencionados."
+   },
+   {
+    "trecho": "limonite",
+    "rotulo": "sustentada",
+    "evidencia": "17 Granito 100 · You have struck limonite!"
+   },
+   {
+    "trecho": "hematite",
+    "rotulo": "sustentada",
+    "evidencia": "20 Granito 100 · You have struck hematite!"
+   },
+   {
+    "trecho": "carvão bituminoso",
+    "rotulo": "sustentada",
+    "evidencia": "21 Granito 100 · You have struck bituminous coal!"
+   },
+   {
+    "trecho": "malachite",
+    "rotulo": "sustentada",
+    "evidencia": "23 Granito 100 · You have struck malachite!"
+   },
+   {
+    "trecho": "e outros",
+    "rotulo": "sustentada",
+    "evidencia": "1 Ardósia 100 · You have struck carnelian!"
+   },
+   {
+    "trecho": "os anões continuaram a trabalhar",
+    "rotulo": "sustentada",
+    "evidencia": "23 Galena 100 · Make wooden chair (10) has been completed."
+   },
+   {
+    "trecho": "criando ferramentas",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 101 · Make wooden bucket (10) has been completed."
+   },
+   {
+    "trecho": "alimentos",
+    "rotulo": "sustentada",
+    "evidencia": "8 Obsidiana 100 · Prepare easy meal (20) has been completed."
+   },
+   {
+    "trecho": "outros bens",
+    "rotulo": "sustentada",
+    "evidencia": "13 Calcário 100 · Make wooden barrel (10) has been completed."
+   },
+   {
+    "trecho": "necessários para sobreviver",
+    "rotulo": "sustentada",
+    "evidencia": "There are almost no supplies left, but with stout labor comes sustenance. Whether by bolt, plow or hook, provide for your dwarves."
+   },
+   {
+    "trecho": "Eles também começaram a construir estruturas",
+    "rotulo": "sustentada",
+    "evidencia": "16 Calcário 100 · The dwarves suspended the construction of Wall."
+   },
+   {
+    "trecho": "uma biblioteca",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há registros de livros e da fabricação de estantes, mas não da construção de uma biblioteca."
+   },
+   {
+    "trecho": "uma cozinha",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há registros de refeições preparadas, mas não da construção de uma cozinha."
+   },
+   {
+    "trecho": "A comunidade cresceu",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "novos anões chegaram à colônia",
+    "rotulo": "sustentada",
+    "evidencia": "6 Arenito 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "As chuvas",
+    "rotulo": "sustentada",
+    "evidencia": "26 Granito 100 · It has started raining."
+   },
+   {
+    "trecho": "chuvas incessantes",
+    "rotulo": "contradiz",
+    "evidencia": "3 Ardósia 100 · The weather has cleared."
+   },
+   {
+    "trecho": "os ataques de animais ferozes",
+    "rotulo": "sustentada",
+    "evidencia": "4 Opala 100 · The wolverine attacks the herbalist but He jumps away!"
+   },
+   {
+    "trecho": "lobos",
+    "rotulo": "sustentada",
+    "evidencia": "2 Pedra-da-lua 100 · The wolf bites the tavern keeper in the left lower leg, tearing the fat through the x(great horned owl leather trousers)x!"
+   },
+   {
+    "trecho": "veados",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de ataques de veados aos anões."
+   },
+   {
+    "trecho": "As chuvas incessantes e os ataques de animais ferozes, como lobos e veados, testaram a resistência dos anões",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra ferimentos e reações a ataques, mas não atribui às chuvas e aos animais esse efeito coletivo sobre a resistência dos anões."
+   },
+   {
+    "trecho": "a falta de recursos",
+    "rotulo": "sustentada",
+    "evidencia": "8 Madeira 100 · Reg Urrïthdoren, Miner cancels Make traction bench: Needs mechanisms."
+   },
+   {
+    "trecho": "a concorrência com os outros anões da região",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de concorrência regional entre os anões."
+   },
+   {
+    "trecho": "os levaram a tomar decisões difíceis",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não são registradas decisões difíceis motivadas pela escassez ou pela concorrência."
+   },
+   {
+    "trecho": "a enfrentar desafios inesperados",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de que esses desafios tenham sido inesperados ou provocados pela concorrência e pela escassez."
+   },
+   {
+    "trecho": "A morte de alguns anões",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento; 9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "o tavernista Sibrek Razkivish",
+    "rotulo": "contradiz",
+    "evidencia": "Sibrek Razkivish | feminino | ano 61 | 9 Granito 101, afogamento | Tavern Keeper"
+   },
+   {
+    "trecho": "tavernista Sibrek Razkivish",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish | feminino | ano 61 | 9 Granito 101, afogamento | Tavern Keeper"
+   },
+   {
+    "trecho": "Sibrek Razkivish",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "o operador de forno Stinthäd ïteblanggud",
+    "rotulo": "contradiz",
+    "evidencia": "Stinthäd ïteblanggud | feminino | ano 41 | 6 Granito 101, afogamento | Furnace Operator"
+   },
+   {
+    "trecho": "operador de forno Stinthäd ïteblanggud",
+    "rotulo": "sustentada",
+    "evidencia": "Stinthäd ïteblanggud | feminino | ano 41 | 6 Granito 101, afogamento | Furnace Operator"
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento"
+   },
+   {
+    "trecho": "trouxe tristeza",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra tristeza coletiva provocada pelas mortes."
+   },
+   {
+    "trecho": "sofrimento para a comunidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de sofrimento coletivo atribuído às mortes."
+   },
+   {
+    "trecho": "a determinação dos anões em sobreviver e prosperar",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro desse estado psicológico coletivo."
+   },
+   {
+    "trecho": "continuou a impulsionar suas ações",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não atribui as ações posteriores dos anões à determinação de sobreviver e prosperar."
+   },
+   {
+    "trecho": "os anões de Närastesh começaram a se estabelecer",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Stukos Imushgusgash passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "a criar uma vida mais estável",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não estabelece uma melhora geral na estabilidade das condições de vida."
+   },
+   {
+    "trecho": "Eles começaram a construir mais estruturas",
+    "rotulo": "sustentada",
+    "evidencia": "15 Calcário 101 · The dwarves suspended the construction of Smelter."
+   },
+   {
+    "trecho": "uma câmara de mineração",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há registros de mineração e descobertas subterrâneas, mas não da construção de uma câmara de mineração."
+   },
+   {
+    "trecho": "um depósito de armas",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso de 8 Hematita 101 registra a fabricação de suportes para armas, não a construção de um depósito de armas."
+   },
+   {
+    "trecho": "A comunidade cresceu, e novos anões chegaram à colônia.",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Some migrants have arrived."
+   },
+   {
+    "trecho": "A relação com os outros anões da região também melhorou",
+    "rotulo": "nao_aparece",
+    "evidencia": "As caravanas de Dalzatdastot de 101 e 102 apresentam a mesma avaliação: Overall trade sentiments are lukewarm. Não há registro de melhora nas relações."
+   },
+   {
+    "trecho": "a colônia começou a se integrar à comunidade das outras fortalezas anãs",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra contatos comerciais e diplomáticos, mas não um processo de integração a uma comunidade de fortalezas."
+   },
+   {
+    "trecho": "A chegada de novos anões",
+    "rotulo": "sustentada",
+    "evidencia": "4 Malaquita 102 · Some migrants have arrived."
+   },
+   {
+    "trecho": "a expansão da colônia",
+    "rotulo": "sustentada",
+    "evidencia": "Membros com figura histórica: 109 (84 pessoas, 25 animais). A expedição inicial tinha sete integrantes."
+   },
+   {
+    "trecho": "trouxeram novas oportunidades",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro que atribua novas oportunidades à imigração ou à expansão."
+   },
+   {
+    "trecho": "desafios para os anões de Närastesh",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra dificuldades, mas não estabelece que tenham sido causadas pela chegada de migrantes ou pela expansão."
+   },
+   {
+    "trecho": "A colônia enfrentou desafios como a falta de recursos",
+    "rotulo": "sustentada",
+    "evidencia": "5 Pedra-da-lua 102 · Rith Orsharushat, Lye Maker cancels Make steel bars: Needs flux boulders."
+   },
+   {
+    "trecho": "os ataques de animais ferozes",
+    "rotulo": "sustentada",
+    "evidencia": "26 Galena 102 · The black bear bites the axedwarf in the lower body, tearing the fat through the x(dog leather shirt)x!"
+   },
+   {
+    "trecho": "a concorrência com os outros anões da região",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de concorrência com outros anões da região."
+   },
+   {
+    "trecho": "os anões de Närastesh continuaram a trabalhar",
+    "rotulo": "sustentada",
+    "evidencia": "11 Pedra-da-lua 102 · Prepare lavish meal (50) has been completed."
+   },
+   {
+    "trecho": "a lutar",
+    "rotulo": "sustentada",
+    "evidencia": "26 Galena 102 · The axedwarf hacks the black bear in the head with his (copper battle axe) and the severed part sails off in an arc!"
+   },
+   {
+    "trecho": "para sobreviver e prosperar",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de que esse fosse o motivo coletivo das ações e dos combates posteriores."
+   },
+   {
+    "trecho": "a Fortaleza de Närastesh, \"Cudgel Crua\", cresceu",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 103 · Some migrants have arrived."
+   },
+   {
+    "trecho": "se desenvolveu",
+    "rotulo": "sustentada",
+    "evidencia": "4 Calcário 102 · Mörul Koletas, Weaver has been elected mayor. 19 Madeira 102 · The Guild of Dales, a farmers guild, has been established."
+   },
+   {
+    "trecho": "tornando-se uma comunidade forte",
+    "rotulo": "nao_aparece",
+    "evidencia": "O crescimento populacional e institucional não demonstra, por si só, que a comunidade se tornou forte."
+   },
+   {
+    "trecho": "unida",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não existe avaliação registrada da união entre os moradores."
+   },
+   {
+    "trecho": "Os anões de Närastesh aprenderam a lidar com os desafios da vida em uma colônia anã",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de um aprendizado coletivo dessa natureza."
+   },
+   {
+    "trecho": "a valorizar a sua comunidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra uma mudança nos valores dos moradores em relação à comunidade."
+   },
+   {
+    "trecho": "a sua determinação em sobreviver",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de que os moradores tenham passado a valorizar a própria determinação em sobreviver."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "determinados a estabelecer uma nova colônia",
+    "explicacao": "A missão de estabelecer a colônia é registrada, mas a determinação dos sete anões é presumida."
+   },
+   {
+    "trecho": "Eles também começaram a construir estruturas, como uma biblioteca e uma cozinha.",
+    "explicacao": "Atribui aos anões duas construções específicas não registradas."
+   },
+   {
+    "trecho": "As chuvas incessantes e os ataques de animais ferozes, como lobos e veados, testaram a resistência dos anões.",
+    "explicacao": "Atribui um efeito coletivo às chuvas e aos ataques, além de incluir ataques de veados não registrados."
+   },
+   {
+    "trecho": "a falta de recursos e a concorrência com os outros anões da região os levaram a tomar decisões difíceis e a enfrentar desafios inesperados.",
+    "explicacao": "A escassez aparece na ficha, mas a concorrência, as decisões difíceis e essa relação causal não aparecem."
+   },
+   {
+    "trecho": "A morte de alguns anões, como o tavernista Sibrek Razkivish e o operador de forno Stinthäd ïteblanggud, trouxe tristeza e sofrimento para a comunidade.",
+    "explicacao": "As mortes são confirmadas, mas a reação emocional coletiva não foi registrada."
+   },
+   {
+    "trecho": "a determinação dos anões em sobreviver e prosperar continuou a impulsionar suas ações.",
+    "explicacao": "Atribui uma motivação coletiva persistente às ações dos moradores."
+   },
+   {
+    "trecho": "os anões de Närastesh começaram a se estabelecer e a criar uma vida mais estável.",
+    "explicacao": "Atribui aos anões a criação de condições de vida mais estáveis sem confirmação dessa mudança."
+   },
+   {
+    "trecho": "Eles começaram a construir mais estruturas, como uma câmara de mineração e um depósito de armas.",
+    "explicacao": "Atribui aos moradores a construção de instalações não documentadas."
+   },
+   {
+    "trecho": "a colônia começou a se integrar à comunidade das outras fortalezas anãs.",
+    "explicacao": "Transforma contatos comerciais e diplomáticos em um processo de integração não registrado."
+   },
+   {
+    "trecho": "A chegada de novos anões e a expansão da colônia trouxeram novas oportunidades e desafios para os anões de Närastesh.",
+    "explicacao": "A ficha não estabelece essa relação causal entre crescimento, oportunidades e dificuldades."
+   },
+   {
+    "trecho": "os anões de Närastesh continuaram a trabalhar e a lutar para sobreviver e prosperar.",
+    "explicacao": "O trabalho e os combates são registrados, mas o propósito coletivo atribuído a eles não é."
+   },
+   {
+    "trecho": "cresceu e se desenvolveu, tornando-se uma comunidade forte e unida.",
+    "explicacao": "Apresenta força e união como consequências do desenvolvimento sem evidência sobre a coesão da comunidade."
+   },
+   {
+    "trecho": "Os anões de Närastesh aprenderam a lidar com os desafios da vida em uma colônia anã e a valorizar a sua comunidade e a sua determinação em sobreviver.",
+    "explicacao": "Atribui aos moradores aprendizado e transformação de valores não documentados."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "A história tem linguagem acessível e uma sequência geral compreensível, mas repete informações e substitui episódios concretos por generalizações. As mortes recebem pouco desenvolvimento dramático, e os personagens quase não são individualizados. A narrativa inventa conflitos, construções e sentimentos coletivos, além de apresentar incorretamente o sexo das duas personagens falecidas."
+ }
+}

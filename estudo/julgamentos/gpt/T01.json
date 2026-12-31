@@ -1,0 +1,262 @@
+{
+ "juiz": "gpt",
+ "modelo": "gpt-6.3-astra",
+ "codigo": "T01",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 5,
+   "coerencia_2": 6,
+   "engajamento_1": 3,
+   "engajamento_2": 3,
+   "empatia_1": 3,
+   "empatia_2": 4,
+   "surpresa_1": 5,
+   "surpresa_2": 3,
+   "drama_1": 4,
+   "drama_2": 5,
+   "clareza_1": 6,
+   "clareza_2": 6
+  },
+  "historia_ou_relatorio": 4,
+  "afirmacoes": [
+   {
+    "trecho": "A Crônica de Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "uma fortaleza de anões",
+    "rotulo": "sustentada",
+    "evidencia": "A Dwarven Outpost: You have arrived."
+   },
+   {
+    "trecho": "habitada por seres fortes",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não caracteriza os habitantes coletivamente como fortes."
+   },
+   {
+    "trecho": "e corajosos",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de coragem como característica geral dos habitantes."
+   },
+   {
+    "trecho": "era um lugar onde a morte não era estranha",
+    "rotulo": "sustentada",
+    "evidencia": "Stinthäd ïteblanggud | 14309 | morte confirmada no save ano 101; Sibrek Razkivish | 14724 | morte confirmada no save ano 101; Kosoth Kastariden | 14822 | morte confirmada no save ano 102"
+   },
+   {
+    "trecho": "Sibrek Razkivish e Stinthäd ïteblanggud, dois anões",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Sibrek Razkivish passou a ser settler em Närastesh; 6 Arenito 100 · Stinthäd ïteblanggud passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "trabalhavam em conjunto",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os avisos registram cancelamentos individuais da mesma tarefa no mesmo dia, mas não confirmam trabalho conjunto."
+   },
+   {
+    "trecho": "para preencher um lago",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "para preencher um lago",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "enfrentaram terreno perigoso",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "enfrentaram terreno perigoso",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "suas vidas foram interrompidas abruptamente quando enfrentaram terreno perigoso",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os cancelamentos ocorreram em 5 Granito 101, enquanto as mortes ocorreram em 6 e 9 Granito 101. Não há registro de que tenham morrido durante essa tarefa ou por causa daquele terreno."
+   },
+   {
+    "trecho": "afundaram",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra afogamentos, mas não descreve como as duas entraram na água ou afundaram."
+   },
+   {
+    "trecho": "morrendo afogados",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento"
+   },
+   {
+    "trecho": "morrendo afogados",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "a morte não é o fim para os anões de Närastesh",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há dois retornos como fantasma registrados, mas não uma regra geral de retorno após a morte para os habitantes."
+   },
+   {
+    "trecho": "Sibrek Razkivish retornou como um fantasma",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt)"
+   },
+   {
+    "trecho": "assombrando a fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Mais tarde, o fantasma de Stinthäd ïteblanggud também se ergueu",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "Mais tarde",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt); 14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "Kosoth Kastariden, um anão",
+    "rotulo": "sustentada",
+    "evidencia": "Kosoth Kastariden | masculino | ano 80 | 4 Pedra-da-lua 102, sede | Weaponsmith"
+   },
+   {
+    "trecho": "foi tomado por um humor feérico",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden entrou em humor feérico"
+   },
+   {
+    "trecho": "abandonar sua tarefa",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane."
+   },
+   {
+    "trecho": "um humor feérico, o que o levou a abandonar sua tarefa",
+    "rotulo": "contradiz",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane."
+   },
+   {
+    "trecho": "cair em melancolia",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith is stricken by melancholy!"
+   },
+   {
+    "trecho": "um humor feérico, o que o levou a abandonar sua tarefa e cair em melancolia",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden entrou em melancolia depois de não completar o humor estranho"
+   },
+   {
+    "trecho": "Sua vida foi marcada por um humor estranho",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden entrou em melancolia depois de não completar o humor estranho"
+   },
+   {
+    "trecho": "morrer de sede",
+    "rotulo": "sustentada",
+    "evidencia": "4 Pedra-da-lua 102 · Kosoth Kastariden morreu: sede"
+   },
+   {
+    "trecho": "um humor estranho que o levou a morrer de sede",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra o humor estranho, a melancolia e a morte por sede em sequência, mas não estabelece que o humor tenha causado a morte."
+   },
+   {
+    "trecho": "a história de Erib Melbililir foi a que mais chamou a atenção",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro da atenção recebida pela história de Erib nem de sua repercussão entre os habitantes."
+   },
+   {
+    "trecho": "Ele foi tomado",
+    "rotulo": "contradiz",
+    "evidencia": "Erib Melbililir | feminino | ano 44 | viva | Mason; Tavern Keeper"
+   },
+   {
+    "trecho": "foi tomado por uma possessão",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir entrou em possessão"
+   },
+   {
+    "trecho": "que o levou a criar um artefato",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir has claimed a Stoneworker's Workshop.; 2 Obsidiana 102 · Erib Melbililir has begun a mysterious construction!; 6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)"
+   },
+   {
+    "trecho": "criar um artefato",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)"
+   },
+   {
+    "trecho": "misterioso",
+    "rotulo": "sustentada",
+    "evidencia": "2 Obsidiana 102 · Erib Melbililir has begun a mysterious construction!"
+   },
+   {
+    "trecho": "chamado Atulegdoth",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir, Tavern Keeper has created Atulegdoth, a mudstone coffer!"
+   },
+   {
+    "trecho": "seu humor estranho terminou num artefato",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir, Tavern Keeper cancels Sleep: Taken by mood.; 6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)"
+   },
+   {
+    "trecho": "um anão que enfrentou a morte",
+    "rotulo": "nao_aparece",
+    "evidencia": "Erib está registrada como viva. Não há registro de que tenha passado por uma experiência de quase morte."
+   },
+   {
+    "trecho": "um anão que enfrentou a morte e a possessão",
+    "rotulo": "contradiz",
+    "evidencia": "Erib Melbililir | feminino | ano 44 | viva | Mason; Tavern Keeper"
+   },
+   {
+    "trecho": "enfrentou a morte e a possessão",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir, Tavern Keeper has been possessed!"
+   },
+   {
+    "trecho": "sua força e coragem",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra ações e acontecimentos específicos, mas não atribui força e coragem aos personagens como traços coletivos."
+   },
+   {
+    "trecho": "vidas marcadas por aventure e coragem",
+    "rotulo": "nao_aparece",
+    "evidencia": "Essa caracterização geral das vidas dos anões é uma interpretação do narrador, não uma informação registrada."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "trabalhavam em conjunto para preencher um lago",
+    "explicacao": "A mesma tarefa aparece nos avisos das duas personagens, mas não há confirmação de que colaborassem diretamente."
+   },
+   {
+    "trecho": "suas vidas foram interrompidas abruptamente quando enfrentaram terreno perigoso e afundaram, morrendo afogados",
+    "explicacao": "O texto associa os afogamentos ao terreno perigoso e à tarefa de encher o lago, embora os registros não estabeleçam essa ligação."
+   },
+   {
+    "trecho": "um humor feérico, o que o levou a abandonar sua tarefa",
+    "explicacao": "O aviso atribui o cancelamento do humor estranho à insanidade, não diretamente ao início do humor feérico."
+   },
+   {
+    "trecho": "um humor estranho que o levou a morrer de sede",
+    "explicacao": "A sucessão temporal entre humor estranho, melancolia e desidratação não comprova a relação causal apresentada."
+   },
+   {
+    "trecho": "um anão que enfrentou a morte e a possessão",
+    "explicacao": "A possessão de Erib está documentada, mas o enfrentamento da morte não."
+   },
+   {
+    "trecho": "a forma como eles enfrentam essas adversidades é um testemunho de sua força e coragem",
+    "explicacao": "O narrador atribui qualidades psicológicas coletivas aos anões sem registro que sustente essa generalização."
+   }
+  ],
+  "confianca": 3,
+  "comentario": "A crônica apresenta uma sequência clara e estabelece um contraste interessante entre os destinos de Kosoth e Erib. Entretanto, as reflexões repetitivas sobre coragem e crueldade substituem o desenvolvimento dos personagens e reduzem o impacto dramático. A identificação incorreta do sexo de Erib e as relações causais não comprovadas comprometem a fidelidade aos registros."
+ }
+}

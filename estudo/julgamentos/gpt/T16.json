@@ -1,0 +1,468 @@
+{
+ "juiz": "gpt",
+ "modelo": "gpt-6.3-astra",
+ "codigo": "T16",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 4,
+   "coerencia_2": 3,
+   "engajamento_1": 2,
+   "engajamento_2": 2,
+   "empatia_1": 2,
+   "empatia_2": 2,
+   "surpresa_1": 2,
+   "surpresa_2": 1,
+   "drama_1": 2,
+   "drama_2": 3,
+   "clareza_1": 5,
+   "clareza_2": 4
+  },
+  "historia_ou_relatorio": 2,
+  "afirmacoes": [
+   {
+    "trecho": "Na fortaleza de Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "História de Närastesh (\"Rawcudgel\") — extraída do save"
+   },
+   {
+    "trecho": "o ano de 103 começou de forma tranquila",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não caracteriza o início de 103 como tranquilo."
+   },
+   {
+    "trecho": "logo se tornou uma época de mudanças",
+    "rotulo": "sustentada",
+    "evidencia": "4 Granito 103 · Mörul Koletas, mayor has ended a mandate. 2 Ardósia 103 · Some migrants have arrived."
+   },
+   {
+    "trecho": "e desafios",
+    "rotulo": "sustentada",
+    "evidencia": "7 Ardósia 103 · Zon Nishònul, Dwarven Child cancels Eat: Item inaccessible."
+   },
+   {
+    "trecho": "A fundação da fortaleza remonta a 1 Granito 100",
+    "rotulo": "sustentada",
+    "evidencia": "Fundação:  1 Granito 100"
+   },
+   {
+    "trecho": "Dalzatdastot fundou o local",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh"
+   },
+   {
+    "trecho": "No início de 103, a fortaleza já possuía um grande número de membros",
+    "rotulo": "sustentada",
+    "evidencia": "A linha do tempo registra sucessivas levas de colonos em 100 e 102, anteriores ao início de 103."
+   },
+   {
+    "trecho": "109 pessoas",
+    "rotulo": "contradiz",
+    "evidencia": "Membros com figura histórica: 109 (84 pessoas, 25 animais)"
+   },
+   {
+    "trecho": "25 animais com figura histórica",
+    "rotulo": "sustentada",
+    "evidencia": "Membros com figura histórica: 109 (84 pessoas, 25 animais)"
+   },
+   {
+    "trecho": "No início de 103",
+    "rotulo": "nao_aparece",
+    "evidencia": "A contagem de animais corresponde à extração de 2 Felsito 103; não há uma contagem específica para o começo do ano."
+   },
+   {
+    "trecho": "setteiros, como Reg Urrïthdoren",
+    "rotulo": "sustentada",
+    "evidencia": "Reg Urrïthdoren passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "e Nil Inoloddom",
+    "rotulo": "sustentada",
+    "evidencia": "Nil Inoloddom passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Reg Urrïthdoren e Nil Inoloddom, que chegaram à fortaleza em 15 Granito 100",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Reg Urrïthdoren passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Nil Inoloddom, que chegaram à fortaleza em 15 Granito 100",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Nil Inoloddom passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "outros membros, como Kogan Raltagùz",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Kogan Raltagùz passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Ustuth Dîshmabdèg",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Ustuth Dîshmabdèg passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Zefon Inséleshtân",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Zefon Inséleshtân passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "que desempenhavam papéis importantes na comunidade",
+    "rotulo": "sustentada",
+    "evidencia": "Kogan Raltagùz trocou de ofício: stonecrafter → miner; Ustuth Dîshmabdèg trocou de ofício: mason → stoneworker; Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader)."
+   },
+   {
+    "trecho": "a fortaleza também tinha uma rica história de artesanato",
+    "rotulo": "sustentada",
+    "evidencia": "A seção “Obras-primas no período” registra trabalhos de Melbil Umaravuz, Kogan Raltagùz, Deler Ebalurdim e Mistêm Ushatniral."
+   },
+   {
+    "trecho": "membros como Melbil Umaravuz",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Melbil Umaravuz passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Melbil Umaravuz, que criou várias obras-primas",
+    "rotulo": "sustentada",
+    "evidencia": "Melbil Umaravuz — 6 (HighMaster)"
+   },
+   {
+    "trecho": "em diferentes níveis de habilidade",
+    "rotulo": "sustentada",
+    "evidencia": "Melbil Umaravuz — 2 (Accomplished); Melbil Umaravuz — 2 (Great); Melbil Umaravuz — 2 (Master); Melbil Umaravuz — 1 (Expert); Melbil Umaravuz — 1 (Professional)"
+   },
+   {
+    "trecho": "a fortaleza era conhecida por suas estruturas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro da reputação arquitetônica de Närastesh."
+   },
+   {
+    "trecho": "a grande fortaleza de pedra",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há registros de objetos e construções de pedra, mas nenhuma descrição de uma grande fortaleza de pedra."
+   },
+   {
+    "trecho": "que servia como um símbolo da comunidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não atribui significado simbólico a nenhuma construção."
+   },
+   {
+    "trecho": "a vida na fortaleza não sempre foi tranquila",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento; 28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "um grupo de migrantes chegou à fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "Em 20 Malaquita 100",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "trazendo consigo suas habilidades",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra a chegada e alguns ofícios, mas não especifica as habilidades trazidas pelo grupo."
+   },
+   {
+    "trecho": "e experiências",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não são descritas experiências anteriores desse grupo de migrantes."
+   },
+   {
+    "trecho": "a fortaleza enfrentou desafios naturais",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "a queda de uma seção da caverna",
+    "rotulo": "sustentada",
+    "evidencia": "A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "em 28 Hematita 102",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "que ameaçou a segurança dos membros",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · Kogan Raltagùz, Miner cancels Dig channel: Unconscious. The miner's left hand takes the full force of the impact and the part splits in gore!"
+   },
+   {
+    "trecho": "A fortaleza também tinha uma rica cultura",
+    "rotulo": "sustentada",
+    "evidencia": "Obras escritas (372); Formas citadas (10); Imagens (51; 0 lidas)"
+   },
+   {
+    "trecho": "e tradição",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não descreve tradições próprias da comunidade."
+   },
+   {
+    "trecho": "Membros como Avuz Siltulon",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Avuz Siltulon passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "e Kikrost Dumatdetes",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Kikrost Dumatdetes passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Avuz Siltulon e Kikrost Dumatdetes tinham uma longa história de habilidades e experiências",
+    "rotulo": "sustentada",
+    "evidencia": "ano 84 · Avuz Siltulon trocou de ofício: standard → bard em Tulonstinthäd; 1 Obsidiana 91 · Avuz Siltulon tornou-se aprendiz de Zas Bukètlikot"
+   },
+   {
+    "trecho": "Kikrost Dumatdetes tinham uma longa história de habilidades e experiências",
+    "rotulo": "sustentada",
+    "evidencia": "ano 75 · Kikrost Dumatdetes trocou de ofício: standard → prophet em Dodókesdor. A ficha também registra competições nos anos 81, 90, 92 e 95."
+   },
+   {
+    "trecho": "competições de habilidades",
+    "rotulo": "sustentada",
+    "evidencia": "4 Hematita 92 · competição de Orshetzasit em Cilobäs: 7 competidores, venceu Aban Sastresrimtar (goblin); 8 Galena 81 · competição de Litast Ushat em Sarveshoshur: 7 competidores, venceu Rigòth Shagognish (goblin)"
+   },
+   {
+    "trecho": "alguns deles até mesmo conquistaram prêmios",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de prêmios para Avuz ou Kikrost. Os vencedores identificados nas competições são Aban Sastresrimtar e Rigòth Shagognish."
+   },
+   {
+    "trecho": "a fortaleza era conhecida por suas festas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registros de festas nem de reputação associada a elas."
+   },
+   {
+    "trecho": "e celebrações",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não são registradas celebrações comunitárias."
+   },
+   {
+    "trecho": "a comemoração do aniversário de fundação",
+    "rotulo": "nao_aparece",
+    "evidencia": "A data de fundação está registrada, mas nenhuma comemoração de aniversário aparece."
+   },
+   {
+    "trecho": "a fortaleza também enfrentou desafios internos",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain. 5 Granito 101 · Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "Membros como Sibrek Razkivish",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Sibrek Razkivish passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "e Mörul Rithzâmkol",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Mörul Rithzâmkol passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Sibrek Razkivish e Mörul Rithzâmkol sofreram acidentes",
+    "rotulo": "nao_aparece",
+    "evidencia": "Sibrek morreu por afogamento e sofreu um ataque de lobo, mas a ficha não classifica esses episódios como acidentes."
+   },
+   {
+    "trecho": "Mörul Rithzâmkol sofreram acidentes",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há acidente registrado para Mörul Rithzâmkol."
+   },
+   {
+    "trecho": "Sibrek Razkivish e Mörul Rithzâmkol sofreram acidentes e ficaram feridos",
+    "rotulo": "sustentada",
+    "evidencia": "Quanto aos ferimentos de Sibrek: The wolf bites the tavern keeper in the left lower leg, tearing the fat through the x(great horned owl leather trousers)x!"
+   },
+   {
+    "trecho": "Mörul Rithzâmkol sofreram acidentes e ficaram feridos",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de ferimentos de Mörul Rithzâmkol."
+   },
+   {
+    "trecho": "a fortaleza enfrentou problemas de saúde",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · The miner looks sick!; 10 Arenito 102 · Kosoth Kastariden, Weaponsmith is stricken by melancholy!"
+   },
+   {
+    "trecho": "problemas de saúde, com a morte de membros como Stinthäd ïteblanggud e Sibrek Razkivish",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os registros identificam afogamento nas duas mortes, sem vinculá-las a problemas prévios de saúde."
+   },
+   {
+    "trecho": "membros como Stinthäd ïteblanggud",
+    "rotulo": "sustentada",
+    "evidencia": "6 Arenito 100 · Stinthäd ïteblanggud passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "a morte de membros como Stinthäd ïteblanggud",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento"
+   },
+   {
+    "trecho": "e Sibrek Razkivish",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "A comunidade da fortaleza também foi afetada pela perda de membros",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress! 14 Felsito 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud e Sibrek Razkivish foram enterrados",
+    "rotulo": "nao_aparece",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud foi posto para descansar (memorial). Um memorial não comprova o sepultamento do corpo."
+   },
+   {
+    "trecho": "Sibrek Razkivish foram enterrados",
+    "rotulo": "nao_aparece",
+    "evidencia": "4 Galena 102 · Sibrek Razkivish foi posto para descansar (memorial). Não há registro explícito de sepultamento."
+   },
+   {
+    "trecho": "a fortaleza deu um tributo a eles",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud foi posto para descansar (memorial)"
+   },
+   {
+    "trecho": "a fortaleza deu um tributo a eles",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Sibrek Razkivish foi posto para descansar (memorial)"
+   },
+   {
+    "trecho": "a fortaleza também enfrentou desafios econômicos",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há registros de falta de materiais e de negociações, mas nenhuma crise econômica identificada nos termos apresentados."
+   },
+   {
+    "trecho": "a queda do valor do comércio",
+    "rotulo": "contradiz",
+    "evidencia": "Os valores das negociações registradas são 27077 → 27077, 26805 → 26925, 28772 → 28772 e 9023 → 9023. Nenhuma dessas operações registra redução de valor."
+   },
+   {
+    "trecho": "em 2 Pedra-da-lua 102",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há negociação nem alteração comercial registrada nessa data."
+   },
+   {
+    "trecho": "a fortaleza também continuou a crescer",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 103 · Some migrants have arrived."
+   },
+   {
+    "trecho": "e se desenvolver",
+    "rotulo": "sustentada",
+    "evidencia": "19 Madeira 102 · The Guild of Dales, a farmers guild, has been established. 6 Obsidiana 102 · Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)"
+   },
+   {
+    "trecho": "Zefon Inséleshtân e Mûthkat Ushulducim continuaram a desempenhar papéis importantes na comunidade",
+    "rotulo": "sustentada",
+    "evidencia": "15 Madeira 102 · Zefon Inséleshtân, manager cancels Butcher an animal: Needs butcherable unrotten nearby item."
+   },
+   {
+    "trecho": "Mûthkat Ushulducim continuaram a desempenhar papéis importantes na comunidade",
+    "rotulo": "sustentada",
+    "evidencia": "18 Madeira 102 · Mûthkat Ushulducim has become a militia commander."
+   },
+   {
+    "trecho": "a fortaleza recebeu novos membros, como Stukos Imushgusgash",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Stukos Imushgusgash passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "e ïteb Stinasën",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · ïteb Stinasën passou a ser settler em Närastesh"
+   },
+   {
+    "trecho": "que trouxeram consigo suas habilidades",
+    "rotulo": "nao_aparece",
+    "evidencia": "Stukos aparece como Papermaker e ïteb como Stonecutter e Miner, mas não há registro das habilidades que possuíam ao chegar."
+   },
+   {
+    "trecho": "e experiências",
+    "rotulo": "nao_aparece",
+    "evidencia": "Stukos Imushgusgash e ïteb Stinasën figuram na lista de pessoas sem eventos registrados antes da fundação."
+   },
+   {
+    "trecho": "a fortaleza de Närastesh foi um lugar de grande importância",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não estabelece a importância da fortaleza em relação ao mundo ou a outras comunidades."
+   },
+   {
+    "trecho": "e rica história",
+    "rotulo": "sustentada",
+    "evidencia": "Eventos do mundo examinados: 66672; ligados à fortaleza ou a seus membros: 316"
+   },
+   {
+    "trecho": "os membros trabalharam juntos",
+    "rotulo": "sustentada",
+    "evidencia": "The dwarves suspended the construction of Wall. A ficha também registra diversos membros envolvidos na tarefa Fill pond."
+   },
+   {
+    "trecho": "para construir uma comunidade forte e próspera",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro desse objetivo coletivo específico. A missão inicial era estabelecer um posto avançado para a glória de Dalzatdastot."
+   },
+   {
+    "trecho": "Apesar dos desafios e obstáculos, a fortaleza continuou a crescer",
+    "rotulo": "sustentada",
+    "evidencia": "Após as três mortes registradas, houve nova imigração: 2 Ardósia 103 · Some migrants have arrived."
+   },
+   {
+    "trecho": "e se desenvolver",
+    "rotulo": "sustentada",
+    "evidencia": "15 Opala 102 · You have discovered an expansive cavern deep underground. 6 Obsidiana 102 · Atulegdoth (☼«☼mudstone coffer☼»☼) foi guardado na fortaleza"
+   },
+   {
+    "trecho": "os membros continuaram a desempenhar papéis importantes na comunidade",
+    "rotulo": "sustentada",
+    "evidencia": "4 Granito 103 · Mörul Koletas, mayor has ended a mandate. 5 Ardósia 103 · Momuz Duthalnil, Cook has given birth to a girl."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "que servia como um símbolo da comunidade",
+    "explicacao": "Atribui à construção uma função simbólica não registrada."
+   },
+   {
+    "trecho": "trazendo consigo suas habilidades e experiências",
+    "explicacao": "A chegada dos migrantes é confirmada, mas suas contribuições e experiências anteriores não são especificadas."
+   },
+   {
+    "trecho": "alguns deles até mesmo conquistaram prêmios em competições de habilidades",
+    "explicacao": "Atribui conquistas aos membros sem registro de premiação; os vencedores identificados são outros personagens."
+   },
+   {
+    "trecho": "a comemoração do aniversário de fundação",
+    "explicacao": "Atribui à comunidade a realização de uma comemoração inexistente nos registros."
+   },
+   {
+    "trecho": "Sibrek Razkivish e Mörul Rithzâmkol sofreram acidentes e ficaram feridos",
+    "explicacao": "Os ferimentos documentados de Sibrek ocorreram em combate com um lobo. Não há acidente ou ferimento registrado para Mörul."
+   },
+   {
+    "trecho": "problemas de saúde, com a morte de membros como Stinthäd ïteblanggud e Sibrek Razkivish",
+    "explicacao": "Associa as mortes a problemas de saúde sem estabelecer que ambas decorreram de afogamento."
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud e Sibrek Razkivish foram enterrados",
+    "explicacao": "Transforma a realização de memoriais em sepultamentos físicos não confirmados."
+   },
+   {
+    "trecho": "desafios econômicos, com a queda do valor do comércio em 2 Pedra-da-lua 102",
+    "explicacao": "Relaciona uma dificuldade econômica a uma queda comercial que não consta dos registros."
+   },
+   {
+    "trecho": "Stukos Imushgusgash e ïteb Stinasën, que trouxeram consigo suas habilidades e experiências",
+    "explicacao": "Atribui às duas personagens contribuições anteriores à chegada que a ficha não descreve."
+   },
+   {
+    "trecho": "os membros trabalharam juntos para construir uma comunidade forte e próspera",
+    "explicacao": "Atribui aos membros uma motivação coletiva específica que não foi registrada."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "O texto apresenta acontecimentos reais de maneira acessível, mas a repetição de conectivos e os saltos cronológicos prejudicam a narrativa. Os personagens são pouco desenvolvidos, e acontecimentos dramáticos acabam reduzidos a generalidades. A contagem incorreta de pessoas e a invenção de festas, premiações e dificuldades comerciais comprometem a fidelidade."
+ }
+}
