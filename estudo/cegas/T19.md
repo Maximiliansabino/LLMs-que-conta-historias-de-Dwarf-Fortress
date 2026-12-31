@@ -1,0 +1,25 @@
+# Närastesh, a Casa dos Que Voltaram
+
+No primeiro dia de Granito do ano 100, Dalzatdastot fundou Närastesh. Quinze dias depois chegaram os sete que iriam habitá-la, ao fim da longa travessia desde as Casas da Montanha até aquela terra selvagem: Reg Urrïthdoren, Nil Inoloddom, Melbil Umaravuz, Kogan Raltagùz, Cog Roldethasmel, Ustuth Dîshmabdèg e Zefon Inséleshtân. Zefon chegou como líder da expedição de Rimtar Umstiz, e cinco dias depois já era amante de Ustuth. Antes de terminar o mês, tornou-se também administrador, e Nil passou a cuidar dos livros.
+
+Aquele primeiro ano foi de mãos trocando de ofício. Melbil deixou de ser marceneiro de entalhe para virar carpinteiro. Ustuth, que era pedreiro, tornou-se canteiro. Nil foi do campo para a escrivaninha e da escrivaninha de volta ao campo. Kogan largou a pedra lavrada pela picareta. Em Malaquita chegaram os primeiros migrantes, sete de uma vez, entre eles Sibrek Razkivish e Mûthkat Ushulducim. Em Arenito vieram outros quatro, entre eles Stinthäd ïteblanggud e Erib Melbililir. Pouco depois, a caravana de Dalzatdastot veio negociar.
+
+Em Pedra-da-lua, Sibrek Razkivish, o taverneiro, foi ouvido dizendo que precisava recuar, e logo depois: "Esses ferimentos... Fora, medo!" Em Opala foi a vez de Mûthkat, a herbalista. Gritou dez vezes que precisava recuar e depois disse que tinha sido atacada e estava em pânico. Dois dias mais tarde, Kib Sibrekôsust assumiu o posto de médico-chefe. Nil, que já fora fazendeira, escrivã e fazendeira outra vez, virou médica e diagnosticadora. Melbil, o carpinteiro, tornou-se cirurgião.
+
+O ano 101 começou com água. No sexto dia de Granito, Stinthäd ïteblanggud, operador de fornalha, foi encontrado afogado. Três dias depois, Sibrek Razkivish também morreu afogado. Em Hematita, o taverneiro voltou. Seu fantasma ergueu-se e passou a assombrar a fortaleza.
+
+Enquanto o morto vagava pelos corredores, os vivos pegaram em armas. Mûthkat Ushulducim, a mesma que um dia gritara de pânico, foi nomeada comandante da milícia. Rith Orsharushat e Cog Roldethasmel se alistaram como recrutas. Deler Ebalurdim passou a lutar com martelo, Mörul Rithzâmkol com maça, Erib Melbililir com machado. No nono dia de Madeira, Rith, já espadachim, disse que tinha melhorado na luta e na espada, e que aquilo o satisfazia. Disse também que não podia ficar parado, e Cog e a comandante falaram o mesmo.
+
+No início de 102, Ustuth deixou a pedra e passou a dançar. Logo em seguida, vinte e oito migrantes chegaram de uma só vez, e Närastesh deixou de ser um posto avançado para virar quase uma cidade. Onze dias depois, o segundo morto se levantou: o fantasma de Stinthäd ïteblanggud também passou a assombrar a fortaleza. Em Hematita, uma parte da caverna desabou. Em Malaquita chegaram mais doze.
+
+No terceiro dia de Galena, o fantasma do taverneiro foi encontrado afogado, como se morresse pela segunda vez. No dia seguinte, Stinthäd e Sibrek receberam memoriais e foram postos para descansar, um ao lado do outro.
+
+Então veio Kosoth Kastariden. Tinha chegado na leva de Malaquita e era armeiro. Em Galena foi tomado por um humor feérico e reclamou para si uma forja de metalurgia. A obra nunca saiu. Em Arenito, sem ter terminado o que começou, caiu em melancolia. No quarto dia de Pedra-da-lua foi encontrado morto, ressecado pela sede.
+
+Nesse mesmo intervalo, a fortaleza mudou de comando. Zefon Inséleshtân deixou o posto de líder da expedição que ocupava desde a chegada, e Mörul Koletas, uma tecelã, foi eleita prefeita. Endok Subetmörul tornou-se capitão da milícia, e Deler Ebalurdim, capitão da guarda. Cog Roldethasmel, agora com machado, disse diante de algo: "Tão fácil de quebrar... Isso não me assusta." Em Madeira, um cordeiro e um filhote de rena que vagavam pela fortaleza foram encontrados mortos de fome.
+
+No primeiro dia de Obsidiana, Erib Melbililir, que já empunhara um machado e agora servia na taverna, foi possuída. Tomou para si uma oficina de pedreiro e começou uma construção misteriosa. No dia seguinte, Stukos Imushgusgash, a papeleira, deu à luz uma menina. Quatro dias depois, Erib terminou sua obra: Atulegdoth, um cofre de lamito, que ela ofereceu a The Castle of Sizzling. O cofre ficou guardado em Närastesh.
+
+Ao longo desses anos, as mãos de Melbil Umaravuz, o mesmo que deixou a carpintaria para costurar feridos, produziram mais obras-primas que as de qualquer outro na fortaleza, várias delas já no auge de sua maestria. Mistêm Ushatniral talhava taças de aveleira e lariço, lapidava cornalina e sardo e entalhava figuras de bestas esquecidas.
+
+O ano 103 trouxe estrangeiros. Uma caravana élfica de Rathè Ethóca chegou em Granito, cautelosa, e negociou em Ardósia. Nesse mesmo mês vieram mais dezenove migrantes, e Momuz Duthalnil, a cozinheira, deu à luz outra menina. No primeiro dia de Felsito, uma galinha-d'angola cresceu e virou adulta. No dia seguinte, Närastesh contava pouco mais de três anos. Tinha dois mortos postos para descansar, um terceiro sem descanso registrado e duas crianças nascidas sob a pedra.
