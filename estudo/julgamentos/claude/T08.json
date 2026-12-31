@@ -1,0 +1,387 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T08",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 6,
+   "coerencia_2": 5,
+   "engajamento_1": 5,
+   "engajamento_2": 5,
+   "empatia_1": 4,
+   "empatia_2": 5,
+   "surpresa_1": 5,
+   "surpresa_2": 4,
+   "drama_1": 5,
+   "drama_2": 5,
+   "clareza_1": 6,
+   "clareza_2": 6
+  },
+  "historia_ou_relatorio": 5,
+  "afirmacoes": [
+   {
+    "trecho": "No primeiro inverno de Närastesh, a taverneira Sibrek Razkivish mordeu um lobo.",
+    "rotulo": "sustentada",
+    "evidencia": "2 Pedra-da-lua 100 · The tavern keeper bites the wolf in the second right rear toe, shattering the nail!"
+   },
+   {
+    "trecho": "Cravou os dentes no segundo dedo da pata traseira direita do bicho, estilhaçou a unha e, com a força da mordida, dobrou a pata até rasgar a pele.",
+    "rotulo": "sustentada",
+    "evidencia": "The tavern keeper bites the wolf in the second right rear toe, shattering the nail! / The force bends the right rear paw, tearing apart the skin!"
+   },
+   {
+    "trecho": "o lobo já tinha mordido a taverneira na perna, na mão, no pé, no peito, no braço e na coxa",
+    "rotulo": "sustentada",
+    "evidencia": "Antes da mordida no dedo: left lower leg, right hand, left foot, upper body, left upper arm, right upper leg."
+   },
+   {
+    "trecho": "os sete anões vindos de Mountainhomes chegaram ao fim da dura viagem",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · After a journey from the Mountainhomes ... your harsh trek has finally ended. Your party of seven..."
+   },
+   {
+    "trecho": "ainda havia tempo de escavar um abrigo seguro antes que a fome apertasse os dingos",
+    "rotulo": "sustentada",
+    "evidencia": "Enough time to delve secure lodgings, ere the dingoes get hungry."
+   },
+   {
+    "trecho": "Dos mantimentos da viagem já não restava quase nada.",
+    "rotulo": "sustentada",
+    "evidencia": "There are almost no supplies left"
+   },
+   {
+    "trecho": "A caravana de provisões era esperada pouco antes do inverno.",
+    "rotulo": "sustentada",
+    "evidencia": "You are expecting a supply caravan just before winter entombs you"
+   },
+   {
+    "trecho": "erguer, para a glória de Dalzatdastot, o posto avançado de Närastesh, “Rawcudgel”",
+    "rotulo": "sustentada",
+    "evidencia": "to make an outpost for the glory of all of Dalzatdastot ... Närastesh, \"Rawcudgel\""
+   },
+   {
+    "trecho": "encontraram limonita, hematita, carvão betuminoso e malaquita. Começou a chover.",
+    "rotulo": "sustentada",
+    "evidencia": "17-23 Granito 100: limonite, hematite, bituminous coal, malachite; 26 Granito 100 · It has started raining."
+   },
+   {
+    "trecho": "Antes que o tempo abrisse de novo, já tinham encontrado cornalina e olho-de-tigre.",
+    "rotulo": "sustentada",
+    "evidencia": "1 Ardósia carnelian; 3 Ardósia tigereye, listado antes de The weather has cleared."
+   },
+   {
+    "trecho": "Nil Inoloddom assumiu a contabilidade na primavera.",
+    "rotulo": "sustentada",
+    "evidencia": "9 Ardósia 100 · Nil Inoloddom has become a bookkeeper."
+   },
+   {
+    "trecho": "No verão, chegaram migrantes",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Some migrants have arrived."
+   },
+   {
+    "trecho": "a longa tarefa de pôr em dia as contas dos estoques. Faltava um escritório.",
+    "rotulo": "sustentada",
+    "evidencia": "8 Galena 100 · Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office."
+   },
+   {
+    "trecho": "Milhares de vezes teve de interromper o trabalho.",
+    "rotulo": "contradiz",
+    "evidencia": "A ficha registra um único cancelamento por falta de escritório (8 Galena 100). Pela ficha, avisos repetidos trazem a contagem, e nenhuma aparece."
+   },
+   {
+    "trecho": "Veio o outono e ainda faltava a Nil Inoloddom um escritório.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há aviso sobre o escritório de Nil no outono de 100."
+   },
+   {
+    "trecho": "os anões fizeram dez cadeiras de madeira",
+    "rotulo": "sustentada",
+    "evidencia": "23 Galena 100 · Make wooden chair (10) has been completed."
+   },
+   {
+    "trecho": "Melbil Umaravuz fez de uma cadeira de lariço uma obra-prima.",
+    "rotulo": "sustentada",
+    "evidencia": "25 Galena 100 · Melbil Umaravuz has created a masterpiece ☼larch chair☼!"
+   },
+   {
+    "trecho": "Com a chuva chegaram Mûthkat Koltinöth",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de chuva no outono de 100. Os avisos de chuva são de 26 Granito 100 e 17 Opala 101."
+   },
+   {
+    "trecho": "Mûthkat Koltinöth, representante de Dalzatdastot, e a tão esperada caravana de The Matched Swords",
+    "rotulo": "sustentada",
+    "evidencia": "12 Calcário 100 · The outpost liaison Mûthkat Koltinöth from Dalzatdastot has arrived. / the supply caravan from The Matched Swords is a welcome sight."
+   },
+   {
+    "trecho": "Enquanto os mercadores descarregavam as mercadorias, uma cadela deu cria.",
+    "rotulo": "sustentada",
+    "evidencia": "13 Calcário 100 · Merchants have arrived and are unloading their goods. 15 Calcário 100 · Stray Dog (Tame) has given birth to puppies."
+   },
+   {
+    "trecho": "Os anões acabaram trinta mesas de madeira.",
+    "rotulo": "sustentada",
+    "evidencia": "18 Calcário 100 · Make wooden table (30) has been completed."
+   },
+   {
+    "trecho": "Das mãos de Melbil Umaravuz saíram um barril de ameixeira, outra cadeira de lariço e um barril de lariço, todos obras-primas.",
+    "rotulo": "sustentada",
+    "evidencia": "Save: plum wood barrel em 18 Calcário e larch barrel em 4 Arenito 100. A segunda larch chair aparece só no gamelog (seção 5), entre essas duas."
+   },
+   {
+    "trecho": "Entre a partida dos mercadores e a chegada do inverno, uma lanceira enfrentou um lobo.",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 100 merchants embarked; 17 Arenito 100 · The speardwarf stabs the wolf ... with her ({-iron spear-})"
+   },
+   {
+    "trecho": "Com a lança de ferro, arrancou-lhe duas patas e partiu-lhe a cabeça.",
+    "rotulo": "sustentada",
+    "evidencia": "right rear paw ... severed part sails off; right front paw ... severed part sails off; stabs the wolf in the head ... cloven asunder!"
+   },
+   {
+    "trecho": "Já era inverno quando um lobo interrompeu Sibrek Razkivish a caminho do pasto com um iaque.",
+    "rotulo": "sustentada",
+    "evidencia": "2 Pedra-da-lua 100 · Sibrek Razkivish, Tavern Keeper cancels Pen/pasture Stray Yak Bull (Tame): Interrupted by a wolf."
+   },
+   {
+    "trecho": "Errou o primeiro ataque.",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf misses the tavern keeper!"
+   },
+   {
+    "trecho": "— Preciso recuar!",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Tavern Keeper: I must withdraw!"
+   },
+   {
+    "trecho": "O lobo mordeu a perna esquerda da taverneira por cima das calças de couro de corujão.",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf bites the tavern keeper in the left lower leg, tearing the fat through the x(great horned owl leather trousers)x!"
+   },
+   {
+    "trecho": "Investiu contra o iaque, bateu nele e rolou para trás. Tornou a se levantar.",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf charges at the stray yak bull! / collides / is knocked over and tumbles backward! / The wolf stands up."
+   },
+   {
+    "trecho": "— Esses ferimentos... Fora, medo!",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Tavern Keeper: Those injuries... Begone fear!"
+   },
+   {
+    "trecho": "deu com a face chata do machado de cobre na cauda do lobo",
+    "rotulo": "sustentada",
+    "evidencia": "The tavern keeper slaps the wolf in the tail with the flat of her (copper battle axe)"
+   },
+   {
+    "trecho": "Levou uma mordida na mão direita.",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf bites the tavern keeper in the right hand"
+   },
+   {
+    "trecho": "Acertou o tronco do animal com o gume do machado.",
+    "rotulo": "sustentada",
+    "evidencia": "The tavern keeper hacks the wolf in the upper body with her (copper battle axe)"
+   },
+   {
+    "trecho": "o lobo lhe fincou os dentes no peito e ficou agarrado à camisa de lã de alpaca, a taverneira se desvencilhou e o arranhou na perna dianteira",
+    "rotulo": "sustentada",
+    "evidencia": "bites ... upper body ... (alpaca wool shirt)! / latches on firmly! / breaks the grip / scratches the wolf in the right front leg"
+   },
+   {
+    "trecho": "Ora saltava um para escapar ao golpe, ora saltava o outro.",
+    "rotulo": "sustentada",
+    "evidencia": "Vários avisos: attacks ... but He jumps away! / ... but She jumps away!"
+   },
+   {
+    "trecho": "o lobo ainda alcançou o pescoço da taverneira e tornou a morder o braço esquerdo",
+    "rotulo": "sustentada",
+    "evidencia": "The wolf bites the tavern keeper in the neck ... / bites the tavern keeper in the left upper arm"
+   },
+   {
+    "trecho": "Sibrek Razkivish golpeou a perna dianteira direita do bicho. Vencido pela dor, o lobo caiu.",
+    "rotulo": "sustentada",
+    "evidencia": "hacks the wolf in the right front leg / The wolf gives in to pain. / The wolf falls over."
+   },
+   {
+    "trecho": "A cabeça, decepada pelo machado de cobre, voou em arco. A taverneira se pôs de pé.",
+    "rotulo": "sustentada",
+    "evidencia": "hacks the wolf in the head with her (copper battle axe) and the severed part sails off in an arc! / The tavern keeper stands up."
+   },
+   {
+    "trecho": "Chovia quando Sibrek Razkivish e Stinthäd ïteblanggud ... interromperam a tarefa de encher o lago.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os dois cancelamentos estão registrados (5 Granito 101 ... cancels Fill pond: Dangerous terrain), mas não há chuva na primavera de 101."
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud, que trabalhava nos fornos",
+    "rotulo": "sustentada",
+    "evidencia": "Stinthäd ïteblanggud, Furnace Operator"
+   },
+   {
+    "trecho": "O terreno era perigoso.",
+    "rotulo": "sustentada",
+    "evidencia": "cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "Pouco depois, encontraram Stinthäd ïteblanggud morto por afogamento.",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud, Furnace Operator has been found dead, drowned."
+   },
+   {
+    "trecho": "Para encher o lago, faltava agora um balde vazio. Faltou aos mineiros, ao pessoal da medicina, a Nil Inoloddom e até a Zefon Inséleshtân, chefe da expedição.",
+    "rotulo": "sustentada",
+    "evidencia": "6-22 Granito 101: Ducim, Kogan e Reg (Miner), Kib (chief medical dwarf), Sibrek Zanegònul (Doctor), Melbil (Surgeon), Nil e Zefon (expedition leader) cancel Fill pond: Need empty bucket."
+   },
+   {
+    "trecho": "Fazia uma semana que Sibrek Razkivish estava desaparecida.",
+    "rotulo": "sustentada",
+    "evidencia": "16 Granito 101 · Sibrek Razkivish, Tavern Keeper has been missing for a week."
+   },
+   {
+    "trecho": "Os anões terminaram cinco caixões de pedra. Depois, dez baldes de madeira. Ainda naquela primavera, fizeram mais cinco caixões.",
+    "rotulo": "sustentada",
+    "evidencia": "24 Granito 101 Make rock coffin (5); 2 Ardósia 101 Make wooden bucket (10); 13 Ardósia 101 Make rock coffin (5)."
+   },
+   {
+    "trecho": "No verão, encontraram ouro nativo.",
+    "rotulo": "sustentada",
+    "evidencia": "1 Hematita 101 · You have struck native gold!"
+   },
+   {
+    "trecho": "Melbil Umaravuz fez um suporte para armas ... de lariço ... obra-prima",
+    "rotulo": "sustentada",
+    "evidencia": "1 Hematita 101 · Melbil Umaravuz has created a masterpiece ☼larch weapon rack☼!"
+   },
+   {
+    "trecho": "e um barril, ambos de lariço, ambos obras-primas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Os avisos do save não trazem barril de lariço de Melbil em 101. A obra-prima de barril registrada nesse verão é ☼plum wood barrel☼, de Deler Ebalurdim (22 Malaquita 101). Há linhas sem data no gamelog."
+   },
+   {
+    "trecho": "Os anões talharam na pedra estantes, mesas, pedestais, armários e mecanismos.",
+    "rotulo": "sustentada",
+    "evidencia": "11-19 Hematita 101: Make rock bookcase/table/pedestal/cabinet/mechanisms (10) completed."
+   },
+   {
+    "trecho": "Sibrek Razkivish voltou a Närastesh. O fantasma da taverneira passou a assombrar a fortaleza.",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Na primavera seguinte, juntou-se a ela o fantasma de Stinthäd ïteblanggud.",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Já ia pelo verão quando parte da caverna desabou.",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "Nuvens de argila e sal-gema envolveram os mineiros.",
+    "rotulo": "contradiz",
+    "evidencia": "Os avisos falam de um só mineiro (The miner, Kogan Raltagùz): The miner is caught in a cloud of clay! / rock salt!"
+   },
+   {
+    "trecho": "Uma mão esquerda se abriu com o impacto.",
+    "rotulo": "sustentada",
+    "evidencia": "The miner's left hand takes the full force of the impact and the part splits in gore!"
+   },
+   {
+    "trecho": "Houve quem perdesse os sentidos",
+    "rotulo": "sustentada",
+    "evidencia": "Kogan Raltagùz, Miner cancels Dig channel: Unconscious."
+   },
+   {
+    "trecho": "na água, desaparecia o vômito dos mineiros",
+    "rotulo": "contradiz",
+    "evidencia": "The miner vomits. / The vomit disappears into the water. É um só mineiro."
+   },
+   {
+    "trecho": "Mais tarde naquele verão, enfim encontraram Sibrek Razkivish. A taverneira morrera afogada.",
+    "rotulo": "sustentada",
+    "evidencia": "3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned. Morte: 9 Granito 101, afogamento."
+   },
+   {
+    "trecho": "Primeiro descansou em paz Stinthäd ïteblanggud. Depois, Sibrek Razkivish.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102: os avisos de put to rest de Stinthäd e de Sibrek aparecem nessa ordem."
+   },
+   {
+    "trecho": "Erib Melbililir, que havia sido pedreira, guerreira de machado e lutadora",
+    "rotulo": "sustentada",
+    "evidencia": "Erib Melbililir, Mason; 17 Arenito 101 has become a Axedwarf; 15 Granito 102 has become a Wrestler. Sexo feminino."
+   },
+   {
+    "trecho": "No outono ... tornou-se taverneira de Närastesh.",
+    "rotulo": "sustentada",
+    "evidencia": "18 Madeira 102 · Erib Melbililir has become a Tavern Keeper."
+   },
+   {
+    "trecho": "No inverno, uma possessão interrompeu seu sono.",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir, Tavern Keeper cancels Sleep: Taken by mood. / has been possessed!"
+   },
+   {
+    "trecho": "Erib Melbililir tomou para si uma oficina de cantaria e começou um trabalho misterioso.",
+    "rotulo": "sustentada",
+    "evidencia": "has claimed a Stoneworker's Workshop. / 2 Obsidiana 102 · has begun a mysterious construction!"
+   },
+   {
+    "trecho": "Stukos Imushgusgash, fabricante de papel, deu à luz uma menina.",
+    "rotulo": "sustentada",
+    "evidencia": "2 Obsidiana 102 · Stukos Imushgusgash, Papermaker has given birth to a girl."
+   },
+   {
+    "trecho": "Nas escavações apareceu turmalina rosa.",
+    "rotulo": "sustentada",
+    "evidencia": "5 Obsidiana 102 · You have struck pink tourmaline!"
+   },
+   {
+    "trecho": "Da oficina de cantaria saiu um cofre de argilito.",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir, Tavern Keeper has created Atulegdoth, a mudstone coffer!"
+   },
+   {
+    "trecho": "Erib Melbililir deu a ele o nome de Atulegdoth",
+    "rotulo": "nao_aparece",
+    "evidencia": "O aviso registra só que o artefato se chama Atulegdoth, não que Erib o tenha batizado."
+   },
+   {
+    "trecho": "e o ofereceu a The Castle of Sizzling",
+    "rotulo": "sustentada",
+    "evidencia": "She offers it to The Castle of Sizzling."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "Milhares de vezes teve de interromper o trabalho.",
+    "explicacao": "Exagera um único cancelamento e cria um drama de interrupções contínuas que a ficha não registra."
+   },
+   {
+    "trecho": "Veio o outono e ainda faltava a Nil Inoloddom um escritório.",
+    "explicacao": "Estende a falta do escritório até o outono sem registro que a sustente."
+   },
+   {
+    "trecho": "Com a chuva chegaram Mûthkat Koltinöth ... e a tão esperada caravana",
+    "explicacao": "Liga a chegada da caravana a uma chuva que não foi registrada."
+   },
+   {
+    "trecho": "Chovia quando Sibrek Razkivish e Stinthäd ïteblanggud ... interromperam a tarefa de encher o lago.",
+    "explicacao": "Acrescenta uma chuva não registrada como circunstância dos afogamentos."
+   },
+   {
+    "trecho": "Para encher o lago, faltava agora um balde vazio.",
+    "explicacao": "O 'agora' sugere ligação entre as mortes e a falta de baldes, que a ficha não estabelece."
+   },
+   {
+    "trecho": "Erib Melbililir deu a ele o nome de Atulegdoth",
+    "explicacao": "Atribui a Erib o ato de dar nome ao artefato, o que o aviso não diz."
+   }
+  ],
+  "confianca": 5,
+  "comentario": "O texto segue os avisos com bastante fidelidade e transforma o combate de Sibrek contra o lobo, o afogamento, o fantasma e a sucessão na taverna num arco narrativo coeso e envolvente. Os pontos fracos são alguns acréscimos: as 'milhares' de interrupções de Nil, chuvas não registradas, vários 'mineiros' onde havia um só e um barril de lariço sem respaldo no save. Algumas passagens são listas de produção que esfriam o ritmo."
+ }
+}

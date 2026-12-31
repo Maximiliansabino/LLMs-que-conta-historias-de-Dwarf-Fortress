@@ -1,0 +1,187 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T05",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 4,
+   "coerencia_2": 4,
+   "engajamento_1": 2,
+   "engajamento_2": 2,
+   "empatia_1": 2,
+   "empatia_2": 2,
+   "surpresa_1": 1,
+   "surpresa_2": 1,
+   "drama_1": 2,
+   "drama_2": 2,
+   "clareza_1": 6,
+   "clareza_2": 6
+  },
+  "historia_ou_relatorio": 3,
+  "afirmacoes": [
+   {
+    "trecho": "A Fortaleza de Närastesh, \"Cudgel Crua\"",
+    "rotulo": "sustentada",
+    "evidencia": "\"A new chapter of dwarven history begins here at this place, Närastesh, \"Rawcudgel\".\" A tradução é parcial, mas corresponde ao nome registrado."
+   },
+   {
+    "trecho": "nasceu em um dia de primavera",
+    "rotulo": "sustentada",
+    "evidencia": "\"1 Granito 100 · Dalzatdastot fundou Närastesh\". Granito é um mês de primavera."
+   },
+   {
+    "trecho": "um grupo de sete anões chegou ao local",
+    "rotulo": "sustentada",
+    "evidencia": "\"Your party of seven is to make an outpost for the glory of all of Dalzatdastot.\""
+   },
+   {
+    "trecho": "determinados a estabelecer uma nova colônia",
+    "rotulo": "nao_aparece",
+    "evidencia": "O objetivo do posto avançado está registrado. A determinação, como estado de espírito do grupo, não está."
+   },
+   {
+    "trecho": "Com poucos suprimentos",
+    "rotulo": "sustentada",
+    "evidencia": "\"There are almost no supplies left\""
+   },
+   {
+    "trecho": "a expectativa de uma caravana de abastecimento",
+    "rotulo": "sustentada",
+    "evidencia": "\"You are expecting a supply caravan just before winter entombs you\""
+   },
+   {
+    "trecho": "A primeira descoberta foi a de minerais valiosos: limonite, hematite, carvão bituminoso, malachite",
+    "rotulo": "sustentada",
+    "evidencia": "\"17 Granito 100 · You have struck limonite!\", \"20 Granito 100 · You have struck hematite!\", \"21 Granito 100 · You have struck bituminous coal!\", \"23 Granito 100 · You have struck malachite!\""
+   },
+   {
+    "trecho": "criando ferramentas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra móveis e recipientes (cadeiras, barris, mesas, camas, baldes), mas não a fabricação de ferramentas. A forja de uma picareta de ferro foi cancelada: \"cancels Forge iron pick: Needs refined coal\"."
+   },
+   {
+    "trecho": "alimentos",
+    "rotulo": "sustentada",
+    "evidencia": "\"Prepare easy meal (20) has been completed.\", \"Brew drink from plant (50) has been completed.\", \"Prepare lavish meal (50) has been completed.\""
+   },
+   {
+    "trecho": "construir estruturas, como uma biblioteca e uma cozinha",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhum registro de biblioteca ou cozinha. Há estantes de pedra (\"Make rock bookcase (10)\"), mas nenhuma construção desses cômodos."
+   },
+   {
+    "trecho": "A comunidade cresceu, e novos anões chegaram à colônia.",
+    "rotulo": "sustentada",
+    "evidencia": "Vários avisos \"Some migrants have arrived.\" (20 Malaquita 100, 6 Arenito 100, 3 Felsito 102, 4 Malaquita 102, 13 Arenito 102, 2 Ardósia 103)."
+   },
+   {
+    "trecho": "As chuvas incessantes",
+    "rotulo": "contradiz",
+    "evidencia": "A chuva aparece só de forma pontual: \"26 Granito 100 · It has started raining.\" e \"3 Ardósia 100 · The weather has cleared.\", depois em 17 Opala 101 e 26 Galena 102. Não foi incessante."
+   },
+   {
+    "trecho": "ataques de animais ferozes, como lobos",
+    "rotulo": "sustentada",
+    "evidencia": "\"2 Pedra-da-lua 100 · The wolf bites the tavern keeper...\" e \"17 Arenito 100 · The speardwarf stabs the wolf...\""
+   },
+   {
+    "trecho": "e veados",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhum ataque de veados. Os animais que atacaram foram lobos, carcaju (wolverine), kea e urso negro."
+   },
+   {
+    "trecho": "a falta de recursos",
+    "rotulo": "sustentada",
+    "evidencia": "Vários cancelamentos por falta de material, como \"Needs refined coal\", \"Needs flux boulders\", \"Need empty bucket\" e \"Needs logs\"."
+   },
+   {
+    "trecho": "a concorrência com os outros anões da região",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de concorrência ou conflito com outros anões. Só aparecem caravanas de Dalzatdastot com \"trade sentiments are lukewarm\"."
+   },
+   {
+    "trecho": "os levaram a tomar decisões difíceis e a enfrentar desafios inesperados",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhuma decisão difícil está registrada."
+   },
+   {
+    "trecho": "o tavernista Sibrek Razkivish",
+    "rotulo": "contradiz",
+    "evidencia": "Sibrek Razkivish é do sexo feminino na ficha (\"feminino | ano 61 | 9 Granito 101, afogamento | Tavern Keeper\"). A profissão está certa, mas o texto usa o masculino."
+   },
+   {
+    "trecho": "A morte de alguns anões, como o tavernista Sibrek Razkivish",
+    "rotulo": "sustentada",
+    "evidencia": "\"9 Granito 101 · Sibrek Razkivish morreu: afogamento\""
+   },
+   {
+    "trecho": "o operador de forno Stinthäd ïteblanggud",
+    "rotulo": "contradiz",
+    "evidencia": "Stinthäd ïteblanggud é do sexo feminino (\"feminino | ano 41 | 6 Granito 101, afogamento | Furnace Operator\"). A profissão está certa, mas o texto usa o masculino."
+   },
+   {
+    "trecho": "A morte de alguns anões, como [...] Stinthäd ïteblanggud",
+    "rotulo": "sustentada",
+    "evidencia": "\"6 Granito 101 · Stinthäd ïteblanggud, Furnace Operator has been found dead, drowned.\""
+   },
+   {
+    "trecho": "trouxe tristeza e sofrimento para a comunidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhum registro de luto ou tristeza ligado às mortes. Há apenas fantasmas e avisos isolados de \"Horrified\" mais tarde, sem ligação registrada com essas mortes."
+   },
+   {
+    "trecho": "construir mais estruturas, como uma câmara de mineração",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhuma câmara de mineração está registrada."
+   },
+   {
+    "trecho": "e um depósito de armas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há suportes de armas (\"Make wooden weapon rack (10) has been completed.\"), mas nenhum depósito de armas construído como estrutura."
+   },
+   {
+    "trecho": "A relação com os outros anões da região também melhorou",
+    "rotulo": "nao_aparece",
+    "evidencia": "As caravanas registram \"Overall trade sentiments are lukewarm.\" em 101 e em 102. Nenhuma melhora está registrada."
+   },
+   {
+    "trecho": "a colônia começou a se integrar à comunidade das outras fortalezas anãs",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro disso."
+   },
+   {
+    "trecho": "tornando-se uma comunidade forte e unida",
+    "rotulo": "nao_aparece",
+    "evidencia": "Avaliação sem registro. A ficha mostra mortes, fantasmas, loucura e morte por sede de Kosoth Kastariden, e animais que morreram de fome."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "determinados a estabelecer uma nova colônia",
+    "explicacao": "Atribui ao grupo um estado de espírito que a ficha não registra."
+   },
+   {
+    "trecho": "a falta de recursos e a concorrência com os outros anões da região os levaram a tomar decisões difíceis",
+    "explicacao": "Inventa uma ligação causal (e a própria concorrência) que não aparece nos registros."
+   },
+   {
+    "trecho": "A morte de alguns anões [...] trouxe tristeza e sofrimento para a comunidade",
+    "explicacao": "Atribui um efeito emocional às mortes sem registro."
+   },
+   {
+    "trecho": "a determinação dos anões em sobreviver e prosperar continuou a impulsionar suas ações",
+    "explicacao": "Dá aos anões um motivo para suas ações que a ficha não registra."
+   },
+   {
+    "trecho": "A chegada de novos anões e a expansão da colônia trouxeram novas oportunidades e desafios",
+    "explicacao": "Relação de causa genérica, sem base nos registros."
+   },
+   {
+    "trecho": "aprenderam a lidar com os desafios [...] e a valorizar a sua comunidade",
+    "explicacao": "Atribui aprendizado e sentimentos coletivos não registrados."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "O texto é fácil de ler e acerta alguns fatos básicos: a fundação na primavera, o grupo de sete, os primeiros minérios e a morte por afogamento das duas anãs. Por outro lado, é genérico e repetitivo, troca o sexo das duas mortas e inventa estruturas, veados, chuvas incessantes e uma concorrência com outros anões. Também ignora os acontecimentos mais dramáticos da ficha, como os fantasmas, a loucura e a morte por sede de Kosoth, a possessão de Erib e o desabamento da caverna."
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T11",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 4,
+   "coerencia_2": 4,
+   "engajamento_1": 3,
+   "engajamento_2": 2,
+   "empatia_1": 2,
+   "empatia_2": 3,
+   "surpresa_1": 4,
+   "surpresa_2": 3,
+   "drama_1": 4,
+   "drama_2": 4,
+   "clareza_1": 5,
+   "clareza_2": 5
+  },
+  "historia_ou_relatorio": 5,
+  "afirmacoes": [
+   {
+    "trecho": "Sibrek Razkivish e Stinthäd ïteblanggud, dois anões valentes",
+    "rotulo": "contradiz",
+    "evidencia": "A ficha registra as duas como do sexo feminino: 'Sibrek Razkivish | feminino' e 'Stinthäd ïteblanggud | feminino'. O texto as trata como masculinas ('dois anões', 'foi tragado', 'o acompanhava'). A valentia não aparece na ficha."
+   },
+   {
+    "trecho": "haviam sido enviados para preencher um lago",
+    "rotulo": "sustentada",
+    "evidencia": "'5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond' e 'Stinthäd ïteblanggud, Furnace Operator cancels Fill pond'."
+   },
+   {
+    "trecho": "a perigosa terrinha os fez abandonar a tarefa",
+    "rotulo": "sustentada",
+    "evidencia": "Nos dois cancelamentos o motivo registrado é 'Dangerous terrain'."
+   },
+   {
+    "trecho": "enquanto Stinthäd ïteblanggud mergulhava na água para buscar algo, foi tragado pela correnteza",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha só registra 'has been found dead, drowned'. Não há registro de mergulho, de busca nem de correnteza."
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud [...] morreu afogado",
+    "rotulo": "sustentada",
+    "evidencia": "'6 Granito 101 · Stinthäd ïteblanggud morreu: afogamento'."
+   },
+   {
+    "trecho": "Sibrek Razkivish, que o acompanhava",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhum registro diz que Sibrek estava com Stinthäd quando ela morreu. As mortes têm datas diferentes (6 e 9 Granito 101)."
+   },
+   {
+    "trecho": "também sucumbiu à água",
+    "rotulo": "sustentada",
+    "evidencia": "'9 Granito 101 · Sibrek Razkivish morreu: afogamento'."
+   },
+   {
+    "trecho": "não foi visto mais",
+    "rotulo": "sustentada",
+    "evidencia": "'16 Granito 101 · Sibrek Razkivish, Tavern Keeper has been missing for a week.'"
+   },
+   {
+    "trecho": "Oito dias depois, um fantasma apareceu",
+    "rotulo": "contradiz",
+    "evidencia": "O fantasma de Sibrek aparece em '9 Hematita 101' (evento) e em '20 Hematita 101' (aviso), cerca de três meses depois da morte (9 Granito 101), e não oito dias depois."
+   },
+   {
+    "trecho": "nas escadas da fortaleza",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra o lugar em que o fantasma apareceu."
+   },
+   {
+    "trecho": "Era Sibrek Razkivish, que havia voltado para assombrar",
+    "rotulo": "sustentada",
+    "evidencia": "'Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!'"
+   },
+   {
+    "trecho": "os seus companheiros de armas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Sibrek era Tavern Keeper. A ficha não lhe dá cargo militar, embora registre que ela lutou contra um lobo."
+   },
+   {
+    "trecho": "Outro fantasma, o de Stinthäd ïteblanggud, também se ergueu e começou a assombrar os anões",
+    "rotulo": "sustentada",
+    "evidencia": "'14 Felsito 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!'"
+   },
+   {
+    "trecho": "Por semanas, os anões tentaram lidar com os fantasmas, mas nada parecia funcionar",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de tentativas de lidar com os fantasmas."
+   },
+   {
+    "trecho": "o fantasma de Sibrek Razkivish foi encontrado morto [...] afogado novamente",
+    "rotulo": "sustentada",
+    "evidencia": "'3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned.'"
+   },
+   {
+    "trecho": "em um canto da fortaleza",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra lugar."
+   },
+   {
+    "trecho": "O fantasma de Stinthäd ïteblanggud foi, enfim, posto para descansar",
+    "rotulo": "sustentada",
+    "evidencia": "'4 Galena 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has been put to rest.'"
+   },
+   {
+    "trecho": "Em outro setor da fortaleza",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra o local. Só diz que Kosoth 'has claimed a Metalsmith's Forge'."
+   },
+   {
+    "trecho": "um anão chamado Kosoth Kastariden",
+    "rotulo": "sustentada",
+    "evidencia": "'Kosoth Kastariden | masculino'."
+   },
+   {
+    "trecho": "havia sido tomado por um humor feérico",
+    "rotulo": "sustentada",
+    "evidencia": "'24 Galena 102 · Kosoth Kastariden, Weaponsmith is taken by a fey mood!'"
+   },
+   {
+    "trecho": "o levou a abandonar as suas tarefas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de tarefas abandonadas por causa do humor. Há só 'cancels Strange mood: Went insane'."
+   },
+   {
+    "trecho": "e a cair em melancolia",
+    "rotulo": "sustentada",
+    "evidencia": "'10 Arenito 102 · Kosoth Kastariden entrou em melancolia depois de não completar o humor estranho'."
+   },
+   {
+    "trecho": "Ele morreu de sede",
+    "rotulo": "sustentada",
+    "evidencia": "'4 Pedra-da-lua 102 · Kosoth Kastariden morreu: sede'."
+   },
+   {
+    "trecho": "vítima do seu próprio humor",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra a melancolia e depois a morte por sede, mas não diz que uma causou a outra."
+   },
+   {
+    "trecho": "Erib Melbililir, um anão",
+    "rotulo": "contradiz",
+    "evidencia": "'Erib Melbililir | feminino'. O próprio aviso diz 'She offers it'."
+   },
+   {
+    "trecho": "foi tomado por uma possessão",
+    "rotulo": "sustentada",
+    "evidencia": "'1 Obsidiana 102 · Erib Melbililir, Tavern Keeper has been possessed!'"
+   },
+   {
+    "trecho": "Ele abandonou as suas tarefas",
+    "rotulo": "nao_aparece",
+    "evidencia": "O único cancelamento registrado é 'cancels Sleep: Taken by mood'. Não há registro de abandono de tarefas em geral."
+   },
+   {
+    "trecho": "foi consumido pela escuridão",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro disso."
+   },
+   {
+    "trecho": "conseguiu criar um artefato, o Atulegdoth",
+    "rotulo": "sustentada",
+    "evidencia": "'Erib Melbililir criou o artefato Atulegdoth (☼«☼mudstone coffer☼»☼)'."
+   },
+   {
+    "trecho": "um cofre feito de pedra da lua",
+    "rotulo": "contradiz",
+    "evidencia": "O material registrado é 'mudstone' (lamito), não pedra-da-lua (moonstone)."
+   },
+   {
+    "trecho": "os anões viviam em um constante estado de vigilância",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro disso."
+   },
+   {
+    "trecho": "os fantasmas de Sibrek Razkivish e Stinthäd ïteblanggud assombravam os seus companheiros",
+    "rotulo": "contradiz",
+    "evidencia": "Os dois fantasmas foram postos para descansar em 4 Galena 102. O fechamento sugere que a assombração continua."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "a perigosa terrinha os fez abandonar a tarefa",
+    "explicacao": "Esta ligação está registrada ('Dangerous terrain'). Entra na lista só como referência; não é invenção."
+   },
+   {
+    "trecho": "enquanto Stinthäd ïteblanggud mergulhava na água para buscar algo, foi tragado pela correnteza",
+    "explicacao": "Inventa a ação e a causa do afogamento, que a ficha não registra."
+   },
+   {
+    "trecho": "Sibrek Razkivish, que o acompanhava, também sucumbiu à água",
+    "explicacao": "Liga as duas mortes como se fossem o mesmo incidente. A ficha não registra essa ligação."
+   },
+   {
+    "trecho": "que havia voltado para assombrar os seus companheiros de armas",
+    "explicacao": "Atribui um propósito ao fantasma e um laço militar que a ficha não registra."
+   },
+   {
+    "trecho": "os anões tentaram lidar com os fantasmas, mas nada parecia funcionar",
+    "explicacao": "Atribui aos anões ações e um fracasso que não foram registrados."
+   },
+   {
+    "trecho": "o levou a abandonar as suas tarefas",
+    "explicacao": "Atribui ao humor feérico o abandono de tarefas, sem registro."
+   },
+   {
+    "trecho": "Ele morreu de sede, vítima do seu próprio humor",
+    "explicacao": "Diz que o humor causou a morte por sede; a ficha não estabelece essa causalidade."
+   },
+   {
+    "trecho": "Ele abandonou as suas tarefas e foi consumido pela escuridão",
+    "explicacao": "Dá a Erib um estado interior e ações que não foram registrados."
+   },
+   {
+    "trecho": "recordando-os da mortalidade dos anões",
+    "explicacao": "Atribui um efeito e um significado aos fantasmas sobre os outros anões, sem registro."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "A história escolhe bons fios dramáticos (afogamentos, fantasmas, humor feérico fatal, possessão) e se lê com facilidade. Mas erra o sexo de três personagens, a demora até o surgimento do fantasma e o material do artefato, além de inventar circunstâncias e causas. O final repetitivo contradiz o descanso dado aos fantasmas, e a falta de detalhes concretos deixa a narrativa genérica."
+ }
+}

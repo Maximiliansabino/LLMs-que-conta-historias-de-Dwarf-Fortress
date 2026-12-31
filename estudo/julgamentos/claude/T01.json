@@ -1,0 +1,124 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T01",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 4,
+   "coerencia_2": 5,
+   "engajamento_1": 3,
+   "engajamento_2": 2,
+   "empatia_1": 2,
+   "empatia_2": 3,
+   "surpresa_1": 3,
+   "surpresa_2": 2,
+   "drama_1": 3,
+   "drama_2": 4,
+   "clareza_1": 5,
+   "clareza_2": 5
+  },
+  "historia_ou_relatorio": 3,
+  "afirmacoes": [
+   {
+    "trecho": "Sibrek Razkivish e Stinthäd ïteblanggud, dois anões que trabalhavam em conjunto para preencher um lago",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain. / 5 Granito 101 · Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain. Os dois tinham a mesma tarefa no mesmo dia. A ficha não diz que trabalhavam juntos."
+   },
+   {
+    "trecho": "trabalhavam em conjunto",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra cancelamentos separados da mesma tarefa. Não há registro de trabalho em conjunto."
+   },
+   {
+    "trecho": "enfrentaram terreno perigoso",
+    "rotulo": "sustentada",
+    "evidencia": "cancels Fill pond: Dangerous terrain (5 Granito 101, para ambos)."
+   },
+   {
+    "trecho": "afundaram",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha só registra a causa da morte (afogamento). Não descreve como eles se afogaram."
+   },
+   {
+    "trecho": "morrendo afogados",
+    "rotulo": "sustentada",
+    "evidencia": "Stinthäd ïteblanggud: 6 Granito 101, afogamento; Sibrek Razkivish: 9 Granito 101, afogamento."
+   },
+   {
+    "trecho": "Sibrek Razkivish retornou como um fantasma, assombrando a fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Mais tarde, o fantasma de Stinthäd ïteblanggud também se ergueu",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Kosoth Kastariden, um anão que foi tomado por um humor feérico",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden, Weaponsmith is taken by a fey mood! Na tabela, Kosoth é do sexo masculino."
+   },
+   {
+    "trecho": "o que o levou a abandonar sua tarefa",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane."
+   },
+   {
+    "trecho": "cair em melancolia",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith is stricken by melancholy! / entrou em melancolia depois de não completar o humor estranho."
+   },
+   {
+    "trecho": "o levou a morrer de sede",
+    "rotulo": "sustentada",
+    "evidencia": "4 Pedra-da-lua 102 · Kosoth Kastariden, Weaponsmith has been found dead, dehydrated. A morte por sede está registrada; a ficha não liga essa morte ao humor."
+   },
+   {
+    "trecho": "Erib Melbililir ... Ele",
+    "rotulo": "contradiz",
+    "evidencia": "Tabela: Erib Melbililir, feminino. Aviso: 'She offers it to The Castle of Sizzling.'"
+   },
+   {
+    "trecho": "foi tomado por uma possessão",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir, Tavern Keeper has been possessed!"
+   },
+   {
+    "trecho": "criar um artefato misterioso chamado Atulegdoth",
+    "rotulo": "sustentada",
+    "evidencia": "2 Obsidiana 102 · Erib Melbililir has begun a mysterious construction! / 6 Obsidiana 102 · Erib Melbililir, Tavern Keeper has created Atulegdoth, a mudstone coffer!"
+   },
+   {
+    "trecho": "seu humor estranho terminou num artefato",
+    "rotulo": "sustentada",
+    "evidencia": "A possessão de 1 Obsidiana 102 terminou com a criação de Atulegdoth em 6 Obsidiana 102."
+   },
+   {
+    "trecho": "um anão que enfrentou a morte",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra nenhum risco de morte, ferimento ou combate envolvendo Erib Melbililir."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "suas vidas foram interrompidas abruptamente quando enfrentaram terreno perigoso e afundaram, morrendo afogados",
+    "explicacao": "A ficha registra o cancelamento por terreno perigoso e, depois, as mortes por afogamento em datas diferentes (6 e 9 Granito). Não diz que um causou o outro nem como ocorreu."
+   },
+   {
+    "trecho": "Sua vida foi marcada por um humor estranho que o levou a morrer de sede",
+    "explicacao": "A ficha registra a melancolia e depois a morte por desidratação, mas não liga explicitamente o humor à morte."
+   },
+   {
+    "trecho": "uma possessão, que o levou a criar um artefato",
+    "explicacao": "Essa ligação é razoavelmente apoiada pela sequência possessão, oficina, construção misteriosa e artefato. Mesmo assim, é uma relação causal explícita."
+   },
+   {
+    "trecho": "a forma como eles enfrentam essas adversidades é um testemunho de sua força e coragem",
+    "explicacao": "Atribui força e coragem aos anões sem nenhum registro que sustente esses sentimentos ou traços."
+   }
+  ],
+  "confianca": 4,
+  "comentario": "A história identifica corretamente os três arcos centrais do save (os afogamentos com retorno como fantasmas, o humor fracassado de Kosoth e a possessão de Erib) e os apresenta em ordem compreensível. Por outro lado, troca o sexo de Erib, inventa que ela 'enfrentou a morte' e acrescenta ligações causais e generalizações sobre coragem que não constam dos registros. O texto é genérico e repetitivo, mais resumo moralizante do que narrativa, com pouca cena, detalhe ou emoção concreta."
+ }
+}

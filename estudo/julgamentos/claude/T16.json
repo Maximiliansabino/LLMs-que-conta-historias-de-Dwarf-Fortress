@@ -1,0 +1,187 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T16",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 3,
+   "coerencia_2": 2,
+   "engajamento_1": 2,
+   "engajamento_2": 1,
+   "empatia_1": 1,
+   "empatia_2": 2,
+   "surpresa_1": 1,
+   "surpresa_2": 1,
+   "drama_1": 2,
+   "drama_2": 2,
+   "clareza_1": 5,
+   "clareza_2": 4
+  },
+  "historia_ou_relatorio": 2,
+  "afirmacoes": [
+   {
+    "trecho": "o ano de 103 começou de forma tranquila",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra eventos no início de 103, como a caravana élfica (14 Granito 103), brigas de animais e migrantes (2 Ardósia 103). Não há nenhuma caracterização do ano como 'tranquilo'."
+   },
+   {
+    "trecho": "logo se tornou uma época de mudanças e desafios",
+    "rotulo": "nao_aparece",
+    "evidencia": "Avaliação genérica sem registro correspondente. Os eventos de 103 que a ficha traz não indicam desafios específicos."
+   },
+   {
+    "trecho": "A fundação da fortaleza remonta a 1 Granito 100, quando Dalzatdastot fundou o local.",
+    "rotulo": "sustentada",
+    "evidencia": "\"1 Granito 100 · Dalzatdastot fundou Närastesh #78919\""
+   },
+   {
+    "trecho": "com 109 pessoas e 25 animais com figura histórica",
+    "rotulo": "contradiz",
+    "evidencia": "\"Membros com figura histórica: 109 (84 pessoas, 25 animais)\". São 109 membros no total, dos quais 84 são pessoas."
+   },
+   {
+    "trecho": "setteiros, como Reg Urrïthdoren e Nil Inoloddom, que chegaram à fortaleza em 15 Granito 100",
+    "rotulo": "sustentada",
+    "evidencia": "\"15 Granito 100 · Reg Urrïthdoren passou a ser settler em Närastesh\"; \"15 Granito 100 · Nil Inoloddom passou a ser settler em Närastesh\""
+   },
+   {
+    "trecho": "havia muitos outros membros, como Kogan Raltagùz, Ustuth Dîshmabdèg e Zefon Inséleshtân",
+    "rotulo": "sustentada",
+    "evidencia": "Os três aparecem como settlers em 15 Granito 100 (#78927, #78931, #78933)."
+   },
+   {
+    "trecho": "que desempenhavam papéis importantes na comunidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Só Zefon tem cargo registrado (expedition leader; manager). A ficha não qualifica a importância de Kogan nem de Ustuth."
+   },
+   {
+    "trecho": "Melbil Umaravuz, que criou várias obras-primas em diferentes níveis de habilidade",
+    "rotulo": "sustentada",
+    "evidencia": "\"Melbil Umaravuz — 6 (HighMaster) ... 2 (Accomplished) ... 2 (Great) ... 2 (Master) ... 1 (Expert) ... 1 (Professional)\""
+   },
+   {
+    "trecho": "a fortaleza era conhecida por suas estruturas, como a grande fortaleza de pedra, que servia como um símbolo da comunidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de uma 'grande fortaleza de pedra' nem de qualquer estrutura com papel simbólico."
+   },
+   {
+    "trecho": "Em 20 Malaquita 100, um grupo de migrantes chegou à fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "\"20 Malaquita 100 · Some migrants have arrived.\""
+   },
+   {
+    "trecho": "trazendo consigo suas habilidades e experiências",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra nada sobre habilidades trazidas por esses migrantes."
+   },
+   {
+    "trecho": "a queda de uma seção da caverna em 28 Hematita 102",
+    "rotulo": "sustentada",
+    "evidencia": "\"28 Hematita 102 · A section of the cavern has collapsed!\""
+   },
+   {
+    "trecho": "que ameaçou a segurança dos membros",
+    "rotulo": "sustentada",
+    "evidencia": "No mesmo dia: \"Kogan Raltagùz, Miner cancels Dig channel: Unconscious.\" e \"The miner's left hand takes the full force of the impact and the part splits in gore!\""
+   },
+   {
+    "trecho": "Membros como Avuz Siltulon e Kikrost Dumatdetes tinham uma longa história de habilidades e experiências",
+    "rotulo": "sustentada",
+    "evidencia": "A seção 'Antes da fundação' registra mudanças de ofício e aprendizados dos dois (por exemplo, bard; prophet; aprendiz de Fath Shorastbal)."
+   },
+   {
+    "trecho": "alguns deles até mesmo conquistaram prêmios em competições de habilidades",
+    "rotulo": "contradiz",
+    "evidencia": "As competições listadas foram vencidas por goblins: \"venceu Aban Sastresrimtar (goblin)\", \"venceu Rigòth Shagognish (goblin)\". Nenhum membro da fortaleza aparece como vencedor."
+   },
+   {
+    "trecho": "a fortaleza era conhecida por suas festas e celebrações, como a comemoração do aniversário de fundação",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de festas nem de comemoração de aniversário."
+   },
+   {
+    "trecho": "Sibrek Razkivish ... sofreram acidentes e ficaram feridos",
+    "rotulo": "contradiz",
+    "evidencia": "Sibrek foi ferida num ataque de lobo, não num acidente: \"2 Pedra-da-lua 100 · The wolf bites the tavern keeper in the left lower leg...\""
+   },
+   {
+    "trecho": "Mörul Rithzâmkol sofreram acidentes e ficaram feridos",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra nenhum ferimento ou acidente de Mörul Rithzâmkol."
+   },
+   {
+    "trecho": "a fortaleza enfrentou problemas de saúde, com a morte de membros como Stinthäd ïteblanggud e Sibrek Razkivish",
+    "rotulo": "contradiz",
+    "evidencia": "As duas mortes foram por afogamento: \"Stinthäd ïteblanggud morreu: afogamento\"; \"Sibrek Razkivish morreu: afogamento\". Não foram problemas de saúde."
+   },
+   {
+    "trecho": "Membros como Stinthäd ïteblanggud e Sibrek Razkivish foram enterrados",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há caixões feitos (\"Make rock coffin (5) has been completed\") e memoriais, mas nenhum registro de enterro."
+   },
+   {
+    "trecho": "a fortaleza deu um tributo a eles",
+    "rotulo": "sustentada",
+    "evidencia": "\"4 Galena 102 · Stinthäd ïteblanggud foi posto para descansar (memorial)\"; \"Sibrek Razkivish foi posto para descansar (memorial)\""
+   },
+   {
+    "trecho": "a queda do valor do comércio em 2 Pedra-da-lua 102",
+    "rotulo": "contradiz",
+    "evidencia": "Não há evento comercial nessa data. Os registros de comércio são \"27077 → 27077\", \"26805 → 26925\" (alta) e \"28772 → 28772\"; nenhum mostra queda."
+   },
+   {
+    "trecho": "Membros como Zefon Inséleshtân e Mûthkat Ushulducim continuaram a desempenhar papéis importantes",
+    "rotulo": "sustentada",
+    "evidencia": "Zefon aparece como \"manager\" em 1102 (\"Zefon Inséleshtân, manager cancels Butcher an animal\", 15 Madeira 102). Mûthkat: \"18 Madeira 102 · Mûthkat Ushulducim has become a militia commander.\""
+   },
+   {
+    "trecho": "a fortaleza recebeu novos membros, como Stukos Imushgusgash",
+    "rotulo": "sustentada",
+    "evidencia": "\"3 Felsito 102 · Stukos Imushgusgash passou a ser settler em Närastesh\""
+   },
+   {
+    "trecho": "a fortaleza recebeu novos membros, como ... ïteb Stinasën",
+    "rotulo": "contradiz",
+    "evidencia": "ïteb Stinasën chegou com a primeira leva de migrantes (\"20 Malaquita 100 · ïteb Stinasën passou a ser settler\"), não na fase posterior de crescimento descrita aqui."
+   },
+   {
+    "trecho": "a fortaleza continuou a crescer e se desenvolver",
+    "rotulo": "sustentada",
+    "evidencia": "Houve migrantes em 3 Felsito 102, 4 Malaquita 102, 13 Arenito 102 e 2 Ardósia 103."
+   },
+   {
+    "trecho": "os membros trabalharam juntos para construir uma comunidade forte e próspera",
+    "rotulo": "nao_aparece",
+    "evidencia": "Avaliação genérica. A ficha registra mortes, animais mortos de fome e comércio 'lukewarm', o que não sustenta 'próspera'."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "o ano de 103 começou de forma tranquila, mas logo se tornou uma época de mudanças e desafios",
+    "explicacao": "Atribui ao ano uma trajetória que nenhum registro descreve."
+   },
+   {
+    "trecho": "um grupo de migrantes chegou à fortaleza, trazendo consigo suas habilidades e experiências",
+    "explicacao": "Supõe uma contribuição dos migrantes que a ficha não registra."
+   },
+   {
+    "trecho": "a fortaleza enfrentou problemas de saúde, com a morte de membros",
+    "explicacao": "Liga as mortes a problemas de saúde, mas a causa registrada é afogamento."
+   },
+   {
+    "trecho": "Sibrek Razkivish e Mörul Rithzâmkol sofreram acidentes",
+    "explicacao": "Os ferimentos de Sibrek vieram de um ataque de lobo, não de acidente. Para Mörul não há registro de ferimento."
+   },
+   {
+    "trecho": "desafios econômicos, com a queda do valor do comércio",
+    "explicacao": "Inventa uma crise econômica que os registros de comércio não mostram."
+   },
+   {
+    "trecho": "os membros trabalharam juntos para construir uma comunidade forte e próspera",
+    "explicacao": "Atribui aos membros uma intenção e uma cooperação coletiva que a ficha não registra."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "O texto acerta datas básicas, como a fundação, a chegada de migrantes, o desabamento da caverna e os memoriais, e é fácil de ler. Porém lê como um resumo genérico e desordenado, sem personagens nem cenas. Além disso, inventa ou distorce fatos importantes: as mortes viram 'problemas de saúde' quando foram afogamentos, há prêmios em competições que foram vencidas por goblins, uma queda no comércio que não existiu, festas e 109 'pessoas' quando 109 é o total de membros."
+ }
+}

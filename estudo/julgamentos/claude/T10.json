@@ -1,0 +1,177 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T10",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 3,
+   "coerencia_2": 3,
+   "engajamento_1": 1,
+   "engajamento_2": 1,
+   "empatia_1": 1,
+   "empatia_2": 2,
+   "surpresa_1": 1,
+   "surpresa_2": 1,
+   "drama_1": 1,
+   "drama_2": 2,
+   "clareza_1": 5,
+   "clareza_2": 6
+  },
+  "historia_ou_relatorio": 3,
+  "afirmacoes": [
+   {
+    "trecho": "após a chegada de sete valentes anões",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · 'Your party of seven is to make an outpost for the glory of all of Dalzatdastot.'"
+   },
+   {
+    "trecho": "No começo, a terra era deserta e árida",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha fala em 'forbidding wilderness', mas registra chuva e pântanos ('western swamps', 'northern swamps'). Não descreve a terra como deserta ou árida."
+   },
+   {
+    "trecho": "conhecida como a Fortaleza de Pedra e Ferro",
+    "rotulo": "contradiz",
+    "evidencia": "'this place, Närastesh, \"Rawcudgel\"'. Nenhum outro nome é registrado."
+   },
+   {
+    "trecho": "Eles vieram para construir uma nova colônia",
+    "rotulo": "sustentada",
+    "evidencia": "'Your party of seven is to make an outpost'"
+   },
+   {
+    "trecho": "encontrou ricos depósitos de minerais, incluindo limonite, hematite e carvão",
+    "rotulo": "sustentada",
+    "evidencia": "17 Granito 100 'You have struck limonite!'; 20 Granito 100 'You have struck hematite!'; 21 Granito 100 'You have struck bituminous coal!'. A riqueza dos depósitos não é registrada."
+   },
+   {
+    "trecho": "cavando túneis e construindo estruturas para abrigar-se",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há escavações e construções (avisos 'You have struck...', 'Construct building'), mas nada registra abrigos."
+   },
+   {
+    "trecho": "A equipe era liderada por Nil Inoloddom",
+    "rotulo": "contradiz",
+    "evidencia": "'Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader)'. Nil Inoloddom era bookkeeper."
+   },
+   {
+    "trecho": "um habilidoso contabilista",
+    "rotulo": "sustentada",
+    "evidencia": "9 Ardósia 100 'Nil Inoloddom has become a bookkeeper.' A habilidade não é registrada."
+   },
+   {
+    "trecho": "Nil Inoloddom, um",
+    "rotulo": "sustentada",
+    "evidencia": "Tabela: Nil Inoloddom, masculino."
+   },
+   {
+    "trecho": "trabalhava incansavelmente para manter as finanças da colônia em ordem",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de finanças. Há o aviso 'Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office.'"
+   },
+   {
+    "trecho": "Melbil Umaravuz, um habilidoso artesão",
+    "rotulo": "contradiz",
+    "evidencia": "Tabela: Melbil Umaravuz, sexo feminino. A habilidade é sustentada por várias obras-primas (HighMaster)."
+   },
+   {
+    "trecho": "criou peças como móveis, barris e recipientes",
+    "rotulo": "sustentada",
+    "evidencia": "Obras-primas de Melbil: larch chair, plum wood barrel, larch barrel, hazel wood bed, hazel wood chest, hazel wood bucket."
+   },
+   {
+    "trecho": "construir estruturas para abrigar animais, incluindo cavalos, porcos e gansos",
+    "rotulo": "nao_aparece",
+    "evidencia": "Só há tarefas canceladas ('Pen/pasture Stray Horse (Tame): Interrupted by a wolf'; 'Pit/pond Stray Goose (Tame): Inappropriate building'). Não há registro de porcos nem de estruturas concluídas para animais."
+   },
+   {
+    "trecho": "Animais selvagens, como lobos e wolverines, surgiram e causaram problemas",
+    "rotulo": "sustentada",
+    "evidencia": "2 Pedra-da-lua 100: lobo ataca Sibrek Razkivish; 4 Opala 100: 'The wolverine bites the herbalist...'"
+   },
+   {
+    "trecho": "desafios naturais, como tempestades",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de tempestades."
+   },
+   {
+    "trecho": "e chuvas",
+    "rotulo": "sustentada",
+    "evidencia": "26 Granito 100 'It has started raining.'"
+   },
+   {
+    "trecho": "com a chegada de novos anões",
+    "rotulo": "sustentada",
+    "evidencia": "'Some migrants have arrived.' (20 Malaquita 100, 6 Arenito 100, 3 Felsito 102 etc.)"
+   },
+   {
+    "trecho": "a formação de guildas",
+    "rotulo": "sustentada",
+    "evidencia": "19 Madeira 102 'The Guild of Dales, a farmers guild, has been established.' A ficha registra uma única guilda."
+   },
+   {
+    "trecho": "Eles descobriram novos depósitos de minerais",
+    "rotulo": "sustentada",
+    "evidencia": "Vários avisos 'You have struck...', por exemplo native gold, magnetite, galena."
+   },
+   {
+    "trecho": "os anões começaram a explorar a terra ao redor",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de exploração da superfície. Só 'You have discovered an expansive cavern deep underground.'"
+   },
+   {
+    "trecho": "desenvolver tecnologias mais avançadas, incluindo a criação de ferramentas e armas mais eficientes",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro. Há cancelamentos como 'cancels Forge iron pick: Needs refined coal'."
+   },
+   {
+    "trecho": "a morte de alguns anões",
+    "rotulo": "sustentada",
+    "evidencia": "Morreram Stinthäd ïteblanggud (afogamento), Sibrek Razkivish (afogamento) e Kosoth Kastariden (sede)."
+   },
+   {
+    "trecho": "problemas internos, como conflitos e disputas por recursos",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de conflitos internos ou disputas."
+   },
+   {
+    "trecho": "Eles começaram a planejar missões para explorar novas terras",
+    "rotulo": "nao_aparece",
+    "evidencia": "Não há registro de missões ou planos de expansão."
+   },
+   {
+    "trecho": "construir uma colônia forte e próspera",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não avalia prosperidade. Registra 'trade sentiments are lukewarm' e animais mortos de fome."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "trabalhava incansavelmente para manter as finanças da colônia em ordem",
+    "explicacao": "Atribui a Nil um esforço e um objetivo que a ficha não registra."
+   },
+   {
+    "trecho": "a formação de guildas para promover a cooperação e a inovação",
+    "explicacao": "Dá à guilda uma finalidade que não aparece nos registros."
+   },
+   {
+    "trecho": "a equipe de Närastesh não se deu por vencida",
+    "explicacao": "Atribui determinação coletiva sem nenhum registro de sentimento ou atitude."
+   },
+   {
+    "trecho": "os anões começaram a sonhar com a possibilidade de se expandir",
+    "explicacao": "Inventa desejos e planos dos personagens."
+   },
+   {
+    "trecho": "Os anões trabalharam incansavelmente",
+    "explicacao": "Atribui empenho e motivação sem registro."
+   },
+   {
+    "trecho": "A equipe também enfrentou problemas internos, como conflitos e disputas por recursos",
+    "explicacao": "Atribui conflitos aos personagens sem base na ficha."
+   }
+  ],
+  "confianca": 1,
+  "comentario": "O texto é fácil de ler e acerta alguns fatos gerais: os sete fundadores, os primeiros minérios, os lobos e o wolverine, as mortes e os migrantes. Mas troca o líder (Nil em vez de Zefon), erra o sexo de Melbil Umaravuz e inventa um nome para a fortaleza, além de tecnologias, conflitos e planos. Também é genérico e repete parágrafos quase iguais, sem nomear os mortos nem dramatizar episódios marcantes como os afogamentos, os fantasmas ou o humor feérico."
+ }
+}

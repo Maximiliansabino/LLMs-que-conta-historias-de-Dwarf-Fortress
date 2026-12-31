@@ -1,0 +1,218 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T18",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 6,
+   "coerencia_2": 6,
+   "engajamento_1": 5,
+   "engajamento_2": 5,
+   "empatia_1": 4,
+   "empatia_2": 4,
+   "surpresa_1": 5,
+   "surpresa_2": 4,
+   "drama_1": 5,
+   "drama_2": 5,
+   "clareza_1": 6,
+   "clareza_2": 6
+  },
+  "historia_ou_relatorio": 5,
+  "afirmacoes": [
+   {
+    "trecho": "No quinto dia de Granito do ano 101, dois anões de Närastesh receberam a mesma tarefa: encher o lago.",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain. / Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "largaram o trabalho naquele mesmo dia, um depois do outro, porque o terreno era perigoso",
+    "rotulo": "sustentada",
+    "evidencia": "Os dois cancelamentos de 5 Granito 101 têm o motivo 'Dangerous terrain', primeiro o de Sibrek e depois o de Stinthäd."
+   },
+   {
+    "trecho": "No dia seguinte, o sexto de Granito, Stinthäd ïteblanggud morreu afogado.",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud, Furnace Operator has been found dead, drowned. (#81209)"
+   },
+   {
+    "trecho": "no nono dia do mesmo mês, Sibrek Razkivish também morreu afogado",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento (#81213)"
+   },
+   {
+    "trecho": "Ninguém encontrou o corpo.",
+    "rotulo": "sustentada",
+    "evidencia": "16 Granito 101 · Sibrek Razkivish, Tavern Keeper has been missing for a week. O corpo só foi encontrado em 3 Galena 102."
+   },
+   {
+    "trecho": "A fortaleza continuou a viver como se ele apenas tivesse sumido.",
+    "rotulo": "contradiz",
+    "evidencia": "A ficha registra Sibrek Razkivish como feminino. O texto usa 'ele'."
+   },
+   {
+    "trecho": "No décimo sexto dia de Granito, fazia uma semana que Sibrek Razkivish era dado como desaparecido",
+    "rotulo": "sustentada",
+    "evidencia": "16 Granito 101 · Sibrek Razkivish, Tavern Keeper has been missing for a week."
+   },
+   {
+    "trecho": "No nono dia de Hematita, Sibrek Razkivish voltou [...] como fantasma, uma presença desolada",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt) (#81594)"
+   },
+   {
+    "trecho": "No vigésimo dia daquele mês, seu espírito se ergueu e passou a assombrar a fortaleza.",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "seu cadáver continuava sem paradeiro",
+    "rotulo": "sustentada",
+    "evidencia": "O corpo só foi encontrado em 3 Galena 102."
+   },
+   {
+    "trecho": "No décimo quarto dia de Felsito do ano 102, mais de um ano depois de se afogar, Stinthäd ïteblanggud também se ergueu.",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress! São cerca de 14 meses depois de 6 Granito 101."
+   },
+   {
+    "trecho": "os dois [...] passaram a assombrar juntos a fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "Os dois fantasmas estavam ativos ao mesmo tempo entre 14 Felsito 102 e 4 Galena 102."
+   },
+   {
+    "trecho": "haviam se afastado da água perigosa",
+    "rotulo": "nao_aparece",
+    "evidencia": "O registro diz apenas 'Dangerous terrain'. Não diz que o perigo era a água nem que eles se afastaram dela."
+   },
+   {
+    "trecho": "Só no terceiro dia de Galena do ano 102 alguém encontrou o corpo de Sibrek Razkivish, afogado",
+    "rotulo": "sustentada",
+    "evidencia": "3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned."
+   },
+   {
+    "trecho": "quase treze meses depois de sua morte",
+    "rotulo": "contradiz",
+    "evidencia": "De 9 Granito 101 a 3 Galena 102 são quase 17 meses, não treze."
+   },
+   {
+    "trecho": "No dia seguinte, o quarto de Galena, os dois fantasmas foram postos para descansar: primeiro o de Stinthäd ïteblanggud, depois o de Sibrek Razkivish.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has been put to rest. / Sibrek Razkivish, Ghostly Tavern Keeper has been put to rest. (nessa ordem)"
+   },
+   {
+    "trecho": "Tinham morrido com três dias de diferença",
+    "rotulo": "sustentada",
+    "evidencia": "As mortes foram em 6 Granito 101 e 9 Granito 101."
+   },
+   {
+    "trecho": "se ergueram com mais de um ano de distância",
+    "rotulo": "contradiz",
+    "evidencia": "Os fantasmas surgiram em 9/20 Hematita 101 e em 14 Felsito 102, uma distância de cerca de 11 meses, menos de um ano."
+   },
+   {
+    "trecho": "na mesma ordem em que haviam deixado a beira do lago",
+    "rotulo": "contradiz",
+    "evidencia": "Em 5 Granito 101, Sibrek cancelou antes de Stinthäd. No descanso, Stinthäd veio primeiro, então a ordem é a inversa. A 'beira do lago' também não é registrada."
+   },
+   {
+    "trecho": "Vinte dias depois, no vigésimo quarto dia de Galena, Kosoth Kastariden foi tomado por um humor feérico.",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden, Weaponsmith is taken by a fey mood!"
+   },
+   {
+    "trecho": "Entre os anões, um estado assim às vezes termina numa obra que atravessa as eras.",
+    "rotulo": "nao_aparece",
+    "evidencia": "É conhecimento geral sobre o jogo, não um registro da ficha."
+   },
+   {
+    "trecho": "nada saiu de suas mãos",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane. Não há artefato registrado dele."
+   },
+   {
+    "trecho": "No décimo dia de Arenito, ele abandonou a obra que o humor lhe exigia e enlouqueceu.",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane."
+   },
+   {
+    "trecho": "Naquele mesmo dia caiu em melancolia.",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith is stricken by melancholy!"
+   },
+   {
+    "trecho": "No quarto dia de Pedra-da-lua do ano 102, Kosoth Kastariden morreu de sede.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Pedra-da-lua 102 · Kosoth Kastariden, Weaponsmith has been found dead, dehydrated."
+   },
+   {
+    "trecho": "Era a terceira morte na fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "A seção 3 lista apenas três mortes de anões: Stinthäd, Sibrek e Kosoth."
+   },
+   {
+    "trecho": "No primeiro dia de Obsidiana do ano 102, Erib Melbililir se levantou do sono.",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir, Tavern Keeper cancels Sleep: Taken by mood."
+   },
+   {
+    "trecho": "um humor o tomou, e o humor era uma possessão",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir, Tavern Keeper has been possessed!"
+   },
+   {
+    "trecho": "agora pegava outro anão da fortaleza",
+    "rotulo": "contradiz",
+    "evidencia": "Erib Melbililir é feminino na ficha ('She offers it...'). O texto a trata no masculino ('o tomou', 'outro anão')."
+   },
+   {
+    "trecho": "A mesma força que meses antes levara Kosoth Kastariden à loucura",
+    "rotulo": "contradiz",
+    "evidencia": "A ficha distingue as duas coisas: Kosoth teve 'fey mood' e Erib foi 'possessed'. Não foi a mesma força."
+   },
+   {
+    "trecho": "Närastesh tinha todos os motivos para temer que a história se repetisse",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhum temor é registrado."
+   },
+   {
+    "trecho": "Cinco dias depois, no sexto dia de Obsidiana, Erib Melbililir terminou sua obra: Atulegdoth, um cofre de lamito.",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir, Tavern Keeper has created Atulegdoth, a mudstone coffer!"
+   },
+   {
+    "trecho": "que haveria de durar mais do que qualquer um dos anões que o viram nascer",
+    "rotulo": "nao_aparece",
+    "evidencia": "É uma especulação sobre o futuro, sem registro."
+   },
+   {
+    "trecho": "ficou na fortaleza um cofre de lamito chamado Atulegdoth",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Atulegdoth (☼«☼mudstone coffer☼»☼) foi guardado na fortaleza (#83538)"
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "os dois anões que no mesmo dia haviam se afastado da água perigosa",
+    "explicacao": "Liga o cancelamento por terreno perigoso à água e aos afogamentos. A ficha não registra essa ligação nem o local das mortes."
+   },
+   {
+    "trecho": "na mesma ordem em que haviam deixado a beira do lago",
+    "explicacao": "Cria um paralelo simbólico que, além de não estar registrado, inverte a ordem real dos cancelamentos."
+   },
+   {
+    "trecho": "A mesma força que meses antes levara Kosoth Kastariden à loucura agora pegava outro anão",
+    "explicacao": "Iguala dois estados diferentes (fey mood e possessão) e sugere uma causa comum que a ficha não registra."
+   },
+   {
+    "trecho": "Närastesh tinha todos os motivos para temer que a história se repetisse",
+    "explicacao": "Atribui um sentimento coletivo à fortaleza sem nenhum registro."
+   },
+   {
+    "trecho": "Era a terceira morte na fortaleza, e a terceira por falta ou excesso de água.",
+    "explicacao": "Sugere um padrão temático entre as mortes. É mais interpretação que causa, e a ficha não a apoia."
+   }
+  ],
+  "confianca": 3,
+  "comentario": "A história tem bom arco: amarra os dois afogamentos, os fantasmas e o contraste entre o humor fracassado de Kosoth e o cumprido de Erib, com prosa clara e boa cadência. Por outro lado, erra contas de tempo ('quase treze meses', 'mais de um ano de distância'), inverte a ordem que usa como simetria, e trata Sibrek e Erib no masculino quando a ficha registra as duas como mulheres. Também iguala o fey mood de Kosoth à possessão de Erib e acrescenta temores e significados simbólicos sem registro."
+ }
+}

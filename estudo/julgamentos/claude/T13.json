@@ -1,0 +1,413 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T13",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 6,
+   "coerencia_2": 6,
+   "engajamento_1": 4,
+   "engajamento_2": 4,
+   "empatia_1": 3,
+   "empatia_2": 4,
+   "surpresa_1": 4,
+   "surpresa_2": 3,
+   "drama_1": 4,
+   "drama_2": 4,
+   "clareza_1": 6,
+   "clareza_2": 4
+  },
+  "historia_ou_relatorio": 4,
+  "afirmacoes": [
+   {
+    "trecho": "No primeiro dia de Granito do ano 100, Dalzatdastot fundou Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh #78919"
+   },
+   {
+    "trecho": "cujo nome quer dizer Clava Crua",
+    "rotulo": "sustentada",
+    "evidencia": "Närastesh, \"Rawcudgel\""
+   },
+   {
+    "trecho": "Quinze dias depois chegaram os sete",
+    "rotulo": "contradiz",
+    "evidencia": "Fundação em 1 Granito 100 e chegada em 15 Granito 100: são 14 dias, não quinze."
+   },
+   {
+    "trecho": "Reg Urrïthdoren, Nil Inoloddom, Melbil Umaravuz, Kogan Raltagùz, Cog Roldethasmel, Ustuth Dîshmabdèg e Zefon Inséleshtân",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · os sete passaram a ser settler em Närastesh; 'Your party of seven'"
+   },
+   {
+    "trecho": "Tinham deixado as Mountainhomes e atravessado uma terra áspera",
+    "rotulo": "sustentada",
+    "evidencia": "After a journey from the Mountainhomes into the forbidding wilderness beyond, your harsh trek has finally ended."
+   },
+   {
+    "trecho": "Zefon Inséleshtân assumiu a liderança da expedição",
+    "rotulo": "sustentada",
+    "evidencia": "Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader) #78934"
+   },
+   {
+    "trecho": "Cinco dias depois, tornou-se amante de Ustuth Dîshmabdèg",
+    "rotulo": "sustentada",
+    "evidencia": "20 Granito 100 · Zefon Inséleshtân tornou-se amante de Ustuth Dîshmabdèg"
+   },
+   {
+    "trecho": "Antes do fim daquele primeiro mês, Zefon também passou a administrar a colônia",
+    "rotulo": "sustentada",
+    "evidencia": "24 Granito 100 · Zefon Inséleshtân entrou ... como position (manager)"
+   },
+   {
+    "trecho": "Nil Inoloddom ficou responsável pelos livros",
+    "rotulo": "sustentada",
+    "evidencia": "24 Granito 100 · Nil Inoloddom entrou ... como position (bookkeeper)"
+   },
+   {
+    "trecho": "Melbil Umaravuz deixou de entalhar madeira e virou carpinteiro",
+    "rotulo": "sustentada",
+    "evidencia": "9 Felsito 100 · Melbil Umaravuz trocou de ofício: woodworker → carpenter"
+   },
+   {
+    "trecho": "Ustuth trabalhou a pedra",
+    "rotulo": "sustentada",
+    "evidencia": "8 Hematita 100 · Ustuth Dîshmabdèg trocou de ofício: mason → stoneworker"
+   },
+   {
+    "trecho": "Kogan Raltagùz trocou o artesanato pela mineração",
+    "rotulo": "sustentada",
+    "evidencia": "24 Malaquita 100 · Kogan Raltagùz trocou de ofício: stonecrafter → miner"
+   },
+   {
+    "trecho": "Na Malaquita chegaram sete migrantes, entre eles Rith Orsharushat, Deler Ebalurdim, Mörul Rithzâmkol e Sibrek Razkivish",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100: Rith, ïteb, Deler, Sibrek Zanegònul, Sibrek Razkivish, Ducim e Mörul Rithzâmkol passaram a ser settler (7)."
+   },
+   {
+    "trecho": "No Arenito chegaram mais quatro, entre eles Stinthäd ïteblanggud, Erib Melbililir, Kib Sibrekôsust e Mûthkat Ushulducim",
+    "rotulo": "sustentada",
+    "evidencia": "6 Arenito 100: Stinthäd, Erib, Kib e Mûthkat passaram a ser settler."
+   },
+   {
+    "trecho": "A primeira caravana de Dalzatdastot veio negociar naquele mesmo mês",
+    "rotulo": "sustentada",
+    "evidencia": "19 Arenito 100 · caravana de Dalzatdastot negociou com Rimtar Umstiz"
+   },
+   {
+    "trecho": "Os animais cresciam: um ganso, uma gata, uma coelha e um pavão azul",
+    "rotulo": "sustentada",
+    "evidencia": "Gander (1 Arenito), Cat (7 Arenito), Doe Rabbit (7 Pedra-da-lua), Blue Peacock (12 Pedra-da-lua). O sexo do gato não é registrado."
+   },
+   {
+    "trecho": "O primeiro sangue apareceu na Pedra-da-lua",
+    "rotulo": "contradiz",
+    "evidencia": "Em 17 Arenito 100 uma speardwarf já tinha matado um lobo: 'An artery has been opened by the attack!'"
+   },
+   {
+    "trecho": "Sibrek Razkivish, que cuidava da taverna, gritou que precisava recuar",
+    "rotulo": "sustentada",
+    "evidencia": "2 Pedra-da-lua 100 · Sibrek Razkivish, Tavern Keeper: I must withdraw!"
+   },
+   {
+    "trecho": "\"Esses ferimentos... Fora, medo!\"",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Tavern Keeper: Those injuries... Begone fear!"
+   },
+   {
+    "trecho": "\"Tenho parte nisso. Isso pode exigir uma resposta.\"",
+    "rotulo": "sustentada",
+    "evidencia": "Sibrek Razkivish, Tavern Keeper: I have a part in this. This might require an answer."
+   },
+   {
+    "trecho": "Dois dias após o início de Opala, foi a vez",
+    "rotulo": "contradiz",
+    "evidencia": "O ataque do wolverine foi em 4 Opala 100, três dias após o início do mês."
+   },
+   {
+    "trecho": "foi a vez da herbalista Mûthkat Ushulducim. Ela repetiu",
+    "rotulo": "contradiz",
+    "evidencia": "Mûthkat Ushulducim: sexo masculino; os avisos dizem 'He jumps away'."
+   },
+   {
+    "trecho": "Ela repetiu dez vezes que precisava recuar",
+    "rotulo": "sustentada",
+    "evidencia": "4 Opala 100 · Mûthkat Ushulducim, Herbalist: I must withdraw! (×10)"
+   },
+   {
+    "trecho": "\"Fui atacada. Estou em pânico! Estou em pânico!\"",
+    "rotulo": "sustentada",
+    "evidencia": "I was attacked. I'm panicking! I'm panicking!"
+   },
+   {
+    "trecho": "No dia seguinte, ainda pedia para recuar",
+    "rotulo": "sustentada",
+    "evidencia": "5 Opala 100 · Mûthkat Ushulducim, Herbalist: I must withdraw! (aviso #185)"
+   },
+   {
+    "trecho": "Dois dias depois, Kib Sibrekôsust foi nomeada médica-chefe",
+    "rotulo": "contradiz",
+    "evidencia": "A data confere (6 Opala 100, chief medical dwarf), mas Kib Sibrekôsust é do sexo masculino."
+   },
+   {
+    "trecho": "Nil Inoloddom, que já tinha sido lavrador e escrivão, tornou-se médico e diagnosticador",
+    "rotulo": "sustentada",
+    "evidencia": "farmer → clerk; clerk → farmer; 6 Opala 100: farmer → doctor, doctor → diagnoser"
+   },
+   {
+    "trecho": "Melbil Umaravuz, o carpinteiro, passou a ser cirurgião",
+    "rotulo": "sustentada",
+    "evidencia": "6 Opala 100 · Melbil Umaravuz trocou de ofício: carpenter → surgeon"
+   },
+   {
+    "trecho": "No sexto dia de Granito, Stinthäd ïteblanggud, que operava as fornalhas, foi encontrado morto, afogado",
+    "rotulo": "contradiz",
+    "evidencia": "A data e a causa conferem (6 Granito 101, Furnace Operator, drowned), mas Stinthäd ïteblanggud é do sexo feminino."
+   },
+   {
+    "trecho": "Três dias depois, Sibrek Razkivish também morreu afogado",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento"
+   },
+   {
+    "trecho": "Na Hematita, a taverneira voltou como fantasma e passou a assombrar a fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · voltou como fantasma; 20 Hematita 101 · has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Mûthkat Ushulducim ... foi feita comandante da milícia",
+    "rotulo": "sustentada",
+    "evidencia": "14 Galena 101 · Mûthkat Ushulducim entrou ... como position (militia commander)"
+   },
+   {
+    "trecho": "Rith Orsharushat e Cog Roldethasmel se alistaram como recrutas",
+    "rotulo": "sustentada",
+    "evidencia": "15 Calcário 101 · Rith Orsharushat has become a Recruit; 17 Arenito 101 · Cog Roldethasmel has become a Recruit"
+   },
+   {
+    "trecho": "Deler Ebalurdim recebeu o martelo, Mörul Rithzâmkol a maça e Erib Melbililir o machado",
+    "rotulo": "sustentada",
+    "evidencia": "17 Arenito 101 · Hammerdwarf, Macedwarf, Axedwarf"
+   },
+   {
+    "trecho": "No nono dia de Madeira houve luta",
+    "rotulo": "sustentada",
+    "evidencia": "9 Madeira 101: combate da milícia contra um kea"
+   },
+   {
+    "trecho": "Rith Orsharushat, já espadachim, disse ter melhorado no combate e na espada, e que isso foi satisfatório",
+    "rotulo": "sustentada",
+    "evidencia": "Rith Orsharushat, Swordsdwarf: I have improved my fighting / my sword. That was satisfying."
+   },
+   {
+    "trecho": "Ele, Cog e a comandante repetiram as mesmas palavras: \"Não posso ficar parado. Isso pode exigir uma resposta.\"",
+    "rotulo": "contradiz",
+    "evidencia": "Só Rith e Cog disseram 'I cannot just stand by'. O comandante (masculino) disse apenas 'I have a part in this'."
+   },
+   {
+    "trecho": "No início de Felsito do ano 102, Ustuth Dîshmabdèg largou a pedra e se tornou dançarina",
+    "rotulo": "contradiz",
+    "evidencia": "A troca de ofício confere (1 Felsito 102, stoneworker → dancer), mas Ustuth é do sexo masculino."
+   },
+   {
+    "trecho": "Dois dias depois chegou a maior leva de migrantes que a fortaleza já tinha recebido",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · Some migrants have arrived; é a maior leva registrada."
+   },
+   {
+    "trecho": "vinte e oito de uma só vez",
+    "rotulo": "contradiz",
+    "evidencia": "A linha do tempo lista 27 settlers em 3 Felsito 102."
+   },
+   {
+    "trecho": "Entre eles vinham a tecelã Mörul Koletas e Endok Subetmörul",
+    "rotulo": "sustentada",
+    "evidencia": "Ambos chegaram em 3 Felsito 102; Mörul Koletas, Weaver"
+   },
+   {
+    "trecho": "Onze dias após a chegada deles, Stinthäd ïteblanggud se ergueu como fantasma inquieto",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt)"
+   },
+   {
+    "trecho": "Na Hematita, uma parte da caverna desabou",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "Na Malaquita, chegaram mais doze, entre eles o armeiro Kosoth Kastariden",
+    "rotulo": "sustentada",
+    "evidencia": "4 Malaquita 102: 12 settlers, incluindo Kosoth Kastariden (Weaponsmith)"
+   },
+   {
+    "trecho": "o fantasma de Sibrek Razkivish foi encontrado morto, afogado",
+    "rotulo": "sustentada",
+    "evidencia": "3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned."
+   },
+   {
+    "trecho": "No dia seguinte, ela e Stinthäd receberam memoriais e foram postos para descansar",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · ambos foram postos para descansar (memorial)"
+   },
+   {
+    "trecho": "um ao lado do outro",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra a localização dos memoriais."
+   },
+   {
+    "trecho": "Vinte dias depois, Kosoth Kastariden foi tomado por um humor feérico e reivindicou uma forja de metalurgia",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · fey mood; has claimed a Metalsmith's Forge"
+   },
+   {
+    "trecho": "Ele não completou a obra. No Arenito caiu em melancolia",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · cancels Strange mood: Went insane; stricken by melancholy"
+   },
+   {
+    "trecho": "no quarto dia de Pedra-da-lua foi encontrado morto de sede",
+    "rotulo": "sustentada",
+    "evidencia": "4 Pedra-da-lua 102 · found dead, dehydrated"
+   },
+   {
+    "trecho": "No quarto dia de Calcário, Zefon Inséleshtân deixou de ser o líder da expedição",
+    "rotulo": "contradiz",
+    "evidencia": "A saída do cargo confere (4 Calcário 102), mas Zefon Inséleshtân é do sexo feminino."
+   },
+   {
+    "trecho": "Mörul Koletas, a tecelã que tinha chegado poucos meses antes, foi eleita prefeita",
+    "rotulo": "sustentada",
+    "evidencia": "4 Calcário 102 · Mörul Koletas, Weaver has been elected mayor"
+   },
+   {
+    "trecho": "No mesmo dia, Endok Subetmörul tornou-se capitão da milícia",
+    "rotulo": "sustentada",
+    "evidencia": "4 Calcário 102 · Endok Subetmörul ... (militia captain)"
+   },
+   {
+    "trecho": "Mais tarde, Deler Ebalurdim foi nomeado capitão da guarda",
+    "rotulo": "sustentada",
+    "evidencia": "18 Madeira 102 · captain of the guard"
+   },
+   {
+    "trecho": "Cog Roldethasmel, agora com o machado, disse certa vez: \"Tão fácil de quebrar... Isso não me assusta.\"",
+    "rotulo": "sustentada",
+    "evidencia": "26 Galena 102 · Cog Roldethasmel, Axedwarf: So easily broken... This doesn't scare me."
+   },
+   {
+    "trecho": "O ano terminou com mais uma possessão",
+    "rotulo": "contradiz",
+    "evidencia": "Kosoth teve um 'fey mood', não uma possessão; a única possessão registrada é a de Erib."
+   },
+   {
+    "trecho": "No primeiro dia de Obsidiana, Erib Melbililir ... foi possuída e reivindicou uma oficina de pedreiro",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · has been possessed!; claimed a Stoneworker's Workshop"
+   },
+   {
+    "trecho": "que voltara a servir na taverna",
+    "rotulo": "nao_aparece",
+    "evidencia": "Erib virou Tavern Keeper em 18 Madeira 102; não há registro de que tenha servido na taverna antes."
+   },
+   {
+    "trecho": "No dia seguinte começou uma construção misteriosa",
+    "rotulo": "sustentada",
+    "evidencia": "2 Obsidiana 102 · has begun a mysterious construction!"
+   },
+   {
+    "trecho": "No mesmo dia, a papeleira Stukos Imushgusgash deu à luz uma menina",
+    "rotulo": "sustentada",
+    "evidencia": "2 Obsidiana 102 · Stukos Imushgusgash, Papermaker has given birth to a girl."
+   },
+   {
+    "trecho": "No sexto dia, Erib terminou Atulegdoth, um cofre de lamito, e o ofereceu ao Castelo do Chiado",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · created Atulegdoth, a mudstone coffer! She offers it to The Castle of Sizzling."
+   },
+   {
+    "trecho": "o cofre ficou guardado na fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "Atulegdoth foi guardado na fortaleza #83538"
+   },
+   {
+    "trecho": "Melbil Umaravuz, que tinha chegado como entalhador e virou cirurgião",
+    "rotulo": "sustentada",
+    "evidencia": "woodworker → carpenter → surgeon"
+   },
+   {
+    "trecho": "Fez mais de uma dúzia, seis delas já no auge da sua maestria",
+    "rotulo": "sustentada",
+    "evidencia": "Obras-primas de Melbil: 6 HighMaster + 2 + 2 + 2 + 1 + 1 = 14"
+   },
+   {
+    "trecho": "uma caravana élfica de Rathè Ethóca chegou pela primeira vez",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra a chegada em 14 Granito 103, mas não diz que foi a primeira."
+   },
+   {
+    "trecho": "ainda desconfiada, e negociou",
+    "rotulo": "sustentada",
+    "evidencia": "Overall trade sentiments are cautious; 20 Ardósia 103 negociou"
+   },
+   {
+    "trecho": "Na Ardósia vieram mais dezenove migrantes",
+    "rotulo": "sustentada",
+    "evidencia": "2 Ardósia 103: 19 settlers listados"
+   },
+   {
+    "trecho": "Três dias depois, a cozinheira Momuz Duthalnil deu à luz uma menina",
+    "rotulo": "sustentada",
+    "evidencia": "5 Ardósia 103 · Momuz Duthalnil, Cook has given birth to a girl."
+   },
+   {
+    "trecho": "No primeiro dia de Felsito, uma galinha-d'angola chamada Id Kivishsinsot ficou adulta",
+    "rotulo": "sustentada",
+    "evidencia": "1 Felsito 103 · Id Kivishsinsot has grown to become a Guineahen."
+   },
+   {
+    "trecho": "Zefon voltou a ser bardo",
+    "rotulo": "contradiz",
+    "evidencia": "O fato confere (28 Calcário 101, administrator → bard), mas Zefon é do sexo feminino ('bardo' está no masculino)."
+   },
+   {
+    "trecho": "Ustuth agora dança",
+    "rotulo": "sustentada",
+    "evidencia": "stoneworker → dancer"
+   },
+   {
+    "trecho": "Melbil, que aprendeu a cortar carne, segue trabalhando a madeira",
+    "rotulo": "sustentada",
+    "evidencia": "Virou surgeon; fez obras-primas de madeira até Arenito 102 (persimmon wood bed)."
+   },
+   {
+    "trecho": "Närastesh continua de pé",
+    "rotulo": "sustentada",
+    "evidencia": "O save vai até 2 Felsito 103, com a fortaleza ativa."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "Mûthkat Ushulducim, a herbalista que tinha gritado de pânico, foi feita comandante da milícia",
+    "explicacao": "A justaposição sugere um arco de superação que a ficha não registra."
+   },
+   {
+    "trecho": "Na Galena, a fortaleza acertou contas com seus mortos",
+    "explicacao": "Atribui à fortaleza a intenção de resolver os fantasmas; a ficha só registra os memoriais."
+   },
+   {
+    "trecho": "foram postos para descansar, um ao lado do outro",
+    "explicacao": "Detalhe espacial inventado."
+   },
+   {
+    "trecho": "Erib Melbililir, que voltara a servir na taverna",
+    "explicacao": "Inventa um retorno ao ofício que não está registrado."
+   },
+   {
+    "trecho": "O ano terminou com mais uma possessão",
+    "explicacao": "Iguala o humor feérico de Kosoth a uma possessão."
+   }
+  ],
+  "confianca": 3,
+  "comentario": "A história segue a cronologia com cuidado, aproveita bem as falas dos avisos e cria paralelos eficazes, como Kosoth e Erib e a morte do fantasma. Erra porém o sexo de vários personagens (Mûthkat, Kib, Stinthäd, Ustuth, Zefon), a contagem de migrantes e algumas datas, e põe na boca do comandante uma fala que não é dele. O tom fica entre crônica e relatório, com pouca interioridade dos personagens."
+ }
+}

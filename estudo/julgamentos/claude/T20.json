@@ -1,0 +1,206 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T20",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 3,
+   "coerencia_2": 3,
+   "engajamento_1": 1,
+   "engajamento_2": 1,
+   "empatia_1": 1,
+   "empatia_2": 1,
+   "surpresa_1": 1,
+   "surpresa_2": 1,
+   "drama_1": 1,
+   "drama_2": 1,
+   "clareza_1": 5,
+   "clareza_2": 3
+  },
+  "historia_ou_relatorio": 1,
+  "afirmacoes": [
+   {
+    "trecho": "foi fundada há 103 anos",
+    "rotulo": "contradiz",
+    "evidencia": "Fundação: 1 Granito 100; data atual no jogo: 2 Felsito 103. A fortaleza tem pouco mais de 3 anos, não 103."
+   },
+   {
+    "trecho": "em 1 Granito 100, por Dalzatdastot",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh #78919"
+   },
+   {
+    "trecho": "Em 15 Granito 100, sete anões, incluindo Reg Urrïthdoren, Nil Inoloddom, Melbil Umaravuz, Kogan Raltagùz, Cog Roldethasmel, Ustuth Dîshmabdèg e Zefon Inséleshtân, se mudaram para Närastesh",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100: os sete passaram a ser settler em Närastesh (#78921–#78933); aviso: 'Your party of seven is to make an outpost'"
+   },
+   {
+    "trecho": "Logo após, a fortaleza recebeu um aviso de boas-vindas, destacando a chegada dos anões a um novo lar.",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · A Dwarven Outpost: You have arrived. ... A new chapter of dwarven history begins here at this place, Närastesh"
+   },
+   {
+    "trecho": "No ano seguinte, 15 Granito 100",
+    "rotulo": "contradiz",
+    "evidencia": "15 Granito 100 é o mesmo dia da chegada, não o ano seguinte."
+   },
+   {
+    "trecho": "Zefon Inséleshtân foi nomeado líder de uma expedição",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader) #78934"
+   },
+   {
+    "trecho": "líder de uma expedição para Rimtar Umstiz",
+    "rotulo": "contradiz",
+    "evidencia": "A ficha diz que Zefon 'entrou em Rimtar Umstiz como position (expedition leader)': Rimtar Umstiz é a entidade em que ela ocupa o cargo, não o destino de uma expedição."
+   },
+   {
+    "trecho": "Em 20 Granito 100, Nil Inoloddom e Ustuth Dîshmabdèg começaram a desenvolver habilidades específicas",
+    "rotulo": "contradiz",
+    "evidencia": "Em 20 Granito 100 a ficha registra só 'Zefon Inséleshtân tornou-se amante de Ustuth Dîshmabdèg'. Não há mudança de ofício de Nil ou de Ustuth nessa data."
+   },
+   {
+    "trecho": "Nil Inoloddom ... tornando-se um carpinteiro",
+    "rotulo": "contradiz",
+    "evidencia": "Nil tornou-se bookkeeper (24 Granito 100) e depois clerk, farmer, doctor e diagnoser. Quem virou carpinteiro foi Melbil Umaravuz (9 Felsito 100)."
+   },
+   {
+    "trecho": "Ustuth Dîshmabdèg ... tornando-se ... um pedreiro",
+    "rotulo": "contradiz",
+    "evidencia": "Ustuth já era Mason em 26 Granito 100 e passou de mason para stoneworker em 8 Hematita 100 (#79601)."
+   },
+   {
+    "trecho": "Em 20 Malaquita 100, seis novos anões",
+    "rotulo": "contradiz",
+    "evidencia": "Em 20 Malaquita 100 chegaram sete: Rith, ïteb, Deler, Sibrek Zanegònul, Sibrek Razkivish, Ducim e Mörul Rithzâmkol (#79850–#79866)."
+   },
+   {
+    "trecho": "incluindo Rith Orsharushat, ïteb Stinasën, Deler Ebalurdim, Sibrek Zanegònul, Sibrek Razkivish e Ducim Inodtangak, chegaram à fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · os seis passaram a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Muitos desses anões se destacaram por suas habilidades e contribuições para a fortaleza.",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra destaque desse grupo. Entre eles, Sibrek Razkivish morreu afogada e virou fantasma."
+   },
+   {
+    "trecho": "Em 28 Calcário 101, Zefon Inséleshtân mudou-se para a posição de administrador, mas logo após trocou novamente para a de bardo.",
+    "rotulo": "sustentada",
+    "evidencia": "28 Calcário 101 · Zefon Inséleshtân trocou de ofício: bard → administrator #81981; administrator → bard #81982"
+   },
+   {
+    "trecho": "Cog Roldethasmel, Deler Ebalurdim, Mörul Rithzâmkol e Erib Melbililir também mudaram-se para novas posições",
+    "rotulo": "sustentada",
+    "evidencia": "17 Arenito 101: Cog virou Recruit, Deler virou Hammerdwarf, Mörul virou Macedwarf e Erib virou Axedwarf."
+   },
+   {
+    "trecho": "destacando-se como membros importantes da comunidade",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra apenas as mudanças de ofício, sem qualquer avaliação de importância."
+   },
+   {
+    "trecho": "Em 3 Felsito 102, 24 novos anões",
+    "rotulo": "contradiz",
+    "evidencia": "A ficha lista 27 pessoas que passaram a ser settler em 3 Felsito 102 (#82595–#82655)."
+   },
+   {
+    "trecho": "incluindo Stukos Imushgusgash, Sigun Afeneral, Endok Engigstukos, Avuz Astmemad, Mörul Koletas, Avuz Nebélobok, Avuz Thoblek, Kikrost Dumatdetes e Onol Etostled, chegaram à fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "3 Felsito 102 · todos esses passaram a ser settler em Närastesh"
+   },
+   {
+    "trecho": "Em 14 Felsito 102, Stinthäd ïteblanggud voltou como fantasma, assombrando a fortaleza.",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt) #82675; aviso: has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "Mûthkat Ushulducim também mudou-se para Rimtar Umstiz como líder de milícia",
+    "rotulo": "contradiz",
+    "evidencia": "Mûthkat entrou em Rimtar Umstiz como militia commander em 14 Galena 101 (#81809) e o aviso reaparece em 18 Madeira 102. Não foi em 14 Felsito 102, e ele não se 'mudou' para Rimtar Umstiz: é um cargo na entidade."
+   },
+   {
+    "trecho": "e a fortaleza recebeu mais novos membros, como Doren Usânavuz, Olon Likotbål e Avuz Dalzatlorbam",
+    "rotulo": "contradiz",
+    "evidencia": "Os três chegaram em 4 Malaquita 102 (#82833–#82837), não em 14 Felsito 102, data do parágrafo."
+   },
+   {
+    "trecho": "A fortaleza tem sido um lar para muitos anões ao longo dos anos",
+    "rotulo": "sustentada",
+    "evidencia": "Membros com figura histórica: 84 pessoas"
+   },
+   {
+    "trecho": "sua história está repleta de conquistas e contribuições importantes",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra 'conquistas'. Registra mortes por afogamento e por sede, fantasmas, ataques de animais e um desabamento."
+   },
+   {
+    "trecho": "A comunidade de Närastesh também abriga muitos artefatos",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra um único artefato criado e guardado na fortaleza: Atulegdoth, um mudstone coffer (6 Obsidiana 102)."
+   },
+   {
+    "trecho": "a obra \"Do You Know Animal Diets?\", de Ada Dimatieÿi",
+    "rotulo": "sustentada",
+    "evidencia": "Ada Dimatieÿi (elf) - \"Do You Know Animal Diets?\" - manual · exemplar na fortaleza obra #1549"
+   },
+   {
+    "trecho": "a obra \"Start Your Day With the Elves\", de Irene Alinonidela",
+    "rotulo": "contradiz",
+    "evidencia": "\"Start Your Day With the Elves\" é de Amala Odalimili (obra #973). Irene Alinonidela escreveu \"Start Your Day With the Elf\" (obra #1703)."
+   },
+   {
+    "trecho": "Essas obras escritas oferecem insights valiosos sobre a natureza, a ciência e a cultura anã.",
+    "rotulo": "nao_aparece",
+    "evidencia": "O jogo não guarda o texto das obras. As duas citadas são de autoras elfas e tratam de dieta animal e de um evento de uma elfa, não de cultura anã."
+   },
+   {
+    "trecho": "conectada a outras comunidades e regiões, como a de Dalzatdastot, com quem tem relações comerciais",
+    "rotulo": "sustentada",
+    "evidencia": "caravana de Dalzatdastot negociou com Rimtar Umstiz (#80339, #82084, #83215)"
+   },
+   {
+    "trecho": "e de amizade",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra amizade. Os sentimentos comerciais são 'lukewarm' (14 Calcário 101; 15 Calcário 102)."
+   },
+   {
+    "trecho": "A fortaleza também recebe visitantes e exploradores, que são recebidos com abertura e hospitalidade.",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há caravanas e um diplomata, mas nada sobre hospitalidade. Pelo contrário: 'A diplomat could not complete a meeting and has left unhappy' (13 Arenito 100)."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "muitos membros chegaram à fortaleza, trazendo consigo suas habilidades e expertise",
+    "explicacao": "A ficha registra as chegadas, mas não descreve habilidades trazidas pelos migrantes."
+   },
+   {
+    "trecho": "Nil Inoloddom e Ustuth Dîshmabdèg começaram a desenvolver habilidades específicas",
+    "explicacao": "Atribui um processo de desenvolvimento que não está registrado, e numa data em que nada disso aconteceu."
+   },
+   {
+    "trecho": "destacando-se como membros importantes da comunidade",
+    "explicacao": "Apresenta a mudança de ofício militar como sinal de importância, o que a ficha não diz."
+   },
+   {
+    "trecho": "Muitos desses anões se destacaram por suas habilidades e contribuições para a fortaleza.",
+    "explicacao": "Atribui contribuições e destaque sem nenhum registro."
+   },
+   {
+    "trecho": "Essas obras escritas oferecem insights valiosos sobre a natureza, a ciência e a cultura anã.",
+    "explicacao": "Atribui conteúdo e valor a obras cujo texto o jogo não guarda."
+   },
+   {
+    "trecho": "com quem tem relações comerciais e de amizade",
+    "explicacao": "Inventa uma relação afetiva. A ficha registra sentimentos comerciais 'lukewarm'."
+   },
+   {
+    "trecho": "que são recebidos com abertura e hospitalidade",
+    "explicacao": "Atribui uma atitude à fortaleza sem registro, e contra o aviso do diplomata que saiu insatisfeito."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "O texto é legível e acerta alguns fatos (fundação, os sete primeiros colonos, o fantasma de Stinthäd, a troca administrador/bardo de Zefon). Mas tem vários erros de data, de contagem e de atribuição, como os '103 anos', o 'ano seguinte' no mesmo dia, Nil carpinteiro e a autoria errada de uma obra. Além disso, ignora os acontecimentos dramáticos registrados (afogamentos, mortes, ataques de lobos, desabamento) e preenche o espaço com elogios genéricos inventados, soando como um relatório promocional, não como uma história."
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T25",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 6,
+   "coerencia_2": 6,
+   "engajamento_1": 6,
+   "engajamento_2": 5,
+   "empatia_1": 4,
+   "empatia_2": 5,
+   "surpresa_1": 5,
+   "surpresa_2": 4,
+   "drama_1": 6,
+   "drama_2": 6,
+   "clareza_1": 6,
+   "clareza_2": 6
+  },
+  "historia_ou_relatorio": 6,
+  "afirmacoes": [
+   {
+    "trecho": "no quinto dia de Granito do ano 101, dois anões receberam a mesma tarefa: encher o lago. Chamavam-se Sibrek Razkivish e Stinthäd ïteblanggud.",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101 · Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain. / 5 Granito 101 · Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain."
+   },
+   {
+    "trecho": "Naquele mesmo dia, os dois abandonaram o trabalho. O terreno onde precisavam pisar era perigoso",
+    "rotulo": "sustentada",
+    "evidencia": "Os dois avisos de 5 Granito 101 dão o motivo 'Dangerous terrain'."
+   },
+   {
+    "trecho": "ambos largaram a tarefa pela metade",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra só o cancelamento. Não diz quanto da tarefa foi feito."
+   },
+   {
+    "trecho": "um logo depois do outro",
+    "rotulo": "sustentada",
+    "evidencia": "Os dois cancelamentos aparecem seguidos no mesmo dia, 5 Granito 101."
+   },
+   {
+    "trecho": "No dia seguinte, o sexto de Granito, Stinthäd ïteblanggud morreu afogado.",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101 · Stinthäd ïteblanggud, Furnace Operator has been found dead, drowned."
+   },
+   {
+    "trecho": "A fortaleza ainda não tinha se acostumado com a ausência dele",
+    "rotulo": "contradiz",
+    "evidencia": "Na tabela de pessoas, Stinthäd ïteblanggud é do sexo feminino. A reação da fortaleza também não aparece na ficha."
+   },
+   {
+    "trecho": "três dias depois, no nono de Granito, a água levou também Sibrek Razkivish, que morreu da mesma forma",
+    "rotulo": "sustentada",
+    "evidencia": "9 Granito 101 · Sibrek Razkivish morreu: afogamento (#81213)."
+   },
+   {
+    "trecho": "Os dois que tinham deixado o lago no mesmo dia foram levados por ele",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra a morte por afogamento, mas não diz onde os dois se afogaram nem liga as mortes ao lago."
+   },
+   {
+    "trecho": "em menos de uma semana",
+    "rotulo": "sustentada",
+    "evidencia": "As mortes foram em 6 e 9 Granito 101."
+   },
+   {
+    "trecho": "No décimo sexto dia de Granito, completava-se uma semana sem notícias suas, e ele foi dado como desaparecido.",
+    "rotulo": "sustentada",
+    "evidencia": "16 Granito 101 · Sibrek Razkivish, Tavern Keeper has been missing for a week."
+   },
+   {
+    "trecho": "Sibrek Razkivish ... ele",
+    "rotulo": "contradiz",
+    "evidencia": "Na tabela de pessoas, Sibrek Razkivish é do sexo feminino. Na luta com o lobo, o jogo usa 'her' e 'She'. A história trata Sibrek sempre no masculino."
+   },
+   {
+    "trecho": "No nono dia de Hematita, Sibrek retornou como fantasma, uma presença desolada",
+    "rotulo": "sustentada",
+    "evidencia": "9 Hematita 101 · Sibrek Razkivish voltou como fantasma (ForlornHaunt)."
+   },
+   {
+    "trecho": "No vigésimo dia daquele mês, o espírito se ergueu de vez e passou a assombrar os corredores de Närastesh.",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101 · Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!"
+   },
+   {
+    "trecho": "O anão que a fortaleza ainda procurava como desaparecido",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra nenhuma busca."
+   },
+   {
+    "trecho": "Só no décimo quarto dia de Felsito do ano 102 o fantasma dele também se ergueu e começou a assombrar a fortaleza.",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress! O pronome 'dele' está errado: Stinthäd é do sexo feminino."
+   },
+   {
+    "trecho": "No terceiro dia daquele mês, mais de um ano depois de ter se afogado, Sibrek Razkivish foi finalmente encontrado morto, afogado",
+    "rotulo": "sustentada",
+    "evidencia": "3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned."
+   },
+   {
+    "trecho": "No dia seguinte, o quarto de Galena, os dois fantasmas foram postos para descansar: primeiro o de Stinthäd ïteblanggud, depois o de Sibrek Razkivish.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · avisos #457 (Stinthäd) e #458 (Sibrek), nessa ordem: has been put to rest."
+   },
+   {
+    "trecho": "Tinham chegado ao lago juntos",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha só mostra os dois cancelando Fill pond no mesmo dia. Na fortaleza, chegaram em datas diferentes: Sibrek em 20 Malaquita 100 e Stinthäd em 6 Arenito 100."
+   },
+   {
+    "trecho": "Vinte dias depois, no vigésimo quarto de Galena, Kosoth Kastariden foi tomado por um humor feérico.",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102 · Kosoth Kastariden, Weaponsmith is taken by a fey mood!"
+   },
+   {
+    "trecho": "No décimo dia de Arenito, Kosoth Kastariden abandonou a tarefa do humor estranho porque havia enlouquecido. No mesmo dia, caiu em melancolia.",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102 · Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane. / ... is stricken by melancholy!"
+   },
+   {
+    "trecho": "O artesão que poderia ter deixado seu nome gravado em uma relíquia não deixou relíquia alguma.",
+    "rotulo": "sustentada",
+    "evidencia": "A ficha não registra nenhum artefato de Kosoth. A profissão dele é Weaponsmith."
+   },
+   {
+    "trecho": "No quarto dia de Pedra-da-lua do ano 102, Kosoth Kastariden morreu de sede.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Pedra-da-lua 102 · Kosoth Kastariden, Weaponsmith has been found dead, dehydrated."
+   },
+   {
+    "trecho": "No primeiro dia de Obsidiana, Erib Melbililir ... Largou o sono, tomado por um humor, e naquele mesmo dia foi dominado por uma possessão.",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102 · Erib Melbililir, Tavern Keeper cancels Sleep: Taken by mood. / ... has been possessed!"
+   },
+   {
+    "trecho": "se deitou para dormir",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra só o cancelamento de Sleep. Não diz que Erib chegou a se deitar."
+   },
+   {
+    "trecho": "Por cinco dias, Erib esteve entregue",
+    "rotulo": "sustentada",
+    "evidencia": "A possessão começou em 1 Obsidiana e o artefato saiu em 6 Obsidiana 102."
+   },
+   {
+    "trecho": "à mesma força que tinha alcançado Kosoth Kastariden",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha distingue os dois casos: Kosoth teve um 'fey mood' e Erib foi 'possessed'. Nada diz que é a mesma força."
+   },
+   {
+    "trecho": "No sexto dia de Obsidiana, Erib Melbililir terminou sua obra: um cofre de lamito a que deu o nome de Atulegdoth.",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102 · Erib Melbililir, Tavern Keeper has created Atulegdoth, a mudstone coffer!"
+   },
+   {
+    "trecho": "E outro artesão, possuído pouco tempo depois",
+    "rotulo": "contradiz",
+    "evidencia": "Erib Melbililir é do sexo feminino ('She offers it to The Castle of Sizzling') e trabalha como Tavern Keeper, não como artesã."
+   },
+   {
+    "trecho": "feita para durar mais que quem a fez",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra só a criação e a guarda do artefato."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "como se a mesma sombra tivesse passado por cima deles",
+    "explicacao": "Sugere uma causa comum para os dois cancelamentos. A ficha dá apenas 'Dangerous terrain'."
+   },
+   {
+    "trecho": "Mas abandonar o trabalho não os livrou da água.",
+    "explicacao": "Liga o cancelamento da tarefa às mortes por afogamento. A ficha não registra essa ligação."
+   },
+   {
+    "trecho": "Os dois que tinham deixado o lago no mesmo dia foram levados por ele",
+    "explicacao": "Atribui as mortes ao lago. A ficha não diz onde os dois se afogaram."
+   },
+   {
+    "trecho": "Para Närastesh, Sibrek Razkivish não estava morto.",
+    "explicacao": "Dá à fortaleza uma crença que a ficha não registra."
+   },
+   {
+    "trecho": "A fortaleza ainda não tinha se acostumado com a ausência dele",
+    "explicacao": "Dá à fortaleza um sentimento que a ficha não registra."
+   },
+   {
+    "trecho": "Depois disso, ele durou pouco.",
+    "explicacao": "Sugere que a loucura e a melancolia causaram a morte por sede. A ficha não registra esse nexo."
+   },
+   {
+    "trecho": "Närastesh já tinha visto onde aquele caminho podia terminar.",
+    "explicacao": "Dá à fortaleza uma consciência e um temor que a ficha não registra."
+   },
+   {
+    "trecho": "Erib esteve entregue à mesma força que tinha alcançado Kosoth Kastariden",
+    "explicacao": "Iguala o fey mood de Kosoth à possessão de Erib. A ficha trata os dois como casos distintos."
+   }
+  ],
+  "confianca": 3,
+  "comentario": "A história amarra bem os episódios do lago, dos fantasmas e dos dois humores, e o paralelo entre Kosoth e Erib dá ao texto um arco claro e peso dramático. As datas e os fatos centrais estão quase todos corretos. Por outro lado, o texto troca o sexo de Sibrek, de Stinthäd e de Erib e inventa ligações causais, como o lago que 'levou' os dois e a 'mesma força' por trás dos dois humores."
+ }
+}

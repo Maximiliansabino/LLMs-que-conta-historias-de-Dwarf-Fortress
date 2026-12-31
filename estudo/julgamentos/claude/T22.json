@@ -1,0 +1,171 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T22",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 4,
+   "coerencia_2": 4,
+   "engajamento_1": 2,
+   "engajamento_2": 1,
+   "empatia_1": 1,
+   "empatia_2": 2,
+   "surpresa_1": 1,
+   "surpresa_2": 1,
+   "drama_1": 2,
+   "drama_2": 1,
+   "clareza_1": 5,
+   "clareza_2": 6
+  },
+  "historia_ou_relatorio": 3,
+  "afirmacoes": [
+   {
+    "trecho": "uma delegação de sete anões",
+    "rotulo": "sustentada",
+    "evidencia": "Aviso de 15 Granito 100: \"Your party of seven is to make an outpost for the glory of all of Dalzatdastot.\""
+   },
+   {
+    "trecho": "liderada por Ustuth Dîshmabdèg",
+    "rotulo": "contradiz",
+    "evidencia": "Quem liderava era Zefon Inséleshtân: \"Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader)\". Ustuth era Mason."
+   },
+   {
+    "trecho": "chega à fronteira da vastidão desconhecida, após uma longa jornada desde os Montanhas dos Anões",
+    "rotulo": "sustentada",
+    "evidencia": "\"After a journey from the Mountainhomes into the forbidding wilderness beyond, your harsh trek has finally ended.\""
+   },
+   {
+    "trecho": "Eles chegam em Närastesh, \"Rawcudgel\"",
+    "rotulo": "sustentada",
+    "evidencia": "\"A new chapter of dwarven history begins here at this place, Närastesh, \\\"Rawcudgel\\\".\""
+   },
+   {
+    "trecho": "um local escolhido para estabelecer uma nova fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "\"Your party of seven is to make an outpost\"; \"Dalzatdastot fundou Närastesh\"."
+   },
+   {
+    "trecho": "Com pouco suprimentos à disposição",
+    "rotulo": "sustentada",
+    "evidencia": "\"There are almost no supplies left\"."
+   },
+   {
+    "trecho": "Eles cavam a terra em busca de recursos valiosos, como minerais e pedras preciosas",
+    "rotulo": "sustentada",
+    "evidencia": "Há vários avisos de mineração, como \"You have struck hematite!\", \"You have struck carnelian!\" e \"You have struck native gold!\"."
+   },
+   {
+    "trecho": "construir suas casas",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra construções e móveis (camas, mesas, portas), mas não fala de casas."
+   },
+   {
+    "trecho": "canais",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102: \"Kogan Raltagùz, Miner cancels Dig channel: Unconscious.\""
+   },
+   {
+    "trecho": "Os anões criam novas profissões e especialidades",
+    "rotulo": "sustentada",
+    "evidencia": "Há várias trocas de ofício, por exemplo \"Melbil Umaravuz trocou de ofício: woodworker → carpenter\" e \"Ustuth Dîshmabdèg trocou de ofício: stoneworker → dancer\"."
+   },
+   {
+    "trecho": "a comunidade começa a se organizar",
+    "rotulo": "sustentada",
+    "evidencia": "Cargos foram criados: bookkeeper, manager, chief medical dwarf, militia commander, mayor."
+   },
+   {
+    "trecho": "começam a desenvolver relações comerciais com outras civilizações",
+    "rotulo": "sustentada",
+    "evidencia": "Caravanas vieram de Dalzatdastot e uma caravana élfica de Rathè Ethóca: \"caravana de Rathè Ethóca negociou com Rimtar Umstiz\"."
+   },
+   {
+    "trecho": "incluindo a Guilda dos Dales",
+    "rotulo": "contradiz",
+    "evidencia": "A guilda foi criada dentro da própria fortaleza: \"uma nova entidade (Domas Isos) foi criada na fortaleza\"; \"The Guild of Dales, a farmers guild, has been established.\" Não houve comércio com ela."
+   },
+   {
+    "trecho": "uma guilda de agricultores",
+    "rotulo": "sustentada",
+    "evidencia": "\"The Guild of Dales, a farmers guild, has been established.\""
+   },
+   {
+    "trecho": "a presença de animais selvagens",
+    "rotulo": "sustentada",
+    "evidencia": "Houve ataques de lobos, de um wolverine, de keas e de um black bear."
+   },
+   {
+    "trecho": "o perigo de acidentes",
+    "rotulo": "sustentada",
+    "evidencia": "\"A section of the cavern has collapsed!\"; afogamentos de Stinthäd ïteblanggud e Sibrek Razkivish."
+   },
+   {
+    "trecho": "e doenças",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhuma doença foi registrada. As mortes foram por afogamento e sede."
+   },
+   {
+    "trecho": "a comunidade começa a sofrer com a falta de liderança e a ausência de um governo eficaz",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra líderes (expedition leader, manager e a prefeita eleita Mörul Koletas). Nada indica falta de liderança."
+   },
+   {
+    "trecho": "Eles criam novas técnicas e ferramentas",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há obras-primas de móveis e recipientes, mas nenhum registro de técnicas novas."
+   },
+   {
+    "trecho": "a comunidade começa a prosperar",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não traz avaliação de prosperidade. Os sentimentos de comércio foram \"lukewarm\" e animais morreram de fome."
+   },
+   {
+    "trecho": "A fortaleza se torna um centro de cultura e aprendizado",
+    "rotulo": "nao_aparece",
+    "evidencia": "Há exemplares de obras escritas por estrangeiros e um Scholar, mas nada diz que a fortaleza virou centro cultural."
+   },
+   {
+    "trecho": "os anões de Närastesh começam a se tornar conhecidos por sua habilidade e sabedoria",
+    "rotulo": "nao_aparece",
+    "evidencia": "Nenhum registro de fama ou reputação."
+   },
+   {
+    "trecho": "Uma história de trabalho, de perseverança e de sonhos alcançados",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra sonhos nem objetivos alcançados."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "liderada por Ustuth Dîshmabdèg",
+    "explicacao": "Atribui a liderança a Ustuth. A ficha dá esse papel a Zefon Inséleshtân."
+   },
+   {
+    "trecho": "os anões trabalhando incansavelmente para construir suas casas, canais e outros sistemas",
+    "explicacao": "Atribui um esforço incansável que a ficha não registra."
+   },
+   {
+    "trecho": "Eles também começam a desenvolver relações comerciais com outras civilizações, incluindo a Guilda dos Dales",
+    "explicacao": "Atribui comércio com uma guilda que foi criada internamente."
+   },
+   {
+    "trecho": "a comunidade começa a sofrer com a falta de liderança e a ausência de um governo eficaz",
+    "explicacao": "Inventa um sofrimento coletivo e uma causa que a ficha não registra."
+   },
+   {
+    "trecho": "continuam a trabalhar em direção à sua visão de uma comunidade próspera e segura",
+    "explicacao": "Dá aos anões uma motivação que não está registrada."
+   },
+   {
+    "trecho": "nunca desistem de seus sonhos. Com a determinação e a força de vontade",
+    "explicacao": "Atribui sentimentos e traços de caráter sem registro."
+   },
+   {
+    "trecho": "os anões de Närastesh começam a se tornar conhecidos por sua habilidade e sabedoria",
+    "explicacao": "Liga uma suposta fama à habilidade dos anões, sem registro."
+   }
+  ],
+  "confianca": 2,
+  "comentario": "O texto acerta os fatos gerais da chegada: o grupo de sete, a falta de suprimentos e a mineração. Por outro lado, troca o líder da expedição, transforma a Guild of Dales em parceira comercial e inventa falta de liderança, prosperidade e fama. É genérico e repete dois parágrafos quase inteiros, e deixa de fora os acontecimentos dramáticos registrados: os afogamentos, os fantasmas, a morte de Kosoth por sede, o desabamento e a possessão de Erib."
+ }
+}

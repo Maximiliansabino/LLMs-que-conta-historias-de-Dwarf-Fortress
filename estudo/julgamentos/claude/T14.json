@@ -1,0 +1,210 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T14",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 2,
+   "coerencia_2": 3,
+   "engajamento_1": 1,
+   "engajamento_2": 1,
+   "empatia_1": 1,
+   "empatia_2": 1,
+   "surpresa_1": 1,
+   "surpresa_2": 1,
+   "drama_1": 1,
+   "drama_2": 2,
+   "clareza_1": 4,
+   "clareza_2": 3
+  },
+  "historia_ou_relatorio": 1,
+  "afirmacoes": [
+   {
+    "trecho": "A fortaleza de Närastesh foi fundada em 1 Granito 100, por Dalzatdastot.",
+    "rotulo": "sustentada",
+    "evidencia": "1 Granito 100 · Dalzatdastot fundou Närastesh #78919"
+   },
+   {
+    "trecho": "a criação de obras escritas e artefatos",
+    "rotulo": "nao_aparece",
+    "evidencia": "O artefato existe: 'Erib Melbililir criou o artefato Atulegdoth (mudstone coffer)' em 6 Obsidiana 102. As obras escritas listadas são de autores externos, como elfos, humanos e goblins. Nenhuma foi criada na fortaleza."
+   },
+   {
+    "trecho": "a fortaleza era liderada por Dalzatdastot, que fundou a fortaleza e foi o seu primeiro líder",
+    "rotulo": "contradiz",
+    "evidencia": "Dalzatdastot é a civilização de origem ('for the glory of all of Dalzatdastot'). A líder foi Zefon Inséleshtân: '15 Granito 100 · Zefon Inséleshtân entrou em Rimtar Umstiz como position (expedition leader)'."
+   },
+   {
+    "trecho": "Em 15 Granito 100, Reg Urrïthdoren e Nil Inoloddom se juntaram à fortaleza como novos membros.",
+    "rotulo": "sustentada",
+    "evidencia": "15 Granito 100 · Reg Urrïthdoren passou a ser settler em Närastesh #78921; Nil Inoloddom passou a ser settler #78923"
+   },
+   {
+    "trecho": "Em seguida, outros membros se juntaram, incluindo Melbil Umaravuz, Kogan Raltagùz, Cog Roldethasmel e Ustuth Dîshmabdèg.",
+    "rotulo": "sustentada",
+    "evidencia": "Os quatro passaram a ser settlers em 15 Granito 100 (#78925, #78927, #78929, #78931), no mesmo dia, e não depois."
+   },
+   {
+    "trecho": "Em 20 Malaquita 100, Rith Orsharushat e ïteb Stinasën se juntaram à fortaleza.",
+    "rotulo": "sustentada",
+    "evidencia": "20 Malaquita 100 · Rith Orsharushat passou a ser settler #79850; ïteb Stinasën passou a ser settler #79852"
+   },
+   {
+    "trecho": "Em 24 Malaquita 100, Nil Inoloddom mudou de ofício de farmer para clerk.",
+    "rotulo": "contradiz",
+    "evidencia": "'20 Calcário 100 · Nil Inoloddom trocou de ofício: farmer → clerk'. Em 24 Malaquita 100, quem trocou de ofício foi Kogan Raltagùz: stonecrafter → miner."
+   },
+   {
+    "trecho": "Em 15 Calcário 100, o aviso \"Lida Abitira, Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso de 15 Calcário 100 é 'Stray Dog (Tame) has given birth to puppies.' Lida Abitira é uma autora elfa de obra escrita, não um membro da fortaleza."
+   },
+   {
+    "trecho": "Em 17 Calcário 100, o aviso \"Stukos Imushgusgash, Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso de 17 Calcário 100 é 'Rith Orsharushat, Lye Maker cancels Construct building'. Stukos Imushgusgash é Papermaker e só chegou em 3 Felsito 102."
+   },
+   {
+    "trecho": "Em 20 Granito 101, o aviso \"Sibrek Razkivish, Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "Sibrek Razkivish morreu afogada em 9 Granito 101. Não há aviso em 20 Granito 101."
+   },
+   {
+    "trecho": "Em 14 Galena 101, o aviso \"Mûthkat Ushulducim, militia commander, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "Em 14 Galena 101 há só o evento 'Mûthkat Ushulducim entrou em Rimtar Umstiz como position (militia commander)'. Não existe aviso com esse texto. O aviso real, de 26 Galena 101, diz 'has become a militia commander'."
+   },
+   {
+    "trecho": "Em 20 Calcário 101, o aviso \"Sibrek Razkivish, Ghostly Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "A ficha não traz nenhum aviso em 20 Calcário 101. O fantasma de Sibrek é registrado em 20 Hematita 101 ('has risen and is haunting the fortress!')."
+   },
+   {
+    "trecho": "Em 28 Calcário 101, o aviso \"Zefon Inséleshtân, administrator, está tentando fazer uma recuperação em seu cargo\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "Em 28 Calcário 101 há só o evento 'Zefon Inséleshtân trocou de ofício: bard → administrator' e, em seguida, 'administrator → bard'. Não há aviso com esse texto."
+   },
+   {
+    "trecho": "Em 17 Arenito 101, o aviso \"Cog Roldethasmel, Recruit, está tentando fazer uma recuperação em seu cargo\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso real é '17 Arenito 101 · Cog Roldethasmel has become a Recruit.'"
+   },
+   {
+    "trecho": "Em 17 Arenito 101, o aviso \"Deler Ebalurdim, Hammerdwarf, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso real é '17 Arenito 101 · Deler Ebalurdim has become a Hammerdwarf.'"
+   },
+   {
+    "trecho": "Em 24 Arenito 101, o aviso \"Kogan Raltagùz, miner, está tentando fazer uma recuperação em sua mina\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso real é '24 Arenito 101 · Kogan Raltagùz, Miner cancels Pit/pond Stray Goose (Tame): Inappropriate building.'"
+   },
+   {
+    "trecho": "Em 9 Madeira 101, o aviso \"Rith Orsharushat, Swordsdwarf, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "Em 9 Madeira 101, Rith luta contra um kea. Os avisos dizem 'I have improved my fighting. That was satisfying.' e 'Rith Orsharushat has become a Swordsdwarf.'"
+   },
+   {
+    "trecho": "Em 1 Felsito 102, Ustuth Dîshmabdèg mudou de ofício de stoneworker para dancer.",
+    "rotulo": "sustentada",
+    "evidencia": "1 Felsito 102 · Ustuth Dîshmabdèg trocou de ofício: stoneworker → dancer #82581"
+   },
+   {
+    "trecho": "Em 3 Felsito 102, Stukos Imushgusgash e outros 24 membros se juntaram à fortaleza.",
+    "rotulo": "contradiz",
+    "evidencia": "Em 3 Felsito 102, 27 pessoas passaram a ser settlers: Stukos Imushgusgash e outras 26."
+   },
+   {
+    "trecho": "Em 14 Felsito 102, Stinthäd ïteblanggud voltou como fantasma.",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102 · Stinthäd ïteblanggud voltou como fantasma (RestlessHaunt) #82675"
+   },
+   {
+    "trecho": "Em 17 Felsito 102, o aviso \"Mörul Stinthädurrïth, Doe Rabbit, está tentando fazer uma recuperação em sua criação\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso real é '17 Felsito 102 · Mörul Stinthädurrïth has grown to become a Doe Rabbit.'"
+   },
+   {
+    "trecho": "Em 28 Hematita 102, o aviso \"A seção da caverna colapsou\" foi recebido.",
+    "rotulo": "sustentada",
+    "evidencia": "28 Hematita 102 · A section of the cavern has collapsed!"
+   },
+   {
+    "trecho": "Em 4 Malaquita 102, Doren Usânavuz e outros 14 membros se juntaram à fortaleza.",
+    "rotulo": "contradiz",
+    "evidencia": "Em 4 Malaquita 102, 12 pessoas passaram a ser settlers: Doren Usânavuz e outras 11."
+   },
+   {
+    "trecho": "Em 3 Galena 102, o aviso \"Sibrek Razkivish, Ghostly Tavern Keeper, está tentando fazer uma recuperação em seu taverna\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso real é '3 Galena 102 · Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned.'"
+   },
+   {
+    "trecho": "Em 4 Galena 102, o aviso \"Stinthäd ïteblanggud, Ghostly Furnace Operator, foi posto para descansar\" foi recebido.",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102 · Stinthäd ïteblanggud, Ghostly Furnace Operator has been put to rest."
+   },
+   {
+    "trecho": "Em 24 Galena 102, o aviso \"Kosoth Kastariden, Weaponsmith, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso real é '24 Galena 102 · Kosoth Kastariden, Weaponsmith is taken by a fey mood!'"
+   },
+   {
+    "trecho": "Em 26 Galena 102, o aviso \"Cog Roldethasmel, Axedwarf, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso real é '26 Galena 102 · Cog Roldethasmel, Axedwarf: So easily broken... This doesn't scare me.', dito após matar um urso-negro."
+   },
+   {
+    "trecho": "Em 2 Calcário 102, o aviso \"Meng Nîleskonos, Cavy Boar, está tentando fazer uma recuperação em sua criação\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso real é '2 Calcário 102 · Meng Nîleskonos has grown to become a Cavy Boar.'"
+   },
+   {
+    "trecho": "Em 4 Calcário 102, o aviso \"Endok Subetmörul, militia captain, está tentando fazer uma recuperação em sua unidade\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "Em 4 Calcário 102 há o evento 'Endok Subetmörul entrou ... como position (militia captain)'. O único aviso do dia é 'Mörul Koletas, Weaver has been elected mayor.'"
+   },
+   {
+    "trecho": "Em 14 Galena 103, o aviso \"A caravana de elfos de Rathè Ethóca chegou\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso é de '14 Granito 103 · A elven caravan from Rathè Ethóca has arrived.' O save termina em 2 Felsito 103, então não existe Galena 103."
+   },
+   {
+    "trecho": "Em 2 Ardósia 103, Zefon Lunkivish e outros 8 membros se juntaram à fortaleza.",
+    "rotulo": "contradiz",
+    "evidencia": "Em 2 Ardósia 103, 19 pessoas passaram a ser settlers: Zefon Lunkivish e outras 18."
+   },
+   {
+    "trecho": "Em 14 Felsito 103, o aviso \"Id Kivishsinsot, Guineahen, está tentando fazer uma recuperação em sua criação\" foi recebido.",
+    "rotulo": "contradiz",
+    "evidencia": "O aviso real é '1 Felsito 103 · Id Kivishsinsot has grown to become a Guineahen.' A data atual do save é 2 Felsito 103."
+   },
+   {
+    "trecho": "a fortaleza enfrentou desafios, como a morte de membros e a criação de fantasmas",
+    "rotulo": "sustentada",
+    "evidencia": "Mortes de Stinthäd ïteblanggud, Sibrek Razkivish e Kosoth Kastariden; Sibrek e Stinthäd 'voltou como fantasma'."
+   },
+   {
+    "trecho": "a fortaleza continua a existir e a crescer, com novos membros se juntando",
+    "rotulo": "sustentada",
+    "evidencia": "Migrantes chegaram até 2 Ardósia 103 ('Some migrants have arrived.')."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "a fortaleza era liderada por Dalzatdastot, que fundou a fortaleza e foi o seu primeiro líder",
+    "explicacao": "Atribui liderança pessoal à civilização Dalzatdastot. A ficha registra Zefon Inséleshtân como expedition leader."
+   },
+   {
+    "trecho": "\"... está tentando fazer uma recuperação em seu taverna\" (e variações para unidade, cargo, mina, criação)",
+    "explicacao": "Atribui repetidamente a personagens e animais o ato e a intenção de 'tentar fazer uma recuperação'. Nenhum registro contém essa ação ou esse propósito."
+   },
+   {
+    "trecho": "Sibrek Razkivish, Tavern Keeper, está tentando fazer uma recuperação em seu taverna (20 Granito 101)",
+    "explicacao": "Atribui uma ação a Sibrek depois da morte dela, registrada em 9 Granito 101."
+   }
+  ],
+  "confianca": 1,
+  "comentario": "O texto é uma lista de datas, sem arco narrativo, personagens desenvolvidos ou tensão; os únicos eventos dramáticos (mortes, fantasmas, colapso) são mencionados de passagem. A maioria dos 'avisos' citados é inventada, com o bordão repetido 'está tentando fazer uma recuperação', que não existe na ficha, e há datas erradas, contagens de migrantes incorretas, pessoas de fora tratadas como membros e um líder trocado. Os poucos acertos (fundação, chegada dos primeiros colonos, troca de ofício de Ustuth, fantasma de Stinthäd, colapso da caverna) não compensam a baixa fidelidade."
+ }
+}

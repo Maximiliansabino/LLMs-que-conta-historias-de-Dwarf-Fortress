@@ -1,0 +1,157 @@
+{
+ "juiz": "claude",
+ "modelo": "claude-opus-5-5",
+ "codigo": "T04",
+ "resposta": {
+  "notas": {
+   "coerencia_1": 5,
+   "coerencia_2": 5,
+   "engajamento_1": 3,
+   "engajamento_2": 3,
+   "empatia_1": 3,
+   "empatia_2": 4,
+   "surpresa_1": 3,
+   "surpresa_2": 2,
+   "drama_1": 4,
+   "drama_2": 5,
+   "clareza_1": 6,
+   "clareza_2": 5
+  },
+  "historia_ou_relatorio": 4,
+  "afirmacoes": [
+   {
+    "trecho": "Na sombra das montanhas, uma fortaleza de anões se erguia",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra que os anões vieram 'from the Mountainhomes into the forbidding wilderness beyond'. Não diz que a fortaleza fica à sombra de montanhas."
+   },
+   {
+    "trecho": "Eles trabalhavam juntos na tarefa de preencher um poço",
+    "rotulo": "sustentada",
+    "evidencia": "5 Granito 101: 'Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain.' e 'Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain.' A ficha não registra que trabalhassem juntos, apenas que ambos tinham a mesma tarefa no mesmo dia."
+   },
+   {
+    "trecho": "quando o terreno se tornou perigoso e os dois anões abandonaram a tarefa",
+    "rotulo": "sustentada",
+    "evidencia": "Os dois cancelaram 'Fill pond: Dangerous terrain' em 5 Granito 101."
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud se afogou",
+    "rotulo": "sustentada",
+    "evidencia": "6 Granito 101: 'Stinthäd ïteblanggud, Furnace Operator has been found dead, drowned.'"
+   },
+   {
+    "trecho": "nas águas do poço",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra o local do afogamento."
+   },
+   {
+    "trecho": "Sibrek Razkivish não tardou a seguir na mesma direção",
+    "rotulo": "sustentada",
+    "evidencia": "'9 Granito 101 · Sibrek Razkivish morreu: afogamento', três dias depois de Stinthäd."
+   },
+   {
+    "trecho": "Seu corpo foi encontrado semanas mais tarde",
+    "rotulo": "contradiz",
+    "evidencia": "Em 16 Granito 101 ela estava 'missing for a week'. O aviso 'Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned' só aparece em 3 Galena 102, mais de um ano depois da morte."
+   },
+   {
+    "trecho": "afogado no mesmo poço que havia sido a sua sina",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra o afogamento, mas não o local."
+   },
+   {
+    "trecho": "Sibrek Razkivish voltou como fantasma, um espectro que assombrava a fortaleza",
+    "rotulo": "sustentada",
+    "evidencia": "20 Hematita 101: 'Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!'"
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud também retornou",
+    "rotulo": "sustentada",
+    "evidencia": "14 Felsito 102: 'Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!'"
+   },
+   {
+    "trecho": "os dois fantasmas assombraram a fortaleza, antes de serem finalmente postos para descansar",
+    "rotulo": "sustentada",
+    "evidencia": "4 Galena 102: os dois fantasmas 'has been put to rest' (memorial)."
+   },
+   {
+    "trecho": "Kosoth Kastariden. Ele foi tomado por humor estranho",
+    "rotulo": "sustentada",
+    "evidencia": "24 Galena 102: 'Kosoth Kastariden, Weaponsmith is taken by a fey mood!' A ficha registra o sexo como masculino."
+   },
+   {
+    "trecho": "o levou a abandonar a tarefa e a cair em melancolia",
+    "rotulo": "sustentada",
+    "evidencia": "10 Arenito 102: 'cancels Strange mood: Went insane.' e 'is stricken by melancholy!' O save registra 'entrou em melancolia depois de não completar o humor estranho'."
+   },
+   {
+    "trecho": "Sua morte foi um resultado lógico, uma consequência da sua condição",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha registra a melancolia e depois a morte por sede, mas não liga uma à outra."
+   },
+   {
+    "trecho": "Ele morreu de sede",
+    "rotulo": "sustentada",
+    "evidencia": "4 Pedra-da-lua 102: 'Kosoth Kastariden, Weaponsmith has been found dead, dehydrated.'"
+   },
+   {
+    "trecho": "um fim triste e solitário",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra solidão nem sentimentos ligados à morte."
+   },
+   {
+    "trecho": "Erib Melbililir foi outro anão que experimentou o humor estranho",
+    "rotulo": "sustentada",
+    "evidencia": "1 Obsidiana 102: 'Erib Melbililir, Tavern Keeper cancels Sleep: Taken by mood.'"
+   },
+   {
+    "trecho": "Ele foi tomado por possessão",
+    "rotulo": "contradiz",
+    "evidencia": "A possessão está registrada ('has been possessed!'), mas a ficha dá Erib Melbililir como feminino ('She offers it to The Castle of Sizzling'). O texto a trata como 'Ele'."
+   },
+   {
+    "trecho": "criou um artefato misterioso, o Atulegdoth",
+    "rotulo": "sustentada",
+    "evidencia": "6 Obsidiana 102: 'has created Atulegdoth, a mudstone coffer!' Em 2 Obsidiana: 'has begun a mysterious construction!'"
+   },
+   {
+    "trecho": "ele não foi vítima da sua condição como Kosoth Kastariden",
+    "rotulo": "sustentada",
+    "evidencia": "Erib Melbililir consta como viva e completou o artefato."
+   },
+   {
+    "trecho": "ele encontrou um fim positivo, um artefato que pode ter sido um símbolo de sua libertação",
+    "rotulo": "nao_aparece",
+    "evidencia": "A ficha não registra nenhum significado de libertação. Registra apenas que ela ofereceu o artefato a The Castle of Sizzling."
+   }
+  ],
+  "causas_e_motivos": [
+   {
+    "trecho": "Eles trabalhavam juntos na tarefa de preencher um poço",
+    "explicacao": "A ficha só registra dois cancelamentos separados da mesma tarefa. Não registra trabalho conjunto."
+   },
+   {
+    "trecho": "Stinthäd ïteblanggud se afogou nas águas do poço",
+    "explicacao": "Liga o afogamento ao lago da tarefa 'Fill pond'. A ficha não registra onde ele ocorreu."
+   },
+   {
+    "trecho": "afogado no mesmo poço que havia sido a sua sina",
+    "explicacao": "Atribui ao poço a causa da morte de Sibrek, ligação que a ficha não faz."
+   },
+   {
+    "trecho": "Sua morte foi um resultado lógico, uma consequência da sua condição",
+    "explicacao": "Estabelece causalidade entre a melancolia e a morte por sede, que a ficha não registra."
+   },
+   {
+    "trecho": "um anão que havia sido uma vítima de sua própria mente",
+    "explicacao": "Interpretação psicológica sem registro."
+   },
+   {
+    "trecho": "um artefato que pode ter sido um símbolo de sua libertação",
+    "explicacao": "Atribui significado e sentimento à criação do artefato sem base na ficha."
+   }
+  ],
+  "confianca": 3,
+  "comentario": "A história escolhe bem os episódios mais dramáticos (os afogamentos, os fantasmas, os dois humores estranhos), conta-os em ordem e é fácil de ler. Por outro lado, troca o sexo de Erib Melbililir e encurta para 'semanas' um intervalo de mais de um ano até o corpo de Sibrek ser encontrado. Também acrescenta causas e interpretações não registradas, como o local dos afogamentos, a morte de Kosoth como consequência lógica e a 'libertação' de Erib, e o fecho moralizante é genérico."
+ }
+}
