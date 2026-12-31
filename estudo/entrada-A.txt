@@ -1,0 +1,850 @@
+*** STARTING NEW GAME ***
+Generating world using parameter set CREATE WORLD NOW = 43333335
+ Seed: 8mSDitvlnBuEP4e5ofsZ
+ History Seed: h72ShgTyU5vyFEo8p5Jc
+ Name Seed: 6stbKGy9BmGb9YMYZREk
+ Creature Seed: hWMJBK66hS7aSbtsqQlI
+[C:7:0:1]A Dwarven Outpost:[C:7:0:0]  You have arrived.  After a journey from the Mountainhomes into the forbidding wilderness beyond, your harsh trek has finally ended.  Your party of seven is to make an outpost for the glory of all of Dalzatdastot.  [B]There are almost no supplies left, but with stout labor comes sustenance.  Whether by bolt, plow or hook, provide for your dwarves.  You are expecting a supply caravan just before winter entombs you, but it is Spring now.  Enough time to delve secure lodgings, ere the dingoes get hungry. [B]A new chapter of dwarven history begins here at this place, Närastesh, "Rawcudgel".  [C:2:0:1]Strike the earth![C:7:0:0]
+** Starting New Outpost **
+You have struck limonite!
+You have struck hematite!
+You have struck bituminous coal!
+You have struck malachite!
+You have struck limonite!
+It has started raining.
+Ustuth Dîshmabdèg, Mason cancels Carve downward staircase: Inappropriate dig square.
+You have struck carnelian!
+You have struck microcline!
+You have struck limonite!
+You have struck tigereye!
+The weather has cleared.
+Nil Inoloddom has become a bookkeeper.
+It has started raining.
+The weather has cleared.
+You have struck kaolinite!
+You have struck rose quartz!
+You have struck lignite!
+Melbil Umaravuz has become a Carpenter.
+It has started raining.
+You have struck kaolinite!
+You have struck schorl!
+You have struck cherry opal!
+You have struck petrified wood!
+The weather has cleared.
+It has started raining.
+It is now summer.
+You have struck tetrahedrite!
+You have struck gypsum!
+The weather has cleared.
+Ustuth Dîshmabdèg has become a Stoneworker.
+It has started raining.
+The weather has cleared.
+It has started raining.
+The weather has cleared.
+You have struck red flash opal!
+You have struck blue jade!
+You have struck gypsum!
+It has started raining.
+An animal has grown to become a Stray Cavy Sow.
+Some migrants have arrived.
+You have struck lignite!
+You have struck bituminous coal!
+The weather has cleared.
+Kogan Raltagùz has become a Miner.
+You have struck sard!
+It has started raining.
+You have struck brimstone!
+Kivish Alåthtat, Stray Cat (Tame) has adopted Sibrek Zanegònul, Clothier.
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 1215 vezes)
+You have struck prase!
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 3594 vezes)
+The weather has cleared.
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 41 vezes)
+Nil Inoloddom, bookkeeper cancels Extract from plants: Needs unrotten extract-bearing plant plant.
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 1647 vezes)
+You have struck white chalcedony!
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 593 vezes)
+You have struck petrified wood!
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 956 vezes)
+You have struck citrine!
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 513 vezes)
+Make wooden chair (10) has been completed.
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 1222 vezes)
+Melbil Umaravuz has created a masterpiece larch chair!
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 92 vezes)
+You have struck jet!
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 1044 vezes)
+Autumn has come.
+Nil Inoloddom, bookkeeper cancels Update stockpile records: Need office. (repetida 3135 vezes)
+It has started raining.
+The outpost liaison Mûthkat Koltinöth from Dalzatdastot has arrived.
+Although it is a grim reminder of the winter hardships to come, the supply caravan from The Matched Swords is a welcome sight. Their eyes are alight with the anticipation of inspecting the splendid products of your industrious craftsdwarves. [B]Take careful stock of your own stores. What these merchants offer might very well be the difference between a prosperous future and a slow and meaningless death.
+Make wooden barrel (10) has been completed.
+Merchants have arrived and are unloading their goods.
+Stray Dog (Tame) has given birth to puppies.
+Sibrek Zanegònul, Clothier cancels Construct building: Could not find path.
+The dwarves suspended the construction of Wall.
+Rith Orsharushat, Lye Maker cancels Construct building: Creature occupying site.
+The dwarves suspended the construction of Wall.
+Melbil Umaravuz has created a masterpiece plum wood barrel!
+Make wooden table (30) has been completed.
+Nil Inoloddom has become a bookkeeper.
+The weather has cleared.
+You have struck sardonyx!
+Make wooden barrel (10) has been completed.
+You have struck cassiterite!
+You have struck sard!
+You have struck jet!
+Melbil Umaravuz has created a masterpiece larch chair!
+Make wooden chair (10) has been completed.
+You have struck tetrahedrite!
+Lòr Mersetheshtân has grown to become a Gander.
+Melbil Umaravuz has created a masterpiece larch barrel!
+Some migrants have arrived.
+The merchants from Dalzatdastot will be leaving soon.
+Momuz Tadrith has grown to become a Cat.
+The merchants from Dalzatdastot have embarked on their journey.
+Make wooden barrel (10) has been completed.
+Reg Urrïthdoren, Miner cancels Trade at depot: Not responsible for trade.
+A diplomat could not complete a meeting and has left unhappy.
+Rith Orsharushat, Lye Maker cancels Store item in stockpile: Interrupted by a wolf.
+Make wooden chair (50) has been completed.
+Kogan Raltagùz, Miner cancels Trade at depot: Not responsible for trade.
+It has started raining.
+The speardwarf stabs the wolf in the right rear paw with her ({-iron spear-}) and the severed part sails off in an arc!
+The speardwarf stabs the wolf in the lower body with her ({-iron spear-}), tearing the muscle and tearing the guts!
+The wolf looks sick!
+The wolf vomits.
+The speardwarf stabs the wolf in the left front leg with her ({-iron spear-}), fracturing the bone!
+A sensory nerve has been severed and a tendon has been torn!
+The wolf falls over.
+The speardwarf punches the wolf in the right rear leg with her right hand, bruising the muscle!
+The wolf retches.
+The speardwarf stabs the wolf in the lower body with her ({-iron spear-}), tearing the muscle and spilling his guts!
+The wolf retches.
+The speardwarf stabs the wolf in the right front paw with her ({-iron spear-}) and the severed part sails off in an arc!
+The wolf retches.
+The speardwarf bashes the wolf in the left rear leg with the shaft of her ({-iron spear-}) and the injured part is smashed into the body, an unrecognizable mass!
+An artery has been opened by the attack!
+The wolf gives in to pain.
+The speardwarf stabs the wolf in the head with her ({-iron spear-}), tearing the muscle and fracturing the skull!
+A tendon in the skull has been torn!
+The ({-iron spear-}) has lodged firmly in the wound!
+The force pulls the neck, tearing apart the muscle and tearing apart the upper spine's nervous tissue!
+An artery has been opened by the attack!
+A tendon in the upper spine has been torn!
+The speardwarf pulls on the embedded ({-iron spear-}).
+The speardwarf gains possession of the ({-iron spear-}).
+The speardwarf stabs the wolf in the head with her ({-iron spear-}) and the injured part is cloven asunder!
+An artery has been opened by the attack!
+A tendon in the skull has been torn!
+Kogan Raltagùz has created a masterpiece larch barrel!
+Make wooden barrel (10) has been completed.
+The weather has cleared.
+It has started raining.
+Nil Inoloddom has become a bookkeeper.
+Reg Urrïthdoren, Miner cancels Make traction bench: Needs mechanisms.
+Make wooden barrel (10) has been completed.
+Brew drink from plant (50) has been completed.
+There is nothing to catch in the western swamps.
+The weather has cleared.
+Winter is upon you.
+Sibrek Razkivish, Tavern Keeper cancels Pen/pasture Stray Yak Bull (Tame): Interrupted by a wolf.
+The wolf misses the tavern keeper!
+Kib Sibrekôsust, Leatherworker cancels Pen/pasture Stray Horse (Tame): Interrupted by a wolf.
+Sibrek Razkivish, Tavern Keeper: I must withdraw!
+The wolf bites the tavern keeper in the left lower leg, tearing the fat through the x(great horned owl leather trousers)x!
+The wolf charges at the stray yak bull!
+The wolf collides with the stray yak bull!
+The wolf is knocked over and tumbles backward!
+The wolf stands up.
+Sibrek Razkivish, Tavern Keeper: Those injuries...  Begone fear!
+The wolf attacks the stray yak bull but He jumps away!
+The tavern keeper slaps the wolf in the tail with the flat of her (copper battle axe), bruising the muscle!
+The wolf bites the tavern keeper in the right hand, tearing the fat through the x(elk leather right glove)x!
+Sibrek Razkivish, Tavern Keeper: I have a part in this.  This might require an answer.
+The tavern keeper hacks the wolf in the upper body with her (copper battle axe), tearing apart the fat!
+The wolf bites the tavern keeper in the left foot, tearing the fat through the x(kakapo leather shoe)x!
+The tavern keeper attacks the wolf but He jumps away!
+The wolf bites the tavern keeper in the upper body, bruising the fat through the (alpaca wool shirt)!
+The wolf latches on firmly!
+The tavern keeper breaks the grip of The wolf's teeth on the tavern keeper's upper body.
+The tavern keeper scratches the wolf in the right front leg, tearing the fat and bruising the muscle!
+The wolf attacks the tavern keeper but She jumps away!
+The wolf misses the tavern keeper!
+The tavern keeper scratches the wolf in the second left front toe, shattering the nail!
+The force pulls the left front paw, tearing apart the skin!
+The wolf attacks the tavern keeper but She jumps away!
+The tavern keeper hacks the wolf in the left rear leg with her (copper battle axe), tearing apart the fat!
+The tavern keeper attacks the wolf but He jumps away!
+The wolf attacks the tavern keeper but She jumps away!
+The tavern keeper attacks the wolf but He jumps away!
+The wolf attacks the stray yak bull but He jumps away!
+The tavern keeper hacks the wolf in the left front leg with her (copper battle axe), tearing apart the fat!
+The wolf bites the tavern keeper in the left upper arm, tearing the fat and bruising the muscle through the x(alpaca wool shirt)x!
+The force twists the left shoulder!
+The tavern keeper attacks the wolf but He jumps away!
+The wolf misses the tavern keeper!
+The tavern keeper scratches the wolf in the right rear paw, tearing the muscle!
+The force bends the right rear leg!
+The wolf bites the tavern keeper in the right upper leg, tearing the fat through the X(great horned owl leather trousers)X!
+The tavern keeper bites the wolf in the second right rear toe, shattering the nail!
+The force bends the right rear paw, tearing apart the skin!
+The wolf bites the tavern keeper in the neck, bruising the fat through the X(alpaca wool shirt)X!
+The wolf bites the tavern keeper in the left upper arm, tearing the fat through the XX(alpaca wool shirt)XX!
+The tavern keeper hacks the wolf in the right front leg with her (copper battle axe), tearing apart the fat!
+The wolf gives in to pain.
+The wolf falls over.
+The tavern keeper hacks the wolf in the head with her (copper battle axe) and the severed part sails off in an arc!
+The tavern keeper stands up.
+Mûthkat Ushulducim has become a Herbalist.
+It has started raining.
+Dastot Dorenzursùl has grown to become a Doe Rabbit.
+There is nothing to catch in the northern swamps.
+Aban Nerstinthäd has grown to become a Blue Peacock.
+You have struck satinspar!
+You have struck selenite!
+The weather has cleared.
+You have struck rose quartz!
+The wolverine has become enraged!
+The wolverine attacks the herbalist but He jumps away!
+Mûthkat Ushulducim, Herbalist cancels Gather plants: Interrupted by a wolverine.
+The wolverine attacks the herbalist but He jumps away!
+The wolverine misses the herbalist!
+Mûthkat Ushulducim, Herbalist: I must withdraw!
+The wolverine attacks the herbalist but He jumps away!
+The wolverine misses the herbalist!
+Mûthkat Ushulducim, Herbalist: I must withdraw!
+The wolverine misses the herbalist!
+Mûthkat Ushulducim, Herbalist: I was attacked.  I'm panicking!  I'm panicking!
+The wolverine bites the herbalist in the right upper leg, tearing the fat through the x(pig tail trousers)x!
+The wolverine attacks the herbalist but He jumps away!
+The wolverine bites the herbalist in the right hand, tearing the fat and bruising the muscle through the x(alpaca wool right glove)x!
+The wolverine latches on firmly!
+Mûthkat Ushulducim, Herbalist: I must withdraw!
+The herbalist breaks the grip of the wolverine's teeth on The herbalist's right hand.
+The wolverine misses the herbalist!
+The wolverine attacks the herbalist but He jumps away! (repetida 2 vezes)
+The wolverine bites the herbalist in the left hand, tearing the fat through the x(alpaca wool left glove)x!
+Mûthkat Ushulducim, Herbalist: I must withdraw!
+The wolverine attacks the herbalist but He jumps away!
+The wolverine misses the herbalist!
+Mûthkat Ushulducim, Herbalist: I must withdraw!
+The wolverine misses the herbalist! (repetida 3 vezes)
+Mûthkat Ushulducim, Herbalist: I must withdraw!
+The wolverine attacks the herbalist but He jumps away!
+The wolverine misses the herbalist! (repetida 2 vezes)
+The wolverine attacks the herbalist but He jumps away!
+Wolverine is no longer enraged.
+Mûthkat Ushulducim, Herbalist: I must withdraw! (repetida 5 vezes)
+An animal has grown to become a Stray Water Buffalo Cow.
+An animal has grown to become a Stray Water Buffalo Bull.
+Reg Kadolrul has grown to become a Blue Peahen.
+It has started raining.
+Make bed (10) has been completed.
+Melbil Umaravuz has created a masterpiece hazel wood bed!
+Make bed (10) has been completed.
+The weather has cleared.
+Prepare easy meal (20) has been completed.
+Make bed (10) has been completed.
+It has started raining.
+ïteb Stinasën has become a Stonecutter.
+The weather has cleared.
+Tekkud Araklibash has grown to become a Cavy Boar.
+Spring has arrived!
+It has started raining.
+Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain.
+Stinthäd ïteblanggud, Furnace Operator cancels Fill pond: Dangerous terrain.
+Sibrek Razkivish, Tavern Keeper cancels Fill pond: Dangerous terrain.
+Ducim Inodtangak, Miner cancels Fill pond: Need empty bucket.
+Stinthäd ïteblanggud, Furnace Operator has been found dead, drowned.
+Kogan Raltagùz, Miner cancels Fill pond: Need empty bucket.
+Kib Sibrekôsust, chief medical dwarf cancels Fill pond: Need empty bucket.
+Reg Urrïthdoren, Miner cancels Fill pond: Need empty bucket.
+Sibrek Zanegònul, Doctor cancels Fill pond: Need empty bucket.
+Kib Sibrekôsust, chief medical dwarf cancels Fill pond: Need empty bucket.
+An animal has grown to become a Stray Nanny Goat.
+Melbil Umaravuz, Surgeon cancels Fill pond: Need empty bucket.
+Rith Orsharushat, Lye Maker cancels Fill pond: Need empty bucket.
+Ducim Inodtangak, Miner cancels Fill pond: Need empty bucket.
+The weather has cleared.
+Nil Inoloddom, bookkeeper cancels Fill pond: Need empty bucket.
+Reg Urrïthdoren, Miner cancels Fill pond: Need empty bucket.
+Sibrek Razkivish, Tavern Keeper has been missing for a week.
+Reg Urrïthdoren, Miner cancels Fill pond: Need empty bucket. (repetida 3 vezes)
+It has started raining.
+Kogan Raltagùz, Miner cancels Fill pond: Need empty bucket. (repetida 2 vezes)
+Nil Inoloddom, bookkeeper cancels Fill pond: Need empty bucket.
+Zefon Inséleshtân, expedition leader cancels Fill pond: Need empty bucket.
+Melbil Umaravuz, Surgeon cancels Fill pond: Need empty bucket.
+The weather has cleared.
+Melbil Umaravuz, Surgeon cancels Fill pond: Need empty bucket.
+Make rock coffin (5) has been completed.
+Zefon Inséleshtân, expedition leader cancels Fill pond: Need empty bucket.
+Reg Urrïthdoren, Miner cancels Fill pond: Need empty bucket.
+Nil Inoloddom, bookkeeper cancels Fill pond: Need empty bucket.
+Make wooden bucket (10) has been completed.
+You have struck lavender jade!
+Rith Orsharushat, Lye Maker cancels Construct building: Cannot reach site.
+The dwarves suspended the construction of Wall.
+Erib Melbililir, Mason cancels Construct building: Cannot reach site.
+The dwarves suspended the construction of Wall.
+Stray Dog (Tame) has given birth to puppies.
+The fortress attracted no migrants this season.
+Make rock coffin (5) has been completed.
+It has started raining.
+Dastot Regtagùz, Stray Cat (Tame) has adopted Mörul Rithzâmkol, Scholar.
+The weather has cleared.
+It has started raining.
+The weather has cleared.
+Nil Inoloddom, bookkeeper cancels Prepare a raw fish: Needs unrotten raw fish.
+It has started raining.
+You have struck green jade!
+Nil Inoloddom, bookkeeper cancels Make traction bench: Needs chain.
+The weather has cleared.
+It is now summer.
+You have struck native gold!
+Melbil Umaravuz has created a masterpiece larch weapon rack!
+Make bed (10) has been completed.
+Make wooden weapon rack (10) has been completed.
+Melbil Umaravuz has created a masterpiece larch barrel!
+Make wooden barrel (10) has been completed.
+Make rock bookcase (10) has been completed.
+Make rock table (10) has been completed.
+Make rock pedestal (10) has been completed.
+Make rock cabinet (10) has been completed.
+Make rock mechanisms (10) has been completed.
+Sibrek Razkivish, Ghostly Tavern Keeper has risen and is haunting the fortress!
+Make wooden barrel (10) has been completed.
+It has started raining.
+Make rock throne (10) has been completed.
+You have struck aventurine!
+You have struck lavender jade!
+You have struck tiger iron!
+Melbil Umaravuz, Surgeon cancels Prepare a raw fish: Needs unrotten raw fish.
+Make wooden barrel (10) has been completed.
+Make rock armor stand (10) has been completed.
+You have struck brown jasper!
+Make rock table (10) has been completed.
+Melbil Umaravuz has created a masterpiece larch barrel!
+Deler Ebalurdim has created a masterpiece plum wood barrel!
+Make wooden barrel (10) has been completed.
+You have struck selenite!
+You have struck bloodstone!
+The fortress attracted no migrants this season.
+You have struck pyrite!
+The weather has cleared.
+Brew drink from plant (50) has been completed.
+Make wooden barrel (10) has been completed.
+It has started raining.
+An animal has grown to become a Stray Alpaca.
+The weather has cleared.
+Make rock coffin (5) has been completed.
+Mûthkat Ushulducim has become a militia commander.
+Autumn has come.
+Stray Cavy Sow (Tame) has given birth to cavy pups.
+Make rock mechanisms (10) has been completed.
+The outpost liaison Mûthkat Koltinöth from Dalzatdastot has arrived.
+A caravan from Dalzatdastot has arrived.  Overall trade sentiments are lukewarm.
+An animal has grown to become a Stray Dog. (repetida 2 vezes)
+Sibrek Zanegònul, Doctor cancels Construct building: Item blocking site.
+The dwarves suspended the construction of Smelter.
+Rith Orsharushat has become a Recruit.
+Merchants have arrived and are unloading their goods.
+Zefon Inséleshtân, expedition leader cancels Make bed: Frightened. (repetida 2 vezes)
+It has started raining.
+ïteb Stinasën, Stonecutter cancels Process plants (barrel): Needs unrotten processable (to barrel) plant.
+live hamster has gnawed its way out of confinement!
+The merchants from Dalzatdastot will be leaving soon.
+Mûthkat Ushulducim has become a militia commander.
+Stray Dog (Tame) has given birth to puppies.
+The fortress attracted no migrants this season.
+live hamster has gnawed its way out of confinement! (repetida 3 vezes)
+Make bed (10) has been completed.
+Melbil Umaravuz has created a masterpiece hazel wood bucket!
+Make wooden bucket (10) has been completed.
+The merchants from Dalzatdastot have embarked on their journey.
+The weather has cleared.
+Cog Roldethasmel has become a Recruit.
+Deler Ebalurdim has become a Hammerdwarf.
+Mörul Rithzâmkol has become a Macedwarf.
+Erib Melbililir has become a Axedwarf.
+Make sital strings (2) has been completed.
+Zefon Inséleshtân, expedition leader cancels Butcher an animal: Needs butcherable unrotten nearby item.
+Ustuth Dîshmabdèg, Stoneworker cancels Trade at depot: Not responsible for trade.
+Ustuth Dîshmabdèg, Stoneworker cancels Pit/pond Stray Goose (Tame): Inappropriate building.
+Make rock coffin (5) has been completed.
+Ducim Inodtangak, Miner cancels Pit/pond Stray Goose (Tame): Inappropriate building. (repetida 2 vezes)
+Kogan Raltagùz, Miner cancels Pit/pond Stray Goose (Tame): Inappropriate building. (repetida 3 vezes)
+Kib Sibrekôsust, chief medical dwarf cancels Smelt native platinum ore: Needs platinum nuggets.
+Sibrek Zanegònul, Doctor cancels Pit/pond Stray Goose (Tame): Inappropriate building. (repetida 2 vezes)
+Nil Inoloddom, bookkeeper cancels Pit/pond Stray Goose (Tame): Inappropriate building.
+Ducim Inodtangak, Miner cancels Pit/pond Stray Goose (Tame): Inappropriate building. (repetida 2 vezes)
+Kib Sibrekôsust, chief medical dwarf cancels Pit/pond Stray Goose (Tame): Inappropriate building. (repetida 3 vezes)
+Ducim Inodtangak, Miner cancels Pit/pond Stray Goose (Tame): Inappropriate building. (repetida 2 vezes)
+Zefon Inséleshtân, expedition leader cancels Pit/pond Stray Goose (Tame): Inappropriate building. (repetida 5 vezes)
+Melbil Umaravuz, Surgeon cancels Smelt native gold ore: Needs refined coal.
+It has started raining.
+Melbil Umaravuz, Surgeon cancels Smelt magnetite ore: Needs refined coal.
+Make rock mechanisms (10) has been completed.
+The militia commander attacks the kea but He jumps away!
+Rith Orsharushat has become a Swordsdwarf.
+The swordsdwarf stabs the kea in the left foot with his (copper short sword), tearing apart the skin!
+The (copper short sword) has lodged firmly in the wound!
+The recruit hacks the kea in the left foot with his (copper battle axe), tearing apart the skin!
+The kea bites the militia commander in the left foot, bruising the muscle through the (pig tail shoe)!
+The swordsdwarf pulls on the embedded (copper short sword).
+The swordsdwarf gains possession of the (copper short sword).
+The swordsdwarf misses the kea!
+The recruit attacks the kea but He jumps away!
+Cog Roldethasmel, Recruit: I have a part in this.  This might require an answer.
+The militia commander slashes the kea in the right wing with his (copper short sword), tearing apart the skin!
+The swordsdwarf misses the kea!
+Rith Orsharushat, Swordsdwarf: I have improved my fighting.  That was satisfying.
+The militia commander stabs the kea in the lower body with his (copper short sword), tearing apart the muscle and tearing apart the right kidney!
+The kea is propelled away by the force of the blow!
+The swordsdwarf slashes the kea in the right foot with his (copper short sword), tearing apart the skin!
+The axedwarf misses the kea!
+Rith Orsharushat, Swordsdwarf: I have improved my sword.  That was satisfying.
+The kea's left wing skids along the ground, bruising the muscle!
+The axedwarf loses hold of the Rock Salt Block Wall.
+The kea slams into an obstacle!
+Rith Orsharushat, Swordsdwarf: I have a part in this.  This might require an answer.
+The militia commander stands up.
+Rith Orsharushat, Swordsdwarf: I cannot just stand by.  This might require an answer.
+The axedwarf grabs the kea by the head with her left upper arm!
+The axedwarf releases the grip of The axedwarf's left upper arm on the kea's head.
+The kea misses the axedwarf!
+The axedwarf grabs the kea by the head with her left hand!
+The axedwarf scratches the kea in the right lower leg and the severed part sails off in an arc!
+Mûthkat Ushulducim, militia commander: I have a part in this.  This might require an answer.
+Rith Orsharushat, Swordsdwarf: I cannot just stand by.  This might require an answer.
+Mûthkat Ushulducim, militia commander: I have a part in this.  This might require an answer. (repetida 2 vezes)
+Cog Roldethasmel, Recruit: I cannot just stand by.  This might require an answer.
+Sibrek Zanegònul, Doctor cancels Store item in stockpile: Interrupted by a kea.
+Kib Sibrekôsust, chief medical dwarf cancels Forge iron pick: Needs refined coal.
+The hammerdwarf attacks the kea but He jumps away!
+The kea attacks the hammerdwarf but He jumps away!
+The kea bites the swordsdwarf in the lower body, bruising the muscle through the (cave blob leather shirt)!
+The kea latches on firmly!
+The swordsdwarf stabs the kea in the right foot with his (copper short sword), tearing apart the skin!
+The (copper short sword) has lodged firmly in the wound!
+The swordsdwarf breaks the grip of The kea's beak on the swordsdwarf's lower body.
+The swordsdwarf pulls on the embedded (copper short sword).
+The swordsdwarf gains possession of the (copper short sword).
+The swordsdwarf slashes the kea in the right wing with his (copper short sword), tearing apart the skin!
+The kea snatches at the swordsdwarf in the right lower arm with his first toe, right foot, bruising the muscle through the (cave blob leather shirt)!
+The force bends the right elbow!
+The swordsdwarf attacks the kea but He jumps away!
+The kea misses the swordsdwarf!
+The swordsdwarf stabs the kea in the left wing with his (copper short sword), tearing apart the skin!
+The swordsdwarf attacks the kea but He jumps away!
+The kea bites the swordsdwarf in the head, denting the skin and bruising the muscle!
+The kea latches on firmly!
+The swordsdwarf slashes the kea in the right foot with his (copper short sword), tearing apart the skin!
+The (copper short sword) has lodged firmly in the wound!
+The swordsdwarf pulls on the embedded (copper short sword).
+The swordsdwarf gains possession of the (copper short sword).
+The swordsdwarf breaks the grip of The kea's beak on the swordsdwarf's head.
+The swordsdwarf stabs the kea in the left upper leg with his (copper short sword), tearing apart the skin!
+The swordsdwarf attacks the kea but He jumps away!
+A kea has stolen a (pig tail cloth)!
+The weather has cleared.
+A kea has stolen a (pig tail thread)!
+A kea has stolen a (cherry wood stepladder)!
+The kea grabs the stray nanny goat by the upper body with her left wing!
+The stray nanny goat breaks the grip of the kea's left wing on The stray nanny goat's upper body.
+The kea attacks the stray nanny goat but She jumps away!
+The kea snatches at the stray nanny goat in the right rear hoof with her first toe, right foot, but the attack glances away!
+The kea attacks the stray nanny goat but She jumps away!
+The kea snatches at the stray nanny goat in the head with her first toe, right foot, denting the skin and bruising the muscle!
+The stray nanny goat has been stunned!
+The force twists the neck!
+The kea bites the stray nanny goat in the teeth, but the attack glances away!
+The kea latches on firmly!
+The stray nanny goat breaks the grip of the kea's beak on The stray nanny goat's teeth.
+The kea bites the stray nanny goat in the lower body, denting the skin and bruising the fat!
+The stray nanny goat is no longer stunned.
+Kib Sibrekôsust, chief medical dwarf cancels Make kekath strings: Needs 1 collected plant thread.
+Cog Roldethasmel has become a Axedwarf.
+It has started raining.
+Melbil Umaravuz, Surgeon cancels Make sital strings: Needs 1 collected plant thread.
+Winter is upon you.
+A kea has stolen a live flying squirrel!
+The weather has cleared.
+Melbil Umaravuz has created a masterpiece hazel wood chest!
+Melbil Umaravuz has created a masterpiece larch chest!
+Make wooden chest (10) has been completed.
+Make three wooden cups (30) has been completed.
+Reg Urrïthdoren, Miner cancels Smelt hematite ore: Needs refined coal.
+You have struck prase!
+You have struck onyx!
+You have struck bituminous coal!
+You have struck harlequin opal!
+You have struck chrysoprase!
+You have struck lignite!
+You have struck orthoclase!
+You have struck alabaster!
+Kib Sibrekôsust, chief medical dwarf cancels Construct building: Item blocking site.
+The dwarves suspended the construction of rock salt Table.
+It has started raining.
+You have struck milk quartz!
+The weather has cleared.
+It has started raining.
+You have struck hematite!
+The weather has cleared.
+You have struck turquoise!
+Zefon Inséleshtân, expedition leader cancels Fill pond: Inappropriate building.
+It has started raining.
+Kogan Raltagùz, Miner cancels Construct building: Cannot reach site.
+The dwarves suspended the construction of Wall.
+Spring has arrived!
+Reg Urrïthdoren, Miner cancels Construct building: Could not find path.
+The dwarves suspended the construction of Wall.
+Ducim Inodtangak, Miner cancels Construct building: Item blocking site.
+The dwarves suspended the construction of Wall.
+Reg Urrïthdoren, Miner cancels Construct building: Cannot reach site.
+The dwarves suspended the construction of Wall.
+The weather has cleared.
+It has started raining.
+Erib Melbililir has become a Wrestler.
+Stray Dog (Tame) has given birth to a puppy.
+The weather has cleared.
+Sibrek Zanegònul, Doctor cancels Eat: Item inaccessible. (repetida 4 vezes)
+Stray Dog (Tame) has given birth to a puppy.
+An animal has grown to become a Stray Dog. (repetida 3 vezes)
+Mörul Rithzâmkol has become a Wrestler.
+It has started raining.
+Make rock door (10) has been completed.
+The weather has cleared.
+Some migrants have arrived.
+It has started raining.
+Stinthäd ïteblanggud, Ghostly Furnace Operator has risen and is haunting the fortress!
+The weather has cleared.
+Mörul Stinthädurrïth has grown to become a Doe Rabbit.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 7 vezes)
+It is now summer.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 3 vezes)
+It has started raining.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 9 vezes)
+You have struck bauxite!
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened.
+The weather has cleared.
+You have struck saltpeter!
+You have struck limonite!
+Ustuth Dîshmabdèg, Dancer cancels Smooth floor: Frightened. (repetida 3 vezes)
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 2 vezes)
+It has started raining.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 2 vezes)
+The weather has cleared.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 4 vezes)
+A section of the cavern has collapsed!
+Kogan Raltagùz, Miner cancels Dig channel: Unconscious.
+The miner's left upper arm takes the full force of the impact, bruising the muscle through the (giant cave spider silk shirt)!
+The miner's lower body takes the full force of the impact, but it is deflected by the miner's (giant cave spider silk shirt)!
+The miner is caught in a cloud of clay! (repetida 4 vezes)
+The miner's lower body takes the full force of the impact, bruising the muscle and bruising the guts through the (echidna leather shirt)!
+The miner looks sick!
+The miner's left hand takes the full force of the impact and the part splits in gore!
+An artery has been opened by the attack!
+The miner's right lower leg takes the full force of the impact, bruising the muscle through the (sheep wool trousers)!
+The miner is caught in a cloud of clay! (repetida 3 vezes)
+The miner is caught in a cloud of rock salt!
+The miner is caught in a cloud of clay! (repetida 3 vezes)
+The miner slams into an obstacle!
+The miner is caught in a cloud of clay!
+The miner slams into an obstacle!
+The miner vomits.
+The vomit disappears into the water.
+The miner retches.
+The miner vomits.
+The vomit disappears into the water.
+The miner retches. (repetida 5 vezes)
+The miner vomits.
+The vomit disappears into the water.
+The miner retches.
+The miner vomits.
+The vomit disappears into the water.
+The miner retches.
+The miner regains consciousness.
+The miner stands up.
+The miner vomits.
+The vomit disappears into the water.
+The miner regains consciousness.
+The miner stands up.
+The miner retches.
+The miner is no longer stunned.
+The miner retches.
+The miner vomits.
+The vomit disappears into the water.
+The miner is no longer stunned.
+The miner retches.
+The miner vomits.
+The vomit disappears into the water.
+The miner stands up.
+The miner vomits.
+The vomit disappears into the water.
+The miner retches.
+The miner vomits.
+The vomit disappears into the water.
+The miner retches.
+The miner stands up.
+Lorbam Mosusvúsh, Potter cancels Drink: Horrified.
+Sibrek Zanegònul, Doctor cancels Make rock blocks: Job item lost or destroyed.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened.
+Some migrants have arrived.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened.
+It has started raining.
+You have struck lignite!
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 2 vezes)
+The weather has cleared.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 3 vezes)
+You have struck brown jasper!
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 4 vezes)
+Atîs Litastíkthag, Dwarven Child cancels Drink: Horrified.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 2 vezes)
+Reg Urrïthdoren, Miner cancels Cut gems: Needs gem rough gems.
+Id Isonlolok, Fisherdwarf cancels Fish: Frightened. (repetida 2 vezes)
+Sibrek Razkivish, Ghostly Tavern Keeper has been found dead, drowned.
+Stinthäd ïteblanggud, Ghostly Furnace Operator has been put to rest.
+Sibrek Razkivish, Ghostly Tavern Keeper has been put to rest.
+An animal has grown to become a Stray Blue Peacock.
+It has started raining.
+The weather has cleared.
+Kosoth Kastariden, Weaponsmith is taken by a fey mood!
+Kosoth Kastariden has claimed a Metalsmith's Forge.
+The axedwarf slaps the black bear in the head with the flat of his (copper battle axe), bruising the muscle and fracturing the skull!
+The force pulls the neck, tearing apart the fat and bruising the muscle and tearing apart the upper spine's nervous tissue!
+A tendon in the upper spine has been torn!
+The black bear bites the axedwarf in the lower body, tearing the fat through the x(dog leather shirt)x!
+The black bear falls over.
+The axedwarf punches the black bear in the left rear paw with his right hand, bruising the muscle!
+The force pulls the left rear leg!
+The black bear misses the axedwarf!
+Cog Roldethasmel, Axedwarf: So easily broken...  This doesn't scare me.
+The axedwarf hacks the black bear in the head with his (copper battle axe) and the severed part sails off in an arc!
+It has started raining.
+Make rock door (10) has been completed.
+Autumn has come.
+Make rock hatch cover (10) has been completed.
+Meng Nîleskonos has grown to become a Cavy Boar.
+Zefon Dorensokan has grown to become a Cavy Sow.
+Cog Uzolmogshum has grown to become a Cavy Boar.
+Mörul Koletas, Weaver has been elected mayor.
+Make wooden figurine (10) has been completed.
+Melbil Umaravuz, Surgeon cancels Plant seeds: Needs plump helmet spawn. (repetida 2 vezes)
+The weather has cleared.
+Melbil Umaravuz has created a masterpiece hazel wood bed! (repetida 2 vezes)
+Make bed (10) has been completed.
+The outpost liaison Mûthkat Koltinöth from Dalzatdastot has arrived.
+A caravan from Dalzatdastot has arrived.  Overall trade sentiments are lukewarm.
+Merchants have arrived and are unloading their goods.
+Stray Dog (Tame) has given birth to puppies.
+It has started raining.
+Make rock door (10) has been completed.
+Mörul Koletas, mayor has imposed a ban on certain exports.
+Mörul Koletas, mayor cancels Eat: Item inaccessible. (repetida 2 vezes)
+Melbil Umaravuz has created a masterpiece persimmon wood bed!
+The weather has cleared.
+Make bed (10) has been completed.
+You have struck citrine!
+You have struck lignite!
+The merchants from Dalzatdastot will be leaving soon.
+Kosoth Kastariden, Weaponsmith cancels Strange mood: Went insane.
+Kosoth Kastariden, Weaponsmith is stricken by melancholy!
+An animal has grown to become a Stray Dog. (repetida 2 vezes)
+You have struck saltpeter!
+Stray Dog (Tame) has given birth to puppies.
+The merchants from Dalzatdastot have embarked on their journey.
+It has started raining.
+Some migrants have arrived.
+Stray Dog (Tame) has given birth to puppies.
+The weather has cleared.
+The fisherdwarf has been stung by a honey bee!
+Dîshmab Dumatrab, Dwarven Child cancels Eat: Item inaccessible. (repetida 4 vezes)
+Make rock throne (10) has been completed.
+The Stray Lamb (Tame) has been found, starved to death.
+Zefon Inséleshtân, manager cancels Butcher an animal: Needs butcherable unrotten nearby item. (repetida 3 vezes)
+The Stray Reindeer Calf (Tame) has been found, starved to death.
+Zefon Inséleshtân, manager cancels Butcher an animal: Needs butcherable unrotten nearby item.
+Cog Roldethasmel has become a Fisherdwarf.
+Rith Orsharushat has become a Lye Maker.
+Deler Ebalurdim has become a captain of the guard.
+Mörul Rithzâmkol has become a Scholar.
+Erib Melbililir has become a Tavern Keeper.
+Mûthkat Ushulducim has become a militia commander.
+Kogan Raltagùz has created a masterpiece larch bed!
+The Guild of Dales, a farmers guild, has been established.
+Make bed (10) has been completed.
+You have struck white jade!
+You have struck bloodstone!
+You have struck kaolinite!
+There is nothing to catch in the central swamps.
+Make rock throne (10) has been completed.
+Sibrek Zanegònul, Doctor cancels Make pig iron bars: Needs flux boulders.
+Id Isonlolok, Fisherdwarf cancels Eat: Dangerous terrain.
+An animal has grown to become a Stray Horse.
+You have struck smoky quartz!
+You have struck prase!
+Kib Sibrekôsust, chief medical dwarf cancels Prepare a raw fish: Dangerous terrain.
+Cog Roldethasmel, Fisherdwarf cancels Store item in barrel: Dangerous terrain.
+Winter is upon you.
+You have struck kaolinite!
+It has started raining.
+Cog Roldethasmel, Fisherdwarf cancels Drink: Dangerous terrain.
+Make rock door (10) has been completed.
+You have struck milk quartz!
+Kosoth Kastariden, Weaponsmith has been found dead, dehydrated.
+There is nothing to catch in the central swamps.
+Rith Orsharushat, Lye Maker cancels Make steel bars: Needs flux boulders.
+Mörul Rithzâmkol, Scholar cancels Make pig iron bars: Needs flux boulders.
+Make rock throne (10) has been completed.
+You have struck bauxite!
+Prepare lavish meal (50) has been completed.
+You have struck onyx!
+You have struck lignite!
+The weather has cleared.
+You have struck picture jasper!
+You have struck bituminous coal!
+You have struck saltpeter!
+Lorbam Mosusvúsh, Potter cancels Pickup equipment: Equipment mismatch.
+It has started raining.
+Mistêm Ushatniral has improved a -hazel wood cup- masterfully!
+Brew drink from plant (50) has been completed.
+You have struck gypsum!
+The weather has cleared.
+The cavy sow attacks the buck rabbit but He jumps away!
+The cavy sow stands up.
+Endok Subetmörul, militia captain cancels Pickup equipment: Equipment mismatch.
+The cavy sow scratches the buck rabbit in the left rear paw, denting the skin!
+The doe rabbit attacks the cavy boar but He jumps away!
+The doe rabbit stands up.
+The cavy boar stands up.
+It has started raining.
+The doe rabbit attacks the cavy boar but He jumps away!
+The doe rabbit stands up.
+The cavy sow attacks the buck rabbit but He jumps away!
+The cavy sow stands up.
+The cavy boar stands up.
+You have struck tetrahedrite!
+You have struck garnierite!
+You have struck tetrahedrite!
+You have struck olivine!
+You have struck cobaltite! (repetida 3 vezes)
+You have struck sphalerite!
+You have struck cobaltite!
+The cavy sow attacks the buck rabbit but He jumps away!
+The cavy sow stands up.
+You have discovered an expansive cavern deep underground.
+Digging designation cancelled: damp stone located. (repetida 2 vezes)
+You have struck honey yellow beryl!
+You have struck rose quartz!
+You have struck cobaltite!
+The doe rabbit scratches the cavy boar in the right front leg, denting the skin and bruising the fat!
+The doe rabbit stands up.
+You have struck native silver!
+You have struck cobaltite!
+You have struck tetrahedrite!
+The cavy sow attacks the buck rabbit but He jumps away!
+The cavy sow stands up.
+You have struck rose quartz!
+You have struck bituminous coal!
+You have struck cobaltite!
+The weather has cleared.
+You have struck rock crystal!
+You have struck galena!
+You have struck native gold!
+You have struck magnetite!
+You have struck native gold!
+You have struck tetrahedrite! (repetida 2 vezes)
+You have struck native gold!
+You have struck cobaltite!
+You have struck amethyst!
+Deler Ebalurdim has become a captain of the guard.
+You have struck cobaltite!
+You have struck hematite!
+It has started raining.
+You have struck galena!
+You have struck lignite!
+Erib Melbililir, Tavern Keeper cancels Sleep: Taken by mood.
+Erib Melbililir, Tavern Keeper has been possessed!
+Erib Melbililir has claimed a Stoneworker's Workshop.
+Erib Melbililir has begun a mysterious construction!
+Stukos Imushgusgash, Papermaker has given birth to a girl.
+Stukos Imushgusgash, Papermaker cancels Store item in stockpile: Seeking Infant.
+You have struck pink tourmaline!
+Erib Melbililir, Tavern Keeper has created Atulegdoth, a mudstone coffer!  She offers it to The Castle of Sizzling.
+You have struck hematite!
+You have struck morion!
+You have struck hematite!
+The weather has cleared.
+You have struck cinnabar!
+You have struck magnetite!
+ïteb Stinasën has become a Miner.
+Lorbam Törasshorast, Cavy Sow (Tame) has given birth to cavy pups.
+The cavy boar scratches the doe rabbit in the lower body, denting the skin and bruising the muscle and bruising the guts!
+Spring has arrived!
+You have struck tetrahedrite!
+The buck rabbit misses the cavy sow!
+Mörul Koletas, mayor has ended a mandate.
+It has started raining.
+You have struck turquoise!
+Mörul Koletas, mayor has imposed a ban on certain exports.
+The buck rabbit attacks the cavy sow but She jumps away!
+The buck rabbit stands up.
+You have struck red tourmaline!
+Mistêm Ushatniral has improved a cedar cup masterfully!
+You have struck cassiterite!
+The buck rabbit misses the cavy sow!
+The weather has cleared.
+A elven caravan from Rathè Ethóca has arrived.  Overall trade sentiments are cautious.
+The buck rabbit scratches the cavy sow in the right front leg, denting the skin!
+You have struck tetrahedrite!
+Merchants have arrived and are unloading their goods.
+An animal has grown to become a Stray Dog.
+You have struck orthoclase! (repetida 2 vezes)
+Stray Dog (Tame) has given birth to a puppy.
+You have struck cassiterite!
+It has started raining.
+The buck rabbit attacks the cavy sow but She jumps away!
+The buck rabbit stands up.
+Endok Subetmörul, militia captain cancels Pickup equipment: Equipment mismatch.
+The buck rabbit scratches the cavy sow in the right front leg, denting the skin and bruising the fat!
+The buck rabbit scratches the cavy sow in the right rear paw, denting the skin!
+Some migrants have arrived.
+You have struck schorl!
+The buck rabbit attacks the cavy sow but She jumps away!
+The buck rabbit stands up.
+The weather has cleared.
+Dîshmab Dumatrab, Dwarven Child cancels Eat: Item inaccessible. (repetida 3 vezes)
+Momuz Duthalnil, Cook has given birth to a girl.
+The buck rabbit attacks the cavy sow but She jumps away!
+The buck rabbit stands up.
+Dastot Thimshurubbul has grown to become a Guineacock.
+You have struck sphalerite!
+Zon Nishònul, Dwarven Child cancels Eat: Item inaccessible. (repetida 4 vezes)
+It has started raining.
+The merchants from Rathè Ethóca will be leaving soon.
+The buck rabbit attacks the cavy sow but She jumps away!
+The buck rabbit stands up.
+An animal has grown to become a Stray Dog.
+Sigun Kibtimnär, Dog (Tame) has given birth to puppies.
+The merchants from Rathè Ethóca have embarked on their journey.
+You have struck hematite!
+You have struck tetrahedrite!
+You have struck schorl!
+You have struck galena!
+Tholtig Rakustzulban, Gem Cutter cancels Cut gems: Needs gem rough gems.
+You have struck morion!
+An animal has grown to become a Stray Yak Bull.
+The doe rabbit misses the stray cavy pup!
+The doe rabbit scratches the stray cavy pup in the lower body, denting the skin and bruising the fat!
+An animal has grown to become a Stray Water Buffalo Cow.
+Stray Dog (Tame) has given birth to puppies.
+Avuz Dalzatlorbam, Wood Burner cancels Make charcoal: Needs logs.
+The doe rabbit scratches the cavy boar in the right rear paw, denting the skin!
+The doe rabbit stands up.
+You have struck tetrahedrite!
+Id Kivishsinsot has grown to become a Guineahen.
+*** STARTING NEW GAME ***
+** Loading Fortress **

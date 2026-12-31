@@ -1,0 +1,28 @@
+{
+  "_comentario": "Narradores e juízes do estudo. Preços em dólar por milhão de tokens (null = sem preço; a chamada entra no custos.csv sem custo). Nenhuma chave de API fica neste arquivo: quando um provedor precisa de chave, ela é lida da variável de ambiente indicada em chave_env. Claude roda pelo Claude Code CLI e GPT pelo Codex CLI, com as assinaturas; Llama roda localmente no LM Studio, com o Context Length ajustado ao carregar o modelo.",
+  "claude": {
+    "via": "claude-cli",
+    "modelo": "opus",
+    "preco_entrada_usd_mtok": null,
+    "preco_cache_usd_mtok": null,
+    "preco_saida_usd_mtok": null
+  },
+  "gpt": {
+    "via": "codex-cli",
+    "modelo": "gpt-6.3-astra",
+    "preco_entrada_usd_mtok": 8.0,
+    "preco_cache_usd_mtok": 0.4,
+    "preco_saida_usd_mtok": 40.0
+  },
+  "llama": {
+    "via": "openai",
+    "modelo": "meta-llama-3.1-8b-instruct@q4_k_m",
+    "base_url": "http://localhost:1234/v1",
+    "modo_json": false,
+    "timeout_s": 3600,
+    "preco_entrada_usd_mtok": null,
+    "preco_cache_usd_mtok": null,
+    "preco_saida_usd_mtok": null,
+    "max_tokens_saida": 4096
+  }
+}
