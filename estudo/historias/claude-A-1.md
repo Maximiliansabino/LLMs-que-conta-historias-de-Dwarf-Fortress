@@ -1,0 +1,25 @@
+# A Crônica de Närastesh, o Porrete Cru
+
+Na primavera, sete anões chegaram ao fim de sua jornada. Tinham deixado as Montanhas-Lar e atravessado o ermo para erguer um posto avançado em nome de Dalzatdastot. Traziam quase nenhuma provisão, e o lugar ganhou o nome de Närastesh, que quer dizer "Porrete Cru". Os picos golpearam a terra e a rocha foi se abrindo. Surgiram limonita, hematita e carvão betuminoso, depois cornalina, olho-de-tigre, opala-cereja e madeira petrificada. Choveu e estiou, choveu e estiou de novo, e o verão chegou sem que ninguém o notasse.
+
+Nil Inoloddom tornou-se guarda-livros. Dia após dia, milhares de vezes, ele largava a tarefa de atualizar os registros dos estoques pelo mesmo motivo: não havia escritório. Enquanto isso, Melbil Umaravuz, o carpinteiro, fazia cadeiras e barris, e alguns deles eram obras-primas de lariço e de ameixeira. Chegaram os primeiros migrantes, e uma gata vadia adotou Sibrek Zanegònul, o alfaiate.
+
+No outono vieram o enviado Mûthkat Koltinöth e a caravana. Os mercadores descarregaram, negociaram e partiram. Um diplomata não conseguiu completar seu encontro e foi embora descontente. Pouco depois apareceu um lobo, e uma lanceira o recebeu com sua lança de ferro. Cravou-a até que a arma ficasse presa no crânio do animal, puxou-a de volta e golpeou outra vez, até que a cabeça do lobo se partisse.
+
+O inverno trouxe outro lobo. Ele atacou Sibrek Razkivish, a taverneira, que cuidava dos animais no pasto. Ela gritou que precisava recuar. O lobo mordeu sua perna, sua mão, seu pé, seu braço e seu pescoço. Então ela disse: "Esses ferimentos... Fora, medo!" Com seu machado de cobre, golpeou e golpeou, até que o lobo cedeu à dor e caiu. O golpe seguinte separou a cabeça do corpo. Sibrek Razkivish se levantou.
+
+Pouco depois, um carcaju enfurecido saltou sobre Mûthkat Ushulducim, o herbanário. "Fui atacado. Estou em pânico!", gritou ele, enquanto o bicho lhe mordia as mãos e a coxa. Ele se esquivou até que a fúria do carcaju passasse.
+
+Na primavera seguinte, os anões tentaram encher um lago, e a tarefa foi cancelada por causa de terreno perigoso. Stinthäd ïteblanggud, o fornalheiro, foi encontrado morto, afogado. Logo depois, Sibrek Razkivish estava desaparecida havia uma semana. Os pedreiros fizeram caixões de pedra. Naquela estação não chegou nenhum migrante. No verão, enquanto Melbil Umaravuz terminava mais obras-primas e as oficinas faziam tronos, mesas e mecanismos, o fantasma de Sibrek Razkivish ergueu-se e passou a assombrar a fortaleza.
+
+Mûthkat Ushulducim, o mesmo que tinha fugido do carcaju, tornou-se comandante da milícia. Quando um kea desceu sobre Närastesh, ele e seus recrutas o cercaram com espadas curtas e machados de cobre. "Não posso simplesmente ficar parado", disse Rith Orsharushat, que naquele dia se tornou espadachim. O kea mordeu, foi ferido e escapou. Depois disso, keas roubaram um pano, um fio, uma escadinha de cerejeira e até um esquilo-voador vivo.
+
+No ano seguinte, ergueu-se também o fantasma de Stinthäd ïteblanggud. Id Isonlolok, o pescador, desistia de pescar vez após vez, amedrontado. Ustuth Dîshmabdèg largou o polimento do chão pelo mesmo motivo. Então um trecho da caverna desabou sobre Kogan Raltagùz, um dos mineiros. O impacto rachou sua mão esquerda e abriu uma artéria. Ele caiu na água, desmaiou, vomitou e voltou a ficar de pé. Lorbam Mosusvúsh, o oleiro, e uma criança chamada Atîs Litastíkthag deixaram de beber, horrorizados. Mais tarde o corpo de Sibrek Razkivish foi achado, afogado, e os dois fantasmas foram postos para descansar.
+
+Kosoth Kastariden, o armeiro, foi tomado por um humor estranho e reivindicou uma forja de metal. Não terminou o que começou: enlouqueceu e foi tomado pela melancolia. No inverno foi encontrado morto, desidratado.
+
+Entre um acontecimento e outro, Cog Roldethasmel enfrentou um urso-negro. Fraturou-lhe o crânio com o lado chato do machado e disse: "Tão fácil de quebrar... Isso não me assusta." O golpe seguinte arrancou a cabeça do urso. Mörul Koletas, a tecelã, foi eleita prefeita e logo proibiu certas exportações. Fundou-se a Guilda dos Vales, de agricultores. Morreram de fome um cordeiro e um filhote de rena.
+
+Os mineiros continuaram descendo e encontraram uma vasta caverna nas profundezas. Lá havia ouro nativo, prata nativa, ametista e berilo amarelo-mel. Certa noite, Erib Melbililir, a taverneira, foi possuída. Ela reivindicou uma oficina de pedreiro e, ao fim de uma construção misteriosa, criou Atulegdoth, um cofre de argilito, que ofereceu ao Castelo do Chiado. Na mesma época, Stukos Imushgusgash, a papeleira, deu à luz uma menina.
+
+Veio mais uma primavera. Uma caravana élfica chegou de Rathè Ethóca, negociou com cautela e partiu. Momuz Duthalnil, a cozinheira, também deu à luz uma menina. Nos pastos, coelhos e porquinhos-da-índia se arranhavam sem parar, e as cadelas pariam ninhada após ninhada. Lá embaixo, os picos seguiam batendo na pedra de Närastesh, e ela continuava se abrindo em hematita, galena e turmalina.
