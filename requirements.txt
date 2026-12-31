@@ -1,0 +1,3 @@
+openai>=1.0   # usado só para o narrador local (LM Studio) pelo endpoint compatível com a OpenAI
+pandas
+scipy
